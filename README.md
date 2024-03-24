@@ -2,7 +2,7 @@
 
 The code that builds this repository was written with AI tools. No model output is used as legal text.
 
-## Using AI Agents
+## AI Agents, Products
 
 - [Devin](https://www.cognition-labs.com/introducing-devin) by [Cognition](https://www.cognition-labs.com/) (PAID) Devin is a fully autonomous AI software engineer, revolutionizing coding with advanced reasoning and planning capabilities
 - [AnyBiz](https://anybiz.io/) by AnyBiz Ltd. (PAID) AnyBiz offers AI-driven sales agents that enhance sales strategies through intelligent automation, continuous learning, and hyper-personalization, operating 24/7 without breaks
@@ -15,7 +15,7 @@ The code that builds this repository was written with AI tools. No model output 
     - [Tavily](https://tavily.com/) by [@assafelovic](https://github.com/assafelovic) (PAID) Tavily AI is your comprehensive research assistant, offering a platform for rapid insights with a Search API for LLMs, ensuring real-time, accurate, and bias-reduced data gathering and organization, suitable for both individual and enterprise needs
 - [AppAgent](https://github.com/mnotgod96/AppAgent) by [@mnotgod96](https://github.com/mnotgod96) (FREE) AppAgent is an open-source LLM-based multimodal agent framework for operating smartphone applications through human-like interactions, enabling autonomous exploration or learning from human demonstrations without system back-end access
 
-## Developing AI Agents
+## AI Agents, Development Frameworks
 
 Here's an awesome list of agentic AI development libraries or frameworks:
 
@@ -42,7 +42,7 @@ Here's an awesome list of agentic AI development libraries or frameworks:
 - [OpenAGI](https://github.com/agiresearch/OpenAGI) by [@agiresearch](https://github.com/agiresearch) (FREE) OpenAGI is an open-source platform integrating Large Language Models (LLMs) with domain-specific expert models for complex task-solving, fostering a paradigm where LLMs operate various external models, accompanied by a Reinforcement Learning from Task Feedback (RLTF) mechanism for self-improvement
 - [loopgpt](https://github.com/farizrahman4u/loopgpt/) by [@farizrahman4u](https://github.com/farizrahman4u) (FREE) L♾️pGPT is a modular auto-GPT framework with features such as a "Plug N Play" API, GPT 3.5 compatibility, minimal prompt overhead, human-in-the-loop capability, and full state serialization, facilitating easy installation and usage through Python code, CLI, or Docker, with the ability to add custom tools and course correction, along with saving and loading agent state, requiring Python 3.8+ and an OpenAI API Key, and optional setup for Google search support
 
-## Running Local AI Agents
+## AI Agents, Local Models
 
 - [ollama](https://github.com/ollama/ollama) by [@ollama](https://github.com/ollama) (FREE) Ollama is a tool for running large language models locally, offering easy setup for macOS, Windows, Linux, and Docker, along with a library of models and quickstart guides for customization and integration
 - [jan](https://github.com/janhq/jan) by [@janhq](https://github.com/janhq) (FREE) Jan is an open-source, development-stage ChatGPT alternative that operates fully offline on diverse hardware platforms, supporting universal architectures from PCs to multi-GPU clusters
