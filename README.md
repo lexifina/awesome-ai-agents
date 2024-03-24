@@ -14,6 +14,7 @@ The code that builds this repository was written with AI tools. No model output 
 - [gpt-researcher](https://github.com/assafelovic/gpt-researcher) by [@assafelovic](https://github.com/assafelovic) (FREE) GPT Researcher is an AI-powered autonomous agent designed for efficient and unbiased online research, generating detailed reports by leveraging recent advancements in AI and web scraping, with a focus on speed, reliability, and cost-effectiveness
     - [Tavily](https://tavily.com/) by [@assafelovic](https://github.com/assafelovic) (PAID) Tavily AI is your comprehensive research assistant, offering a platform for rapid insights with a Search API for LLMs, ensuring real-time, accurate, and bias-reduced data gathering and organization, suitable for both individual and enterprise needs
 - [AppAgent](https://github.com/mnotgod96/AppAgent) by [@mnotgod96](https://github.com/mnotgod96) (FREE) AppAgent is an open-source LLM-based multimodal agent framework for operating smartphone applications through human-like interactions, enabling autonomous exploration or learning from human demonstrations without system back-end access
+- [ChartGPT](https://chartgpt.io/) by [Mental Nexus LLC (PAID) ChartGPT offers AI-driven services like table summarization, charting, and code generation, featuring pay-as-you-go pricing, trusted by major companies, emphasizing data security, ease of use, and 24/7 customer support
 
 ## AI Agents, Development Frameworks
 
