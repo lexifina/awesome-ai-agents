@@ -50,6 +50,8 @@ Want to see more agentic AI content from Slava?
 
 Here's an awesome list of agentic AI development libraries or frameworks:
 
+1. **Central by Zapier**: Zapier Central is an AI workspace designed to automate tasks across 6,000+ apps with AI bots, offering capabilities like live data connection, AI automation, and interaction with data sources for businesses and individual productivity enhancements | [announcement](https://zapier.com/blog/introducing-zapier-central-ai-bots/) | [website](https://zapier.com/central)
+
 1. **Agency Swarm by VRSEN**: Agency Swarm is a framework designed to automate AI agencies by creating a swarm of collaborative agents with customizable roles and functionalities, aiming to simplify the agent creation process and make automation more intuitive | [github](https://github.com/VRSEN/agency-swarm)
 
 1. **LangChain by Langchain AI**: LangChain is a framework enabling context-aware reasoning applications with integrated libraries, templates, and developer tools | [github](https://github.com/langchain-ai/langchain)
