@@ -14,6 +14,8 @@ Want to see more from Slava?
 
 ## AI Agents
 
+1. **Devika**: Devika is an open-source AI software engineer designed to understand and execute high-level coding tasks by researching, planning, and writing code, aiming to be a competitive alternative to Cognition AI's Devin | [github](https://github.com/stitionai/devika) | [demo](https://github.com/stitionai/devika?tab=readme-ov-file#demos) | [discord](https://discord.com/invite/8eYNbPuB)
+
 1. **GitWit**: GitWit is an online tool that accelerates web app development with AI, supporting React, Tailwind, and NodeJS, boasting a 3X speed increase and over 1000 projects generated | [website](https://gitwit.dev/) | [discord](https://discord.gitwit.dev/) | [github profile](https://github.com/gitwitorg)
 
 1. **AI Assistant by Deco**: Deco provides a GPT-powered, multilingual AI Sales Assistant designed to personalize and automate the shopping experience, boost sales, and increase operational efficiency for online stores | [website](https://deco.cx/ai-assistant) | [github profile](https://github.com/deco-cx)
