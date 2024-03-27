@@ -2,7 +2,7 @@
 
 The code that builds this repository was written with AI tools. No model output is used as legal text.
 
-This project aims to track the latest agentic AI developments including: 30+ agents and 35+ agent frameworks
+This project aims to track the latest agentic AI developments including: 30+ agents, 35+ agent frameworks
 
 This list was created and updated by: Slava Kurilyak
 
