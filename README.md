@@ -4,6 +4,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ## AI Agents, Products
 
+[[demo](https://x.com/AlexReibman/status/1772774552260788296)] (COMING SOON)
 - **[GitWit](https://gitwit.dev/) by [@gitwitorg](https://github.com/gitwitorg)**: GitWit is an online tool that accelerates web app development with AI, supporting React, Tailwind, and NodeJS, boasting a 3X speed increase and over 1000 projects generated [[website](https://gitwit.dev/)] [[discord](https://discord.gitwit.dev/)] (FREE)
 - **[AI Assistant](https://deco.cx/ai-assistant) by [@deco-cx](https://github.com/deco-cx)**: Deco.cx provides a GPT-powered, multilingual AI Sales Assistant designed to personalize and automate the shopping experience, boost sales, and increase operational efficiency for online stores [[landing page](https://deco.cx/ai-assistant)] (GET EARLY ACCESS)
 - **[OpenDevin](https://github.com/OpenDevin/OpenDevin) by [@OpenDevin](https://github.com/OpenDevin)**: OpenDevin is an open-source initiative aimed at replicating and enhancing the autonomous AI software engineer Devin, focusing on collaboration and complex task execution in software development, emphasizing its relevance to advancing agentic AI technologies (FREE)
