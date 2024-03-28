@@ -108,7 +108,7 @@ Here's an awesome list of agentic AI development libraries or frameworks:
 
 1. **LM Studio**: LM Studio offers a platform for running various local LLMs like LLaMa, Falcon, MPT, and others offline, featuring a Chat UI, OpenAI-compatible server, and model downloads from Hugging Face, with support for Mac, Windows, and Linux, emphasizing privacy and no data collection, free for personal use | [website](https://lmstudio.ai/) | [github profile](https://github.com/lmstudio-ai)
 
-## AI Agents + Reinforcement Learning
+## AI Agents + Reinforcement Learning Frameworks
 
 1. **Devin by Cognition**: Devin is a fully autonomous AI software engineer, revolutionizing coding with advanced reasoning and planning capabilities | [announcement](https://www.cognition-labs.com/introducing-devin) | [website](https://www.cognition-labs.com/)
 
