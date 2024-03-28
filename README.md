@@ -109,6 +109,10 @@ Here's an awesome list of agentic AI development libraries or frameworks:
     
 1. **Fetch by Fetch AI**: Fetch AI offers a platform for launching AI apps and services, including agent hosting, analytics, IoT gateways, and a Web3-based open network, alongside an open network for AI Agents that allows for connectivity, transactions, and the formation of dynamic marketplaces, facilitating the deployment and monetization of AI and ML models through agent technology | [Product](https://fetch.ai/product) | [github profile](https://github.com/fetchai)
 
+## AI Agents + Evaluation Frameworks
+
+1. **AgentBench**: AgentBench v0.2 is a benchmark designed to evaluate Large Language Models as agents across a diverse set of environments, enhancing framework usability and extending model evaluations | [github](https://github.com/THUDM/AgentBench)
+
 ## AI Agents + Mobile Deployments
 
 1. **NavAIGuide**: NavAIGuide is an extensible multi-modal agentic framework designed for fulfilling plans and queries within the app ecosystem, featuring visual task detection, advanced code selectors, action-oriented execution, and resilient error handling | [github](https://github.com/francedot/NavAIGuide-TS)
