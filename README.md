@@ -57,6 +57,8 @@ Disclaimer: I am the Founder/CEO at Produvia
 
 Here's an awesome list of agentic AI development libraries or frameworks:
 
+1. **Adala**: Adala is a framework for autonomous data labeling agents, supporting Python 3.8 to 3.11, with features for customizable, intelligent data processing and integration into Python Notebooks | [github](https://github.com/HumanSignal/Adala)
+
 1. **Central by Zapier**: Zapier Central is an AI workspace designed to automate tasks across 6,000+ apps with AI bots, offering capabilities like live data connection, AI automation, and interaction with data sources for businesses and individual productivity enhancements | [announcement](https://zapier.com/blog/introducing-zapier-central-ai-bots/) | [website](https://zapier.com/central)
 
 1. **Agency Swarm by VRSEN**: Agency Swarm is a framework designed to automate AI agencies by creating a swarm of collaborative agents with customizable roles and functionalities, aiming to simplify the agent creation process and make automation more intuitive | [github](https://github.com/VRSEN/agency-swarm)
