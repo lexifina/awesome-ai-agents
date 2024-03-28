@@ -2,11 +2,11 @@
 
 The code that builds this repository was written with AI tools. No model output is used as legal text.
 
-This project aims to track the latest agentic AI developments including: 30+ agents, 35+ agent frameworks
+This project tracks the latest agentic AI developments and provides a list of 100+ resources
 
 This list was created and updated by: Slava Kurilyak
 
-Want to see more agentic AI content from Slava? 
+Want to see more agentic AI content from me? 
 
 1. Follow me on Github at [@slavakurilyak](https://github.com/slavakurilyak)
 2. Follow me on X at [@slavakurilyak](https://twitter.com/slavakurilyak)
