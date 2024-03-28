@@ -22,6 +22,8 @@ Want to see more agentic AI content from me?
 
 1. **GPT Pilot**: GPT Pilot is an open-source AI developer tool that aims to provide a comprehensive development companion, capable of writing features, debugging, and interacting with users, presenting itself as an alternative to Devin, the world's first AI software engineer developed by Cognition Labs | [github](https://github.com/Pythagora-io/gpt-pilot) | [discord](https://discord.gg/HaqXugmxr9)
 
+1. **Data Questionnaire Agent**: A chatbot designed to query users on data integration practices, offering advice based on responses, utilizing a modified Chainlit library for operation | [github](https://github.com/onepointconsulting/data-questionnaire-agent)
+
 1. **GitWit**: GitWit is an online tool that accelerates web app development with AI, supporting React, Tailwind, and NodeJS, boasting a 3X speed increase and over 1000 projects generated | [website](https://gitwit.dev/) | [discord](https://discord.gitwit.dev/) | [github profile](https://github.com/gitwitorg)
 
 1. **AI Assistant by Deco**: Deco provides a GPT-powered, multilingual AI Sales Assistant designed to personalize and automate the shopping experience, boost sales, and increase operational efficiency for online stores | [website](https://deco.cx/ai-assistant) | [github profile](https://github.com/deco-cx)
