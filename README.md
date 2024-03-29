@@ -149,6 +149,10 @@ Here's an awesome list of LLMs with function calling (aka tools) which unlocks B
 
 1. **Guardrails by Guardrails AI**: Guardrails is a Python framework for building reliable AI applications, offering Input/Output Guards to detect and mitigate risks, along with structured data generation from large language models (LLMs) | [github](https://github.com/guardrails-ai/guardrails) | [twitter](https://twitter.com/guardrails_ai)
 
+## AI Agents + Structured Outputs
+
+1. **Perplexity-Inspired LLM Answer Engine**: A versatile answer engine leveraging Groq, Mistral AI, Langchain.JS, Brave Search, Serper API, and OpenAI to deliver efficient and sophisticated responses with reduced hallucination through RAG for citation-backed search queries | [github](https://github.com/developersdigest/llm-answer-engine) | [github profile](https://github.com/developersdigest)
+
 ## Star History
 
 <a href="https://star-history.com/#slavakurilyak/awesome-ai-agents&Date">
