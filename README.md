@@ -109,6 +109,8 @@ Here's an awesome list of agentic AI development libraries or frameworks:
     
 1. **Fetch by Fetch AI**: Fetch AI offers a platform for launching AI apps and services, including agent hosting, analytics, IoT gateways, and a Web3-based open network, alongside an open network for AI Agents that allows for connectivity, transactions, and the formation of dynamic marketplaces, facilitating the deployment and monetization of AI and ML models through agent technology | [Product](https://fetch.ai/product) | [github profile](https://github.com/fetchai)
 
+1. **Bazed**: | Bazed Agent Framework, aimed at empowering developers to build autonomous agent swarms without requiring deep Python ML knowledge, is facilitating the creation of sophisticated systems through TypeScript for enhanced autonomy and reliability [github](https://github.com/bazed-ai/bazed-af) | [website](https://bazed.ai/) | [discord](https://discord.gg/VmEEUrc7dg)
+
 ## AI Agents + Evaluation Frameworks
 
 1. **AgentBench**: AgentBench v0.2 is a benchmark designed to evaluate Large Language Models as agents across a diverse set of environments, enhancing framework usability and extending model evaluations | [github](https://github.com/THUDM/AgentBench)
