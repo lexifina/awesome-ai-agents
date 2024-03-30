@@ -69,6 +69,8 @@ Disclaimer: I am the Founder/CEO at Produvia
 
 Here's an awesome list of agentic AI development libraries or frameworks:
 
+1. **MemGPT**: MemGPT introduces a customizable AI chatbot framework with self-editing memory and access to unlimited data, promoting perpetual, context-rich conversations | [website](https://memgpt.ai/) | [github](https://github.com/cpacker/MemGPT/)
+
 1. **Adala**: Adala is a framework for autonomous data labeling agents, supporting Python 3.8 to 3.11, with features for customizable, intelligent data processing and integration into Python Notebooks | [github](https://github.com/HumanSignal/Adala)
 
 1. **Central by Zapier**: Zapier Central is an AI workspace designed to automate tasks across 6,000+ apps with AI bots, offering capabilities like live data connection, AI automation, and interaction with data sources for businesses and individual productivity enhancements | [announcement](https://zapier.com/blog/introducing-zapier-central-ai-bots/) | [website](https://zapier.com/central)
