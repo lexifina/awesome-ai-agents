@@ -131,6 +131,8 @@ Here's an awesome list of agentic AI development libraries or frameworks:
 
 ## AI Agents + Evaluation Frameworks
 
+1. **LangFuse**: Langfuse, an open-source LLM engineering platform, offers debugging, prompt management, metrics for LLM apps improvement, and won the #1 Golden Kitty in the AI Infra Category from Product Hunt | [website](https://langfuse.com/) | [twitter](https://x.com/langfuse) | [discord](https://langfuse.com/discord)
+
 1. **AgentBench**: AgentBench v0.2 is a benchmark designed to evaluate Large Language Models as agents across a diverse set of environments, enhancing framework usability and extending model evaluations | [github](https://github.com/THUDM/AgentBench)
 
 ## AI Agents + Observability Frameworks
