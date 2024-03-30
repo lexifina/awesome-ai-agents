@@ -57,6 +57,8 @@ Disclaimer: I am the Founder/CEO at Produvia
 
 1. **Cal.ai**: Cal.ai is an open-source AI scheduling assistant that manages email communications for booking, rearranging, and inquiring about meetings, leveraging a LangChain Agent Executor and MailParser for efficient scheduling without API key exposure | [website](https://cal.com/ai) | [github](https://github.com/calcom/cal.com/tree/main/apps/ai)
 
+1. **Continue**: Continue is an open-source autopilot plugin for VS Code and JetBrains, enhancing coding with LLMs through features like task and tab autocomplete, natural language edits, file generation, and customization options, available under the Apache 2.0 license | [github](https://github.com/continuedev/continue) | [website](https://continue.dev)
+
 ## AI Agents + Development Frameworks
 
 Here's an awesome list of agentic AI development libraries or frameworks:
