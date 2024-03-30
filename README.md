@@ -123,6 +123,8 @@ Here's an awesome list of agentic AI development libraries or frameworks:
 
 1. **databerry**: Chaindesk is a no-code platform for building custom LLM Agents, enabling users to quickly set up a semantic search system over personal data without technical knowledge | [github](https://github.com/gmpetrov/databerry/)
 
+1. **Streamship**: A development platform for AI Agents offering Python SDK, cloud deployment, serverless hosting, vector search, webhooks, and media generation, with a focus on simplicity, scalability, and integration with popular models and services | [website](https://www.steamship.com/) | [twitter](https://www.twitter.com/GetSteamship) | [discord](https://steamship.com/discord) | [github profile](https://www.github.com/steamship-core)
+
 ## AI Agents + Evaluation Frameworks
 
 1. **AgentBench**: AgentBench v0.2 is a benchmark designed to evaluate Large Language Models as agents across a diverse set of environments, enhancing framework usability and extending model evaluations | [github](https://github.com/THUDM/AgentBench)
