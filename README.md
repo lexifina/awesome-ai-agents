@@ -221,9 +221,15 @@ Here's an awesome list of LLMs with function calling (aka tools) which unlocks B
 
 1. **Groq**: Groq introduces a game-changing AI processor, emphasizing speed, efficiency, and ease of use, aimed at enhancing GenAI inference, particularly for real-time applications | [API docs](https://console.groq.com/docs)
 
+## AI Agents + LLM Languages
+
+Here's an awesome list of languages optimized for LLMs:
+
+1. **LMQL**: LMQL is a Python-based programming language for large language models, allowing seamless integration of LLMs into code with advanced features like conditional logic, constraints, and multi-model support | [github](https://github.com/eth-sri/lmql) | [website](https://lmql.ai/)
+
 ## Hire Us
 
-[Schedule a discovery call](https://cal.com/produvia/discovery-call) with us
+[Schedule a discovery call](https://cal.com/produvia/discovery-call) with Produvia
 
 Disclaimer: Slava Kurilyak is the Founder/CEO at Produvia
 
