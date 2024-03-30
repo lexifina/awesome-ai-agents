@@ -131,6 +131,8 @@ Here's an awesome list of agentic AI development libraries or frameworks:
 
 1. **Context**: Context.ai is a tool for evaluating and analyzing products with LLMs, aiming to improve user experience and performance | [website](https://context.ai/) | [docs](https://docs.context.ai/)
 
+1. **Helicone**: Helicone is an open-source observability platform for Language Learning Models (LLMs), providing features like request logging, caching, rate limiting, cost and latency tracking, UI-based prompt iteration, and collaboration tools | [website](https://www.helicone.ai/) | [github](https://github.com/Helicone/helicone)
+
 ## AI Agents + Mobile Deployments
 
 1. **NavAIGuide**: NavAIGuide is an extensible multi-modal agentic framework designed for fulfilling plans and queries within the app ecosystem, featuring visual task detection, advanced code selectors, action-oriented execution, and resilient error handling | [github](https://github.com/francedot/NavAIGuide-TS)
