@@ -63,6 +63,8 @@ Disclaimer: I am the Founder/CEO at Produvia
 
 1. **Pieces**: Pieces is an AI-powered productivity tool for developers that enhances efficiency through a unified toolchain, offering on-device workflow assistance, intelligent code snippet management, and seamless integration with development tools and plugins | [website](https://pieces.app/) | [discord](https://discord.gg/getpieces)
 
+1. **Imbue**:: Imbue, previously known as Generally Intelligent, is developing AI systems designed for reasoning and coding, aiming to create truly personal computers that enhance human freedom, dignity, and agency, supported by a $200M funding round to advance their technology | [website](https://imbue.com/) | [twitter](https://twitter.com/imbue_ai/)
+
 ## AI Agents + Development Frameworks
 
 Here's an awesome list of agentic AI development libraries or frameworks:
