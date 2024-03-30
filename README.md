@@ -61,6 +61,8 @@ Disclaimer: I am the Founder/CEO at Produvia
 
 1. **Cursor**: Cursor is an AI-enhanced programming editor focusing on code discussion, editing, and debugging, with plans for advanced features like repository healing and AI-generated documentation | [github](https://github.com/getcursor/cursor) | [website](https://cursor.sh/)
 
+1. **Pieces**: Pieces is an AI-powered productivity tool for developers that enhances efficiency through a unified toolchain, offering on-device workflow assistance, intelligent code snippet management, and seamless integration with development tools and plugins | [website](https://pieces.app/) | [discord](https://discord.gg/getpieces)
+
 ## AI Agents + Development Frameworks
 
 Here's an awesome list of agentic AI development libraries or frameworks:
