@@ -129,6 +129,8 @@ Here's an awesome list of agentic AI development libraries or frameworks:
 
 1. **LM Studio**: LM Studio offers a platform for running various local LLMs like LLaMa, Falcon, MPT, and others offline, featuring a Chat UI, OpenAI-compatible server, and model downloads from Hugging Face, with support for Mac, Windows, and Linux, emphasizing privacy and no data collection, free for personal use | [website](https://lmstudio.ai/) | [github profile](https://github.com/lmstudio-ai)
 
+1. **LocalGPT**: LocalGPT is an open-source project for secure, private interactions with documents locally, featuring comprehensive model support, embeddings, API for RAG applications, and GUI options, with a focus on privacy and local data processing | [github](https://github.com/PromtEngineer/localGPT)
+
 ## AI Agents + Bitcoin
 
 Here's an awesome list of LLMs with function calling (aka tools) which unlocks Bitcoin payments:
