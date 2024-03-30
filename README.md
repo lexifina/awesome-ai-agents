@@ -119,7 +119,7 @@ Here's an awesome list of agentic AI development libraries or frameworks:
 
 1. **NavAIGuide**: NavAIGuide is an extensible multi-modal agentic framework designed for fulfilling plans and queries within the app ecosystem, featuring visual task detection, advanced code selectors, action-oriented execution, and resilient error handling | [github](https://github.com/francedot/NavAIGuide-TS)
 
-## AI Agents + Local Deployments
+## AI Agents + Local Inference
 
 1. **Ollama**: Ollama is a tool for running large language models locally, offering easy setup for macOS, Windows, Linux, and Docker, along with a library of models and quickstart guides for customization and integration | [github](https://github.com/ollama/ollama) | [github profile](https://github.com/ollama)
 
