@@ -87,6 +87,8 @@ The code that builds this repository was written with AI tools. No model output 
 
 Here's an awesome list of agentic AI development libraries or frameworks:
 
+1. **AutoAct**: AutoAct is an automatic agent learning framework that synthesizes planning trajectories without large-scale data or closed-source models, using a division-of-labor strategy for task completion, demonstrating superior or comparable performance in experiments | [github](https://github.com/zjunlp/AutoAct) | [website](https://www.zjukg.org/project/AutoAct/) | [paper](https://arxiv.org/abs/2401.05268) | [announcement](https://twitter.com/zxlzr/status/1745412748023128565)
+
 1. **Agents by Hugging Face**: Hugging Face's Transformers Agents provide three main types: HfAgent for inference with open-source models, LocalAgent for using local models and tokenizers, and OpenAiAgent for access to OpenAI's closed models, enabling code generation and other AI tasks with varying levels of customization and local or remote execution | [website](https://huggingface.co/docs/transformers/main_classes/agent)
 
 1. **Axflow**: Axflow is a TypeScript framework designed for AI development, offering a modular collection of tools for building natural language applications, and it emphasizes a code-first approach to simplify the integration of LLMs into scalable solutions | [website](https://axflow.dev/) | [github](https://github.com/axflow/axflow)
