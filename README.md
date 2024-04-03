@@ -245,7 +245,13 @@ Here's an awesome list of LLMs with function calling (aka tools) which unlocks B
 
 1. **Groq**: Groq introduces a game-changing AI processor, emphasizing speed, efficiency, and ease of use, aimed at enhancing GenAI inference, particularly for real-time applications | [API docs](https://console.groq.com/docs)
 
-## AI Agents + LLM Languages
+## AI Agents + Prompt Engineering
+
+Here's an awesome list of agent-friendly prompt engineering techniques:
+
+1. **Priompt**: Priompt is a JSX-based library for designing prompts with priorities, aiming to optimize inclusion of content within token limits, inspired by React and detailed with installation instructions, examples, principles, and future considerations | [github](https://github.com/anysphere/priompt)
+
+## AI Agents + LLM-Friendly Languages
 
 Here's an awesome list of languages optimized for LLMs:
 
