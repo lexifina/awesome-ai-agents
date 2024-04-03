@@ -237,6 +237,8 @@ Here's an awesome list of LLMs with function calling (aka tools) which unlocks B
 
 1. **aifs by OpenInterpreter**: AIFS offers a simple and efficient local semantic search capability for folders, leveraging Unstructured.IO for advanced data processing and ChromaDB for fast, similarity-based searching of embeddings | [github](https://github.com/OpenInterpreter/aifs)
 
+1. **Vector Stores as Tools**: Langchain features VectorDBQAChain, which integrates LLMs and vector databases into agent tools for enhanced question-answering capabilities by leveraging data ingested into vector stores | [notebook](https://js.langchain.com/docs/modules/agents/tools/how_to/agents_with_vectorstores)
+
 ## AI Agents + User Interface Development
 
 1. **AI SDK by Vercel**: The Vercel AI SDK is an open-source library for creating AI-powered conversational interfaces, supporting multiple frameworks and languages, with built-in adapters for major AI services | [announcement](https://vercel.com/blog/introducing-the-vercel-ai-sdk) | [website](https://sdk.vercel.ai/docs) | [github](https://github.com/vercel/ai) | [github examples](https://github.com/vercel/ai/tree/main/examples)
