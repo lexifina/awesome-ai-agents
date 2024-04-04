@@ -85,6 +85,8 @@ The code that builds this repository was written with AI tools. No model output 
 
 Here's an awesome list of agentic AI development libraries or frameworks:
 
+1. **Lumos**: Lumos introduces a modular, open-source language agent framework with unified data formats that competes with or outperforms GPT-series and larger agents across various complex interactive tasks | [github](https://github.com/allenai/lumos) | [website](https://allenai.github.io/lumos/) | [model](https://huggingface.co/models?sort=trending&search=ai2lumos) | [data](https://huggingface.co/datasets?sort=trending&search=ai2lumos) | [announcement](https://twitter.com/billyuchenlin/status/1724519911614300390?s=61&t=FyWExVfnr8YanWV5YzaPjg)
+
 1. **TaskingAI**:: TaskingAI is a platform enhancing AI-native app development with Firebase-like simplicity, offering an all-in-one LLM platform with intuitive project management, BaaS-inspired workflow, and customizable integration for developing GPTs-like multi-tenant applications | [github](https://github.com/TaskingAI/TaskingAI) | [website](https://www.tasking.ai/)
 
 1. **AutoAct**: AutoAct is an automatic agent learning framework that synthesizes planning trajectories without large-scale data or closed-source models, using a division-of-labor strategy for task completion, demonstrating superior or comparable performance in experiments | [github](https://github.com/zjunlp/AutoAct) | [website](https://www.zjukg.org/project/AutoAct/) | [paper](https://arxiv.org/abs/2401.05268) | [announcement](https://twitter.com/zxlzr/status/1745412748023128565)
