@@ -28,7 +28,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 1. **AgentX**: AgentX is an AI-powered sales assistant designed to enhance sales strategies and efficiency through advanced features like a Memory Module and Online Mode, leveraging industry best practices for smarter selling | [website](https://chatagentx.com/) | [twitter](https://twitter.com/agentxai) | [newsletter](https://buttondown.email/agentx)
 
-1. **Taskade AI**: Taskade AI is an AI-powered productivity suite offering tools like task and project management, notes, docs, mind maps, and AI chat to enhance team productivity and automate over 700 tasks | [website](https://www.taskade.com/) | [twitter](https://twitter.com/Taskade) | [youtube](https://youtube.com/taskade)
+1. **Devid by Agency Swarm**: Devid Agent, a new AI software development tool, has been integrated into the Agency Swarm framework to enhance automated AI agency operations, alternative to Cognition AI's Devin | [release notes](https://github.com/VRSEN/agency-swarm/releases/tag/v0.1.7) | [announcement video](https://www.youtube.com/watch?v=BEpDRj9H3zE)
 
 1. **Devin by Cognition**: Devin is a fully autonomous AI software engineer, revolutionizing coding with advanced reasoning and planning capabilities | [announcement](https://www.cognition-labs.com/introducing-devin) | [website](https://www.cognition-labs.com/)
 
@@ -59,6 +59,8 @@ The code that builds this repository was written with AI tools. No model output 
 1. **ShortX by RayVentura**: ShortX is a AI-powered video automation platform for YouTube Shorts, Instagram Reels, TikTok, and Snapchat, offering customizable templates, AI services, and a subscription model with an affiliate program and user testimonials | [website](https://shortx.ai/)
 
 1. **GPT Engineer**: GPT-Engineer is an AI-powered tool allowing users to specify software in natural language, automatically generating and executing code, with options for improvement suggestions, and fostering collaboration within the open-source community | [github](https://github.com/gpt-engineer-org/gpt-engineer) | [github profile](https://github.com/gpt-engineer-org) | [website](https://gptengineer.app
+
+1. **Taskade AI**: Taskade AI is an AI-powered productivity suite offering tools like task and project management, notes, docs, mind maps, and AI chat to enhance team productivity and automate over 700 tasks | [website](https://www.taskade.com/) | [twitter](https://twitter.com/Taskade) | [youtube](https://youtube.com/taskade)
 
 1. **BabyAGI**: BabyAGI exemplifies an AI-powered task management system utilizing OpenAI and vector databases like Chroma or Weaviate, creating, prioritizing, and executing tasks based on previous outcomes and predefined objectives, with the main function involving an infinite loop where tasks are processed, enriched, and stored using OpenAI's NLP capabilities and Chroma/Weaviate, inspired by the Task-Driven Autonomous Agent concept | [github](https://github.com/yoheinakajima/babyagi) | [github profile](https://github.com/yoheinakajima)
 
