@@ -28,6 +28,8 @@ The code that builds this repository was written with AI tools. No model output 
 
 1. **AgentX**: AgentX is an AI-powered sales assistant designed to enhance sales strategies and efficiency through advanced features like a Memory Module and Online Mode, leveraging industry best practices for smarter selling | [website](https://chatagentx.com/) | [twitter](https://twitter.com/agentxai) | [newsletter](https://buttondown.email/agentx)
 
+1. **Devid by Agency Swarm**: Devid Agent, a new AI software development tool, has been integrated into the Agency Swarm framework to enhance automated AI agency operations, alternative to Cognition AI's Devin | [release notes](https://github.com/VRSEN/agency-swarm/releases/tag/v0.1.7) | [announcement video](https://www.youtube.com/watch?v=BEpDRj9H3zE)
+
 1. **Devin by Cognition**: Devin is a fully autonomous AI software engineer, revolutionizing coding with advanced reasoning and planning capabilities | [announcement](https://www.cognition-labs.com/introducing-devin) | [website](https://www.cognition-labs.com/)
 
 1. **OpenDevin**: OpenDevin is an open-source initiative aimed at replicating and enhancing the autonomous AI software engineer Devin, focusing on collaboration and complex task execution in software development, emphasizing its relevance to advancing agentic AI technologies | [github](https://github.com/OpenDevin/OpenDevin) | [github profile](https://github.com/OpenDevin)
@@ -37,6 +39,8 @@ The code that builds this repository was written with AI tools. No model output 
 1. **GPT Pilot**: GPT Pilot is an open-source AI developer tool that aims to provide a comprehensive development companion, capable of writing features, debugging, and interacting with users, presenting itself as an alternative to Devin, the world's first AI software engineer developed by Cognition Labs | [github](https://github.com/Pythagora-io/gpt-pilot) | [discord](https://discord.gg/HaqXugmxr9)
 
 1. **Devon (previously Gilfoyle)**: Devon, not Devin, aims to perfect code correction for fill-in-the-middle, bug spotting, and completion tasks, using JSON for metadata in edits, and incorporates looping until user termination in function updates | [github](https://github.com/entropy-research/Devon)
+
+1. **Bland**: Bland AI offers a platform for building and scaling AI-powered phone agents capable of automating diverse call tasks across various industries, featuring easy integration, live data context, custom voices, and dedicated infrastructure for enterprise reliability | [website](https://www.bland.ai/) | [twitter](https://twitter.com/usebland)
 
 1. **Data Questionnaire Agent**: A chatbot designed to query users on data integration practices, offering advice based on responses, utilizing a modified Chainlit library for operation | [github](https://github.com/onepointconsulting/data-questionnaire-agent)
 
@@ -57,6 +61,8 @@ The code that builds this repository was written with AI tools. No model output 
 1. **ShortX by RayVentura**: ShortX is a AI-powered video automation platform for YouTube Shorts, Instagram Reels, TikTok, and Snapchat, offering customizable templates, AI services, and a subscription model with an affiliate program and user testimonials | [website](https://shortx.ai/)
 
 1. **GPT Engineer**: GPT-Engineer is an AI-powered tool allowing users to specify software in natural language, automatically generating and executing code, with options for improvement suggestions, and fostering collaboration within the open-source community | [github](https://github.com/gpt-engineer-org/gpt-engineer) | [github profile](https://github.com/gpt-engineer-org) | [website](https://gptengineer.app
+
+1. **Taskade AI**: Taskade AI is an AI-powered productivity suite offering tools like task and project management, notes, docs, mind maps, and AI chat to enhance team productivity and automate over 700 tasks | [website](https://www.taskade.com/) | [twitter](https://twitter.com/Taskade) | [youtube](https://youtube.com/taskade)
 
 1. **BabyAGI**: BabyAGI exemplifies an AI-powered task management system utilizing OpenAI and vector databases like Chroma or Weaviate, creating, prioritizing, and executing tasks based on previous outcomes and predefined objectives, with the main function involving an infinite loop where tasks are processed, enriched, and stored using OpenAI's NLP capabilities and Chroma/Weaviate, inspired by the Task-Driven Autonomous Agent concept | [github](https://github.com/yoheinakajima/babyagi) | [github profile](https://github.com/yoheinakajima)
 
@@ -81,9 +87,17 @@ The code that builds this repository was written with AI tools. No model output 
 
 1. **XAgent**: XAgent is an open-source, experimental Large Language Model-driven autonomous agent designed to autonomously solve a wide range of tasks with features like autonomy, safety, extensibility, a GUI for easy interaction, and the ability to cooperate with humans | [github](https://github.com/OpenBMB/XAgent) | [demo](https://www.youtube.com/watch?v=QGkpd-tsFPA) | [docs](https://xagent-doc.readthedocs.io/en/latest/) | [blog](https://blog.x-agent.net/blog/xagent/)
 
+1. **Fine**: Fine.dev offers AI-powered agents designed to automate software development tasks, seamlessly integrating into engineering teams to manage tedious tasks, technical debt, code reviews, and migrations, while customizing to project needs and learning from team feedback for improved efficiency | [website](https://www.fine.dev) | [discord](https://discord.gg/nxW8sA5yqe) | [docs](https://docs.fine.dev/)
+
 ## AI Agents + Development Frameworks
 
 Here's an awesome list of agentic AI development libraries or frameworks:
+
+1. **Enact**: Enact is a Python framework for building generative software that integrates machine learning models or APIs, offering features like tracking and replaying executions, asynchronous flows, and higher-order generative processes | [github](https://github.com/agentic-ai/enact)
+
+1. **Lumos**: Lumos introduces a modular, open-source language agent framework with unified data formats that competes with or outperforms GPT-series and larger agents across various complex interactive tasks | [github](https://github.com/allenai/lumos) | [website](https://allenai.github.io/lumos/) | [model](https://huggingface.co/models?sort=trending&search=ai2lumos) | [data](https://huggingface.co/datasets?sort=trending&search=ai2lumos) | [announcement](https://twitter.com/billyuchenlin/status/1724519911614300390?s=61&t=FyWExVfnr8YanWV5YzaPjg)
+
+1. **TaskingAI**:: TaskingAI is a platform enhancing AI-native app development with Firebase-like simplicity, offering an all-in-one LLM platform with intuitive project management, BaaS-inspired workflow, and customizable integration for developing GPTs-like multi-tenant applications | [github](https://github.com/TaskingAI/TaskingAI) | [website](https://www.tasking.ai/)
 
 1. **AutoAct**: AutoAct is an automatic agent learning framework that synthesizes planning trajectories without large-scale data or closed-source models, using a division-of-labor strategy for task completion, demonstrating superior or comparable performance in experiments | [github](https://github.com/zjunlp/AutoAct) | [website](https://www.zjukg.org/project/AutoAct/) | [paper](https://arxiv.org/abs/2401.05268) | [announcement](https://twitter.com/zxlzr/status/1745412748023128565)
 
@@ -264,6 +278,12 @@ Here's an awesome list of agent-friendly prompt engineering techniques:
 Here's an awesome list of languages optimized for LLMs:
 
 1. **LMQL**: LMQL is a Python-based programming language for large language models, allowing seamless integration of LLMs into code with advanced features like conditional logic, constraints, and multi-model support | [github](https://github.com/eth-sri/lmql) | [website](https://lmql.ai/)
+
+## Large Language Models (LLMs) Optimized for Function Calling
+
+Here's an awesome list of LLMs optimized for function calling:
+
+1. **Command R+ by Cohere**: Cohere introduces Command R+, an advanced, scalable LLM optimized for enterprise needs with advanced RAG, multilingual support, and sophisticated tool-use capabilities for automating complex business workflows, available first on Microsoft Azure | [announcement](https://txt.cohere.com/command-r-plus-microsoft-azure/) | [docs](https://docs.cohere.com/docs/command-r)
 
 ## Hire Us
 
