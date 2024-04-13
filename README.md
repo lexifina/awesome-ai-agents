@@ -275,6 +275,8 @@ Here's an awesome list of LLMs with function calling (aka tools) which unlocks B
 
 1. **Vector Stores as Tools**: Langchain features VectorDBQAChain, which integrates LLMs and vector databases into agent tools for enhanced question-answering capabilities by leveraging data ingested into vector stores | [notebook](https://js.langchain.com/docs/modules/agents/tools/how_to/agents_with_vectorstores)
 
+1. **Tools by Taskade**: Enable your agents with the right set of tools to get the job done: web search (allow the agent to browse the web), WolframAlpha (enhance the agent's computational skills), add-ons (enable additional tools and extensions) | [docs](https://help.taskade.com/en/articles/8958457-custom-ai-agents#h_c9a93fc5b9)
+
 ## AI Agents + User Interface Development
 
 1. **AI SDK by Vercel**: The Vercel AI SDK is an open-source library for creating AI-powered conversational interfaces, supporting multiple frameworks and languages, with built-in adapters for major AI services | [announcement](https://vercel.com/blog/introducing-the-vercel-ai-sdk) | [website](https://sdk.vercel.ai/docs) | [github](https://github.com/vercel/ai) | [github examples](https://github.com/vercel/ai/tree/main/examples)
