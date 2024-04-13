@@ -40,7 +40,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 1. **Devon (previously Gilfoyle)**: Devon, not Devin, aims to perfect code correction for fill-in-the-middle, bug spotting, and completion tasks, using JSON for metadata in edits, and incorporates looping until user termination in function updates | [github](https://github.com/entropy-research/Devon)
 
-1. **Bland**: Bland AI offers a platform for building and scaling AI-powered phone agents capable of automating diverse call tasks across various industries, featuring easy integration, live data context, custom voices, and dedicated infrastructure for enterprise reliability | [website](https://www.bland.ai/) | [twitter](https://twitter.com/usebland)
+1. **Bland**: Bland AI offers a platform for building and scaling AI-powered phone agents, featuring easy integration, live data context, custom voices, and dedicated infrastructure. Tech stack includes LLM: Claude Instant, Transcription: Whisper (OpenAI), TTS: ElevenLabs | [website](https://www.bland.ai/) | [twitter](https://twitter.com/usebland)
 
 1. **Data Questionnaire Agent**: A chatbot designed to query users on data integration practices, offering advice based on responses, utilizing a modified Chainlit library for operation | [github](https://github.com/onepointconsulting/data-questionnaire-agent)
 
