@@ -40,8 +40,6 @@ The code that builds this repository was written with AI tools. No model output 
 
 1. **Devon (previously Gilfoyle)**: Devon, not Devin, aims to perfect code correction for fill-in-the-middle, bug spotting, and completion tasks, using JSON for metadata in edits, and incorporates looping until user termination in function updates | [github](https://github.com/entropy-research/Devon)
 
-1. **Bland**: Bland AI offers a platform for building and scaling AI-powered phone agents, featuring easy integration, live data context, custom voices, and dedicated infrastructure. Tech stack includes LLM: Claude Instant, Transcription: Whisper (OpenAI), TTS: ElevenLabs | [website](https://www.bland.ai/) | [twitter](https://twitter.com/usebland)
-
 1. **Data Questionnaire Agent**: A chatbot designed to query users on data integration practices, offering advice based on responses, utilizing a modified Chainlit library for operation | [github](https://github.com/onepointconsulting/data-questionnaire-agent)
 
 1. **GitWit**: GitWit is an online tool that accelerates web app development with AI, supporting React, Tailwind, and NodeJS, boasting a 3X speed increase and over 1000 projects generated | [website](https://gitwit.dev/) | [discord](https://discord.gitwit.dev/) | [github profile](https://github.com/gitwitorg)
@@ -88,6 +86,14 @@ The code that builds this repository was written with AI tools. No model output 
 1. **XAgent**: XAgent is an open-source, experimental Large Language Model-driven autonomous agent designed to autonomously solve a wide range of tasks with features like autonomy, safety, extensibility, a GUI for easy interaction, and the ability to cooperate with humans | [github](https://github.com/OpenBMB/XAgent) | [demo](https://www.youtube.com/watch?v=QGkpd-tsFPA) | [docs](https://xagent-doc.readthedocs.io/en/latest/) | [blog](https://blog.x-agent.net/blog/xagent/)
 
 1. **Fine**: Fine.dev offers AI-powered agents designed to automate software development tasks, seamlessly integrating into engineering teams to manage tedious tasks, technical debt, code reviews, and migrations, while customizing to project needs and learning from team feedback for improved efficiency | [website](https://www.fine.dev) | [discord](https://discord.gg/nxW8sA5yqe) | [docs](https://docs.fine.dev/)
+
+## AI Agents + Phone Calling + Function Calling
+
+1. **Bland**: Bland AI offers a platform for building and scaling AI-powered phone agents, featuring easy integration, live data context, custom voices, and dedicated infrastructure. Tech stack includes LLM: Claude Instant, Transcription: Whisper (OpenAI), TTS: ElevenLabs | [website](https://www.bland.ai/) | [twitter](https://twitter.com/usebland)
+
+1. **Synthflow AI**: Synthflow is a platform enabling the creation of human-like conversational AI voice agents with no-code customization, integrating directly with apps like HubSpot and Eleven Labs for voice services | [website](https://synthflow.ai/) | [docs](https://docs.synthflow.ai/)
+
+1. **Vapi**: Vapi is a developer-friendly platform that enables the rapid creation, testing, and deployment of voicebots, revolutionizing voice AI integration with seamless support from voice providers like PlayHT | [website](https://vapi.ai/) | [discord](https://discord.gg/pUFNcf2WmH) | [twitter](https://twitter.com/Vapi_AI) | [linkedin](https://www.linkedin.com/company/vapi-ai) | [docs](https://docs.vapi.ai)
 
 ## AI Agents + Development Frameworks
 
