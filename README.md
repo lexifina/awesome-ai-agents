@@ -87,6 +87,12 @@ The code that builds this repository was written with AI tools. No model output 
 
 1. **Fine**: Fine.dev offers AI-powered agents designed to automate software development tasks, seamlessly integrating into engineering teams to manage tedious tasks, technical debt, code reviews, and migrations, while customizing to project needs and learning from team feedback for improved efficiency | [website](https://www.fine.dev) | [discord](https://discord.gg/nxW8sA5yqe) | [docs](https://docs.fine.dev/)
 
+## AI Agents + Long-Term Memory:
+
+1. **MemGPT**: MemGPT introduces a customizable AI chatbot framework with self-editing memory and access to unlimited data, promoting perpetual, context-rich conversations | [website](https://memgpt.ai/) | [github](https://github.com/cpacker/MemGPT/)
+
+1. **Zep**: Zep is a long-term memory service for AI assistants that enhances recall, understanding, and data extraction from chat histories to power personalized AI experiences | [website](https://www.getzep.com/) | [github](https://github.com/getzep/zep/)
+
 ## AI Agents + Phone Calling:
 
 1. **Bland**: Bland AI offers a platform for building and scaling AI-powered phone agents, featuring easy integration, live data context, custom voices, and dedicated infrastructure. Tech stack includes LLM: Claude Instant, Transcription: Whisper (OpenAI), TTS: ElevenLabs | [website](https://www.bland.ai/) | [twitter](https://twitter.com/usebland)
@@ -124,8 +130,6 @@ Here's an awesome list of agentic AI development libraries or frameworks:
 1. **AGiXT**: AGiXT is an advanced AI Automation Platform designed to enhance AI instruction management and task execution across various providers, incorporating features like adaptive memory, smart instruct, and a versatile plugin system to push the boundaries of AI technology towards achieving Artificial General Intelligence (AGI) | [github](https://github.com/Josh-XT/AGiXT) | [website](https://agixt.com/)
 
 1. **Cognee**: Cognee is an open-source framework aimed at simplifying data processing for large language models (LLMs) by creating knowledge graphs and data models, offering tools for information addition, knowledge creation, and similarity-based search | [github](https://github.com/topoteretes/cognee)
-
-1. **MemGPT**: MemGPT introduces a customizable AI chatbot framework with self-editing memory and access to unlimited data, promoting perpetual, context-rich conversations | [website](https://memgpt.ai/) | [github](https://github.com/cpacker/MemGPT/)
 
 1. **Adala**: Adala is a framework for autonomous data labeling agents, supporting Python 3.8 to 3.11, with features for customizable, intelligent data processing and integration into Python Notebooks | [github](https://github.com/HumanSignal/Adala)
 
