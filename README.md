@@ -269,7 +269,7 @@ Here's an awesome list of LLMs with function calling (aka tools) which unlocks B
 
 1. **Evolutionary Model Merge by Sakana AI**: Sakana AI's evolutionary model merge (EMM) combines 500,000 open-source models using evolutionary techniques to create new foundation models, achieving groundbreaking results without being explicitly optimized for specific benchmarks, marking a significant step toward AGI by empowering AI with combined knowledge akin to Retrieval Augmented Generation | [announcement](https://twitter.com/AlphaSignalAI/status/1771201081734811797) | [github](https://github.com/SakanaAI/evolutionary-model-merge/)
 
-## AI Agents + Tool/Function Calling
+## AI Agents + Tool Calling (Function Calling)
 
 1. **Composio**: Composio enables quick integration of 90+ tools for developers and agents, offering managed authentication, easy testing, and up-to-date APIs to simplify development and enhance functionality | [demo](https://x.com/AlexReibman/status/1772776340368081211) | [yet another demo](https://www.youtube.com/watch?v=ujxKzS0b5qg) | [website](https://www.composio.dev/) | [docs](https://docs.composio.dev/) | [blog](https://blog.composio.dev/) | [github profile](https://github.com/SamparkAI)
 
@@ -284,6 +284,8 @@ Here's an awesome list of LLMs with function calling (aka tools) which unlocks B
 1. **Tools by Taskade**: Enable your agents with the right set of tools to get the job done: web search (allow the agent to browse the web), WolframAlpha (enhance the agent's computational skills), add-ons (enable additional tools and extensions) | [docs](https://help.taskade.com/en/articles/8958457-custom-ai-agents#h_c9a93fc5b9)
 
 1. **Custom Tools by Bland AI**: Custom tools by Bland AI enable an agent to interact with any web API mid-call to perform actions like sending messages, scheduling appointments, creating support tickets, or updating CRM systems | [docs](https://docs.bland.ai/tutorials/custom-tools#creating-your-custom-tool)
+
+1. **TypeChat**: TypeChat is a library that facilitates building natural language interfaces by using schema engineering as an alternative to traditional function calling in LLMs, avoiding JSON schema-based constraints | [github](https://github.com/microsoft/TypeChat)
 
 ## AI Agents + User Interface Development
 
