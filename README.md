@@ -269,7 +269,7 @@ Here's an awesome list of LLMs with function calling (aka tools) which unlocks B
 
 1. **Evolutionary Model Merge by Sakana AI**: Sakana AI's evolutionary model merge (EMM) combines 500,000 open-source models using evolutionary techniques to create new foundation models, achieving groundbreaking results without being explicitly optimized for specific benchmarks, marking a significant step toward AGI by empowering AI with combined knowledge akin to Retrieval Augmented Generation | [announcement](https://twitter.com/AlphaSignalAI/status/1771201081734811797) | [github](https://github.com/SakanaAI/evolutionary-model-merge/)
 
-## AI Agents + Tool Use (Function Calling)
+## AI Agents + Tool/Function Calling
 
 1. **Composio**: Composio enables quick integration of 90+ tools for developers and agents, offering managed authentication, easy testing, and up-to-date APIs to simplify development and enhance functionality | [demo](https://x.com/AlexReibman/status/1772776340368081211) | [yet another demo](https://www.youtube.com/watch?v=ujxKzS0b5qg) | [website](https://www.composio.dev/) | [docs](https://docs.composio.dev/) | [blog](https://blog.composio.dev/) | [github profile](https://github.com/SamparkAI)
 
