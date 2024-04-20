@@ -87,6 +87,8 @@ The code that builds this repository was written with AI tools. No model output 
 
 1. **Fine**: Fine.dev offers AI-powered agents designed to automate software development tasks, seamlessly integrating into engineering teams to manage tedious tasks, technical debt, code reviews, and migrations, while customizing to project needs and learning from team feedback for improved efficiency | [website](https://www.fine.dev) | [discord](https://discord.gg/nxW8sA5yqe) | [docs](https://docs.fine.dev/)
 
+1. **Agent by Stately AI**: Stately Agent is a software for building intelligent agents that interact via chat and events, with examples including joke generation, tic-tac-toe, and weather querying, requiring installation and an OpenAI API key | [website](https://stately.ai/agent) | [github](https://github.com/statelyai/agent/) | [twitter](https://twitter.com/statelyai) | [discord](https://discord.gg/xstate) | [youtube](https://youtube.com/c/statelyai)
+
 ## AI Agents + Long-Term Memory:
 
 1. **MemGPT**: MemGPT introduces a customizable AI chatbot framework with self-editing memory and access to unlimited data, promoting perpetual, context-rich conversations | [website](https://memgpt.ai/) | [github](https://github.com/cpacker/MemGPT/)
