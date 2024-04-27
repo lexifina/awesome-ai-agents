@@ -331,7 +331,7 @@ Here's an awesome list of LLMs with function calling (aka tools) which unlocks B
 
 1. **DeepInfra**: DeepInfra is a comprehensive platform that simplifies the deployment and management of machine learning models, offering a range of open-source models for tasks like text generation and embeddings, with easy integration through REST API calls | [website](https://deepinfra.com)
 
-1. **Groq**: Groq introduces a game-changing AI processor, emphasizing speed, efficiency, and ease of use, aimed at enhancing GenAI inference, particularly for real-time applications while hosting LLaMA3 8b (Meta), LLaMA3 70b (Meta), Mixtral 8x7b (Mistral), Gemma 7b (Google) models | [API docs](https://console.groq.com/docs)
+1. **Groq**: Groq introduces a game-changing AI processor, emphasizing speed, efficiency, and ease of use, aimed at enhancing GenAI inference, particularly for real-time applications while hosting LLaMA3 8b (Meta), LLaMA3 70b (Meta), Mixtral 8x7b (Mistral), Gemma 7b (Google) models | [API docs](https://console.groq.com/docs) | [github profile](https://github.com/groq)
 
 ## AI Agents + Prompt Engineering
 
@@ -352,12 +352,6 @@ Here's an awesome list of LLMs which support function calling (or tool use):
 1. **GPT models by OpenAI**: Function calling or tool use is supported with the following models: `gpt-4-turbo`, `gpt-4-turbo-2024-04-09`, `gpt-4-turbo-preview`, `gpt-4-0125-preview`, `gpt-4-1106-preview`, `gpt-4`, `gpt-4-0613`, `gpt-3.5-turbo`, `gpt-3.5-turbo-0125`, `gpt-3.5-turbo-1106`, and `gpt-3.5-turbo-0613` | [docs](https://platform.openai.com/docs/guides/function-calling)
 
 1. **Command R+ by Cohere**: Cohere introduces Command R+, an advanced, scalable LLM optimized for enterprise needs with advanced RAG, multilingual support, and sophisticated tool-use capabilities for automating complex business workflows, available first on Microsoft Azure | [announcement](https://txt.cohere.com/command-r-plus-microsoft-azure/) | [docs](https://docs.cohere.com/docs/command-r)
-
-## LLMs + Hosting Providers
-
-Here's an awesome list of LLM providers:
-
-1. **Groq**: Groq provides a Python library for easy access to its ultra-fast LLM platforms like Llama 3, enabling solutions for low-latency applications which significantly enhance the speed and efficiency of executing complex computational workflows | [github](https://github.com/groq/groq-python/) | [website](https://groq.com/)
 
 ## Hire Me
 
