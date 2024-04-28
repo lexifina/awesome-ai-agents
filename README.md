@@ -365,6 +365,12 @@ Here's an awesome list of phone number providers that can be used by voice agent
 
 1. **Vonage**: Vonage is a leading provider of phone services that offers a range of features and options for residential and business customers, including local, toll-free, and international numbers, as well as virtual receptionist and call management capabilities | [website](https://vonage.com/)
 
+## AI Agents + Web Browsing Frameworks
+
+Here's an awesome list of web browsing frameworks that support headless mode:
+
+1. **Browserbase**: Browserbase offers a managed headless web browser API with robust features like session recording, logging, and debugging, ensuring secure connections to isolated web browsers for efficient issue resolution | [twitter](https://twitter.com/browserbasehq) | [website](https://www.browserbase.com/)
+
 ## Hire Me
 
 [Schedule a discovery call](https://cal.com/produvia/discovery-call) with me
