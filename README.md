@@ -371,6 +371,12 @@ Here's an awesome list of web browsing frameworks that support headless mode:
 
 1. **Browserbase**: Browserbase offers a managed headless web browser API with robust features like session recording, logging, and debugging, ensuring secure connections to isolated web browsers for efficient issue resolution | [twitter](https://twitter.com/browserbasehq) | [website](https://www.browserbase.com/)
 
+## AI Agents + Assistants API
+
+1. **Astra Assistants API**: The `astra-assistants-api` provides a backend implementation of the OpenAI Assistants API with support for various features like persistent threads, files, assistants, streaming, function calling, and more, utilizing AstraDB powered by Apache Cassandra and jvector, and is compatible with existing OpenAI apps by changing a single line of code | [github](https://github.com/datastax/astra-assistants-api)
+
+1. **Streaming Assistants**: The `streaming-assistants` library on GitHub enables streaming for OpenAI Assistants API using Astra Assistants, providing a workaround for the lack of streaming support in the official OpenAI Assistants API | [github](https://github.com/phact/streaming-assistants)
+
 ## Hire Me
 
 [Schedule a discovery call](https://cal.com/produvia/discovery-call) with me
