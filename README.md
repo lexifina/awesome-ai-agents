@@ -383,6 +383,10 @@ Here's an awesome list of web browsing frameworks that support headless mode:
 
 1. **Browserbase**: Browserbase offers a managed headless web browser API with robust features like session recording, logging, and debugging, ensuring secure connections to isolated web browsers for efficient issue resolution | [twitter](https://twitter.com/browserbasehq) | [website](https://www.browserbase.com/)
 
+## AI Agents + Terminal
+
+1. **elia**: Keyboard-centric terminal user interface for interacting with large language models (LLMs) like ChatGPT, Claude, Llama 3, Phi 3, Mistral, and Gemma, offering benefits such as efficient, terminal-based interaction, easy switching between multiple models, local model support, and the ability to store conversations in a local SQLite database | [github](https://github.com/darrenburns/elia)
+
 ## AI Agents + Assistants API
 
 1. **Astra Assistants API**: The `astra-assistants-api` provides a backend implementation of the OpenAI Assistants API with support for various features like persistent threads, files, assistants, streaming, function calling, and more, utilizing AstraDB powered by Apache Cassandra and jvector, and is compatible with existing OpenAI apps by changing a single line of code | [github](https://github.com/datastax/astra-assistants-api)
