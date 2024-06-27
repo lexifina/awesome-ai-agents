@@ -277,6 +277,10 @@ Here's an awesome list of providers who host speech-to-text (STT) models for you
 
 1. **LocalGPT**: LocalGPT is an open-source project for secure, private interactions with documents locally, featuring comprehensive model support, embeddings, API for RAG applications, and GUI options, with a focus on privacy and local data processing | [github](https://github.com/PromtEngineer/localGPT)
 
+## AI Agents + Real-Time
+
+1. **LiveKit Agents**: An open-source framework for building real-time, programmable participants that run on servers, enabling easy integration with LiveKit WebRTC sessions for processing or generating audio, video, and data streams | [GitHub](https://github.com/livekit/agents) | [docs](https://docs.livekit.io/agents/) | [demo](https://kitt.livekit.io)
+
 ## AI Agents + Bitcoin
 
 Here's an awesome list of LLMs with function calling (aka tools) which unlocks Bitcoin payments:
