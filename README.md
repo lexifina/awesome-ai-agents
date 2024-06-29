@@ -21,7 +21,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### 01
 <div><a href="https://github.com/OpenInterpreter/01"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/OpenInterpreter/01?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #c5b3b5; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Hardware (Wearables)</span></div>
+<div>`Hardware (Wearables) c5b3b5`</div>
 
 <p>The '01 Project' by Open Interpreter is an open-source initiative focused on creating an ecosystem for AI devices, aiming to become the GNU/Linux in this domain, with details on its experimental status, software, hardware, and a speech-to-speech interface based on a code-interpreting language model for dynamic interactions</p>
 
@@ -30,7 +30,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Adala
 <div><a href="https://github.com/HumanSignal/Adala"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/HumanSignal/Adala?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>Adala is a framework for autonomous data labeling agents, supporting Python 3.8 to 3.11, with features for customizable, intelligent data processing and integration into Python Notebooks</p>
 
@@ -39,7 +39,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Agency Swarm by VRSEN
 <div><a href="https://github.com/VRSEN/agency-swarm"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/VRSEN/agency-swarm?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>Agency Swarm is a framework designed to automate AI agencies by creating a swarm of collaborative agents with customizable roles and functionalities, aiming to simplify the agent creation process and make automation more intuitive</p>
 
@@ -48,7 +48,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Agent by Stately AI
 <div><a href="https://github.com/statelyai/agent/"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/statelyai/agent?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>Stately Agent is a software for building intelligent agents that interact via chat and events, with examples including joke generation, tic-tac-toe, and weather querying, requiring installation and an OpenAI API key</p>
 
@@ -57,14 +57,14 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Agent Protocol
 <div><a href="https://github.com/AI-Engineer-Foundation/agent-protocol"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/AI-Engineer-Foundation/agent-protocol?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #91693e; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Standardization</span></div>
+<div>`Standardization 91693e`</div>
 
 <p><a href="https://agentprotocol.ai/">website</a> | <a href="https://www.aie.foundation/">website</a> | <a href="https://github.com/AI-Engineer-Foundation/agent-protocol">github</a> | <a href="https://github.com/AI-Engineer-Foundation">github profile</a></p>
 </div>
 
 ### Agent Tools
 <div><a href="https://github.com/aibtcdev/agent-tools-ts"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/aibtcdev/agent-tools-ts?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #d023ec; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Bitcoin</span></div>
+<div>`Bitcoin d023ec`</div>
 
 <p>Typescript tools for Bitcoin/Stacks blockchain interaction, utilizing Bun.js and Stacks.js, with a focus on AI integration</p>
 
@@ -73,7 +73,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### AgentBench
 <div><a href="https://github.com/THUDM/AgentBench"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/THUDM/AgentBench?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #311bec; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Evaluation Frameworks</span></div>
+<div>`Evaluation Frameworks 311bec`</div>
 
 <p>AgentBench v0.2 is a benchmark designed to evaluate Large Language Models as agents across a diverse set of environments, enhancing framework usability and extending model evaluations</p>
 
@@ -82,42 +82,42 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### AgentGPT by Reworkd
 <div><a href="https://github.com/reworkd/AgentGPT"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/reworkd/AgentGPT?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p><a href="https://github.com/reworkd/AgentGPT">github</a> | <a href="https://github.com/reworkd">github profile</a></p>
 </div>
 
 ### Agentive
 <div><a href="https://agentivehub.com/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p><a href="https://agentivehub.com/">website</a></p>
 </div>
 
 ### AgentLabs
 <div><a href="https://github.com/agentlabs-inc/agentlabs"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/agentlabs-inc/agentlabs?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p><a href="https://github.com/agentlabs-inc/agentlabs">github</a> | <a href="https://www.agentlabs.dev/">website</a> | <a href="https://docs.agentlabs.dev/">docs</a></p>
 </div>
 
 ### AgentOps
 <div><a href="https://github.com/AgentOps-AI/agentops"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/AgentOps-AI/agentops?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #311bec; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Evaluation Frameworks</span></div>
+<div>`Evaluation Frameworks 311bec`</div>
 
 <p><a href="https://github.com/AgentOps-AI/agentops">github</a> | <a href="https://www.agentops.ai/">website</a> | <a href="https://docs.agentops.ai">docs</a> | <a href="https://discord.gg/mKW3ZhN9p2">discord</a> | <a href="https://x.com/AlexReibman/status/1772771418780176674">demo</a></p>
 </div>
 
 ### AgentOS
 <div><a href="https://github.com/smartcomputer-ai/agent-os"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/smartcomputer-ai/agent-os?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p><a href="https://github.com/smartcomputer-ai/agent-os">github</a></p>
 </div>
 
 ### Agents by AI Waves
 <div><a href="https://github.com/aiwaves-cn/agents"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/aiwaves-cn/agents?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>Agents is an open-source framework for building autonomous language agents with features including long-short term memory, tool usage, web navigation, multi-agent communication, human-agent interaction, and symbolic control, allowing customization through natural language config files and deployment in various interfaces</p>
 
@@ -126,7 +126,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Agents by Hugging Face
 <div><a href="https://huggingface.co/docs/transformers/main_classes/agent"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>Hugging Face's Transformers Agents provide three main types: HfAgent for inference with open-source models, LocalAgent for using local models and tokenizers, and OpenAiAgent for access to OpenAI's closed models, enabling code generation and other AI tasks with varying levels of customization and local or remote execution</p>
 
@@ -135,7 +135,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Agentsy
 <div><a href="https://x.com/AnnieLiao_2000/status/1792175318595453046"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #a62299; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Build Club</span></div>
+<div>`Build Club a62299`</div>
 
 <p>Agentsy is an AI-driven platform designed to double team capacity by enhancing efficiency and creativity, starting with operations use cases like real estate</p>
 
@@ -144,7 +144,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### AgentVerse
 <div><a href="https://github.com/OpenBMB/AgentVerse"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/OpenBMB/AgentVerse?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>AgentVerse is an Apache2-licensed Python framework for deploying multiple LLM-based agents in various applications, offering task-solving and simulation frameworks for collaborative task accomplishment and behavior observation among agents</p>
 
@@ -153,7 +153,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### AgentX
 <div><a href="https://chatagentx.com/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>AgentX is an AI-powered sales assistant designed to enhance sales strategies and efficiency through advanced features like a Memory Module and Online Mode, leveraging industry best practices for smarter selling</p>
 
@@ -162,7 +162,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### AGiXT
 <div><a href="https://github.com/Josh-XT/AGiXT"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/Josh-XT/AGiXT?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>AGiXT is an advanced AI Automation Platform designed to enhance AI instruction management and task execution across various providers, incorporating features like adaptive memory, smart instruct, and a versatile plugin system to push the boundaries of AI technology towards achieving Artificial General Intelligence (AGI)</p>
 
@@ -171,7 +171,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### AI Agent Assist by DialPad
 <div><a href="https://www.dialpad.com/ai-labs/ai-agent-assist/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>Dialpad introduces Ai Agent Assist, offering real-time, Ai-powered answers to enhance customer service through deep integrations, reducing agent ramp time, and providing actionable insights with out-of-the-box productivity</p>
 
@@ -180,14 +180,14 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### AI Agent Crew
 <div><a href="https://github.com/aibtcdev/ai-agent-crew"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/aibtcdev/ai-agent-crew?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #d023ec; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Bitcoin</span></div>
+<div>`Bitcoin d023ec`</div>
 
 <p><a href="https://github.com/aibtcdev/ai-agent-crew">github</a> | <a href="https://github.com/aibtcdev">github profile</a> | <a href="https://aibtc.dev/">website</a> | <a href="https://discord.gg/5DJaBrf">discord</a></p>
 </div>
 
 ### AI Assistant by Deco
 <div><a href="https://deco.cx/ai-assistant"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>Deco provides a GPT-powered, multilingual AI Sales Assistant designed to personalize and automate the shopping experience, boost sales, and increase operational efficiency for online stores</p>
 
@@ -196,14 +196,14 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### AI Researcher
 <div><a href="https://github.com/mshumer/ai-researcher"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/mshumer/ai-researcher?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://github.com/mshumer/ai-researcher">github</a> | <a href="https://twitter.com/i/web/status/1776341679617745126">announcement</a> | <a href="https://app.hyperwriteai.com/personalassistant/tool/b40d5925-4780-4eed-9f69-a03ae931de37">website</a></p>
 </div>
 
 ### AI SDK by Vercel
 <div><a href="https://github.com/vercel/ai"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/vercel/ai?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #8714c8; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">UI Development</span></div>
+<div>`UI Development 8714c8`</div>
 
 <p>The Vercel AI SDK is an open-source library for creating AI-powered conversational interfaces, supporting multiple frameworks and languages, with built-in adapters for major AI services</p>
 
@@ -212,7 +212,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### AI Studio by Azure
 <div><a href="https://azure.microsoft.com/en-us/products/ai-studio"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #ab2e2a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">No-Code Development Frameworks</span></div>
+<div>`No-Code Development Frameworks ab2e2a`</div>
 
 <p>Azure AI Studio offers a platform for developing generative AI applications and custom copilots, featuring prebuilt models, training capabilities, free Azure Cosmos DB access for 90 days, and built-in security with no extra charge during preview</p>
 
@@ -221,14 +221,14 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Aider
 <div><a href="https://github.com/paul-gauthier/aider"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/paul-gauthier/aider?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://github.com/paul-gauthier/aider">github</a></p>
 </div>
 
 ### aifs
 <div><a href="https://github.com/OpenInterpreter/aifs"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/OpenInterpreter/aifs?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #1a2b00; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Function Calling</span></div>
+<div>`Function Calling 1a2b00`</div>
 
 <p>AIFS offers a simple and efficient local semantic search capability for folders, leveraging Unstructured.IO for advanced data processing and ChromaDB for fast, similarity-based searching of embeddings</p>
 
@@ -237,7 +237,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### AIOS
 <div><a href="https://github.com/agiresearch/AIOS"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/agiresearch/AIOS?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>AIOS by AGI Research is an LLM Agent Operating System which enables an operating system 'with soul' -- an important step towards AGI</p>
 
@@ -246,14 +246,14 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Anthropic
 <div><a href="https://www.anthropic.com/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #8f89f9; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Model Providers</span></div>
+<div>`Model Providers 8f89f9`</div>
 
 <p><a href="https://www.anthropic.com/">website</a> | <a href="https://docs.anthropic.com/claude/">docs</a></p>
 </div>
 
 ### AnyBiz
 <div><a href="https://anybiz.io"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>AnyBiz offers AI-driven sales agents that enhance sales strategies through intelligent automation, continuous learning, and hyper-personalization, operating 24/7 without breaks</p>
 
@@ -262,21 +262,21 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Anyscale
 <div><a href="https://www.anyscale.com/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #8f89f9; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Model Providers</span></div>
+<div>`Model Providers 8f89f9`</div>
 
 <p><a href="https://www.anyscale.com/">website</a> | <a href="https://docs.anyscale.com/">docs</a></p>
 </div>
 
 ### Aomni
 <div><a href="https://www.aomni.com/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://www.aomni.com/">website</a> | <a href="https://twitter.com/aomniapp">twitter</a> | <a href="https://x.com/AtomSilverman/status/1781402688078622874">demo</a></p>
 </div>
 
 ### AppAgent
 <div><a href="https://github.com/mnotgod96/AppAgent"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/mnotgod96/AppAgent?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #f170aa; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Mobile-Friendly Frameworks</span></div>
+<div>`Mobile-Friendly Frameworks f170aa`</div>
 
 <p>AppAgent is a mobile-friendly LLM-based multimodal agent framework developed to operate smartphone apps, enabling human-like interactions for a wide range of applications without system back-end access</p>
 
@@ -285,14 +285,14 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Assistants API by OpenAI
 <div><a href="https://platform.openai.com/docs/assistants/overview"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #550e04; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Assistants API</span></div>
+<div>`Assistants API 550e04`</div>
 
 <p><a href="https://platform.openai.com/docs/assistants/overview">docs</a></p>
 </div>
 
 ### Astra Assistants API
 <div><a href="https://github.com/datastax/astra-assistants-api"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/datastax/astra-assistants-api?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #550e04; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Assistants API</span></div>
+<div>`Assistants API 550e04`</div>
 
 <p>The `astra-assistants-api` provides a backend implementation of the OpenAI Assistants API with support for various features like persistent threads, files, assistants, streaming, function calling, and more, utilizing AstraDB powered by Apache Cassandra and jvector, and is compatible with existing OpenAI apps by changing a single line of code</p>
 
@@ -301,7 +301,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### AutoAct
 <div><a href="https://github.com/zjunlp/AutoAct"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/zjunlp/AutoAct?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>AutoAct is an automatic agent learning framework that synthesizes planning trajectories without large-scale data or closed-source models, using a division-of-labor strategy for task completion, demonstrating superior or comparable performance in experiments</p>
 
@@ -310,14 +310,14 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### AutoDev
 <div><a href="https://github.com/unit-mesh/auto-dev"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/unit-mesh/auto-dev?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://github.com/unit-mesh/auto-dev">github</a> | <a href="https://ide.unitmesh.cc">docs</a></p>
 </div>
 
 ### AutoGen by Microsoft
 <div><a href="https://github.com/microsoft/autogen"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/microsoft/autogen?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>AutoGen is a multi-agent conversation framework facilitating the development of next-gen LLM applications, highlighted by various accomplishments and offering enhanced LLM inferences, customizable agents, and comprehensive documentation</p>
 
@@ -326,21 +326,21 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### AutoGen Studio by Microsoft
 <div><a href="https://github.com/microsoft/autogen"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/microsoft/autogen?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p><a href="https://github.com/microsoft/autogen">github</a> | <a href="https://autogen-studio.com">website</a> | <a href="https://www.microsoft.com/en-us/research/project/autogen/">landing page</a> | <a href="https://www.microsoft.com/en-us/research/publication/autogen-enabling-next-gen-llm-applications-via-multi-agent-conversation-framework/">research paper</a></p>
 </div>
 
 ### AutoGPT
 <div><a href="https://github.com/Significant-Gravitas/AutoGPT"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/Significant-Gravitas/AutoGPT?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://github.com/Significant-Gravitas/AutoGPT">github</a> | <a href="https://github.com/Significant-Gravitas">github profile</a></p>
 </div>
 
 ### Axflow
 <div><a href="https://github.com/axflow/axflow"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/axflow/axflow?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>Axflow is a TypeScript framework designed for AI development, offering a modular collection of tools for building natural language applications, and it emphasizes a code-first approach to simplify the integration of LLMs into scalable solutions</p>
 
@@ -349,7 +349,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Azure Speech Service
 <div><a href="https://learn.microsoft.com/en-us/azure/ai-services/speech-service"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #fa4da0; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Voice Providers</span></div>
+<div>`Voice Providers fa4da0`</div>
 
 <p>The Azure Speech service supports a wide range of languages and locales, with over 400 neural voices available in more than 140 languages and locales, including multilingual voices that can speak multiple languages</p>
 
@@ -358,7 +358,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### BabyAGI
 <div><a href="https://github.com/yoheinakajima/babyagi"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/yoheinakajima/babyagi?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>BabyAGI exemplifies an AI-powered task management system utilizing OpenAI and vector databases like Chroma or Weaviate, creating, prioritizing, and executing tasks based on previous outcomes and predefined objectives, with the main function involving an infinite loop where tasks are processed, enriched, and stored using OpenAI's NLP capabilities and Chroma/Weaviate, inspired by the Task-Driven Autonomous Agent concept</p>
 
@@ -367,14 +367,14 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Bananalyzer by Reworkd
 <div><a href="https://github.com/reworkd/bananalyzer"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/reworkd/bananalyzer?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #311bec; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Evaluation Frameworks</span></div>
+<div>`Evaluation Frameworks 311bec`</div>
 
 <p><a href="https://reworkd.ai">website</a> | <a href="https://github.com/reworkd/bananalyzer">github</a></p>
 </div>
 
 ### Bazed
 <div><a href="https://github.com/bazed-ai/bazed-af"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/bazed-ai/bazed-af?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>Bazed Agent Framework, aimed at empowering developers to build autonomous agent swarms without requiring deep Python ML knowledge, is facilitating the creation of sophisticated systems through TypeScript for enhanced autonomy and reliability</p>
 
@@ -383,7 +383,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### BDR Agent by Relevance
 <div><a href="https://relevanceai.com/agents/bdr-agent"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>Relevance AI's flagship BDR Agent is designed to assist sales teams by researching and qualifying leads, engaging in personalized prospecting according to your playbook 24x7, and booking meetings to grow your business without increasing headcount</p>
 
@@ -392,14 +392,14 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Beam
 <div><a href="https://beam.ai/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p><a href="https://beam.ai/">website</a> | <a href="https://twitter.com/join__beam">twitter</a> | <a href="https://www.linkedin.com/company/beam-ai">linkedin</a> | <a href="https://www.youtube.com/@beam-ai">youtube</a></p>
 </div>
 
 ### Bland
 <div><a href="https://www.bland.ai/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #8f5605; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Phone Calling</span></div>
+<div>`Phone Calling 8f5605`</div>
 
 <p>Bland AI offers a platform for building and scaling AI-powered phone agents, featuring easy integration, live data context, custom voices, and dedicated infrastructure. Tech stack includes LLM: Claude Instant, Transcription: Whisper (OpenAI), TTS: ElevenLabs</p>
 
@@ -408,21 +408,21 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Bloop
 <div><a href="https://github.com/BloopAI/bloop"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/BloopAI/bloop?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://github.com/BloopAI/bloop">github</a></p>
 </div>
 
 ### BrainSoup
 <div><a href="https://www.nurgo-software.com/products/brainsoup"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://www.nurgo-software.com/products/brainsoup">website</a> | <a href="https://help.nurgo-software.com/collection/148-brainsoup">docs</a> | <a href="https://twitter.com/Nurgo">twitter</a> | <a href="https://discord.gg/xt7PyCnH9S">discord</a></p>
 </div>
 
 ### BrainSoup Custom Tools
 <div><a href="https://www.nurgo-software.com/products/brainsoup"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #1a2b00; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Function Calling</span></div>
+<div>`Function Calling 1a2b00`</div>
 
 <p>BrainSoup is a multi-agent and multi-LLM native client where users can easily create custom tools for their agents, in any programming language, enabling them to interact with the user's system or any other external service</p>
 
@@ -431,7 +431,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Browserbase
 <div><a href="https://twitter.com/browserbasehq"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #e2765b; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Web Browsing Frameworks</span></div>
+<div>`Web Browsing Frameworks e2765b`</div>
 
 <p>Browserbase offers a managed headless web browser API with robust features like session recording, logging, and debugging, ensuring secure connections to isolated web browsers for efficient issue resolution</p>
 
@@ -440,14 +440,14 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### BrowserGPT
 <div><a href="https://github.com/mayt/BrowserGPT"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/mayt/BrowserGPT?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://github.com/mayt/BrowserGPT">github</a> | <a href="https://github.com/mayt">github profile</a></p>
 </div>
 
 ### BrowsingAgent by Agency Swarm
 <div><a href="https://github.com/VRSEN/agency-swarm/tree/main/agency_swarm/agents/BrowsingAgent"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/VRSEN/agency-swarm?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>BrowsingAgent, an AI web navigation tool, has been integrated into the Agency Swarm framework to enable human-like browsing capabilities for automated AI operations</p>
 
@@ -456,7 +456,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Cadea
 <div><a href="https://www.cadea.ai/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #d5a2a8; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Safety Guardrails (Safeguarding)</span></div>
+<div>`Safety Guardrails (Safeguarding) d5a2a8`</div>
 
 <p>Cadea offers a secure AI platform for businesses, providing solutions against prompt injection, data breaches, and ensuring content safety through end-to-end security, access controls, and integration with major identity providers</p>
 
@@ -465,7 +465,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Cal.ai
 <div><a href="https://github.com/calcom/cal.com/tree/main/apps/ai"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/calcom/cal.com?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>Cal.ai is an open-source AI scheduling assistant that manages email communications for booking, rearranging, and inquiring about meetings, leveraging a LangChain Agent Executor and MailParser for efficient scheduling without API key exposure</p>
 
@@ -474,7 +474,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### CAMEL
 <div><a href="https://github.com/camel-ai/camel"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/camel-ai/camel?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>CAMEL (Communicative Agents for Mind Exploration of Large Language Model Society) is an open-source library designed for studying autonomous and communicative agents, facilitating research in understanding their behaviors, capabilities, and potential risks through scalable techniques and cooperative frameworks, including role-playing, with extensive documentation, examples, and datasets, while also supporting integration with open-source models as backends for diverse applications</p>
 
@@ -483,7 +483,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Central by Zapier
 <div><a href="https://zapier.com/blog/introducing-zapier-central-ai-bots/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>Zapier Central is an AI workspace designed to automate tasks across 6,000+ apps with AI bots, offering capabilities like live data connection, AI automation, and interaction with data sources for businesses and individual productivity enhancements</p>
 
@@ -492,7 +492,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### ChartGPT
 <div><a href="https://chartgpt.io"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>ChartGPT offers AI-driven services like table summarization, charting, and code generation, featuring pay-as-you-go pricing, trusted by major companies, emphasizing data security, ease of use, and 24/7 customer support</p>
 
@@ -501,7 +501,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### ChatDev
 <div><a href="https://github.com/OpenBMB/ChatDev"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/OpenBMB/ChatDev?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>ChatDev is a virtual software company utilizing intelligent agents to revolutionize the digital world through programming, offering a highly customizable framework and integrating innovative approaches like Experiential Co-Learning, Docker support, Git management, and Human-Agent Interaction</p>
 
@@ -510,14 +510,14 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### ChatGPT
 <div><a href="https://chatgpt.com/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://chatgpt.com/">website</a></p>
 </div>
 
 ### Claude 3 Artifacts by PierrunoYT
 <div><a href="https://github.com/PierrunoYT/claude-3-artifacts"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/PierrunoYT/claude-3-artifacts?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #8714c8; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">UI Development</span></div>
+<div>`UI Development 8714c8`</div>
 
 <p>An open-source Flask-React chat application that interacts with Claude AI, featuring file uploads, Markdown rendering, and code highlighting, seeking contributors to expand its capabilities, inspired by Claude Artifacts</p>
 
@@ -526,7 +526,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Claude models by Anthropic
 <div><a href="https://docs.anthropic.com/claude/docs/tool-use"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #f52827; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Model Providers With Function Calling Support</span></div>
+<div>`Model Providers With Function Calling Support f52827`</div>
 
 <p>Function calling or tool use is supported with the following models: `claude-3-opus-20240229`, `claude-3-sonnet-20240229`, and `claude-3-haiku-20240307`</p>
 
@@ -535,35 +535,35 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### CLIN
 <div><a href="https://github.com/allenai/clin"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/allenai/clin?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://allenai.github.io/clin/">website</a> | <a href="https://github.com/allenai/clin">github</a> | <a href="https://arxiv.org/pdf/2310.10134.pdf">research paper</a></p>
 </div>
 
 ### CodeActAgent
 <div><a href="https://github.com/xingyaoww/code-act"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/xingyaoww/code-act?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p><a href="https://github.com/xingyaoww/code-act">github</a></p>
 </div>
 
 ### Codel
 <div><a href="https://github.com/semanser/codel"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/semanser/codel?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://github.com/semanser/codel">github</a> | <a href="https://news.ycombinator.com/item?id=39799296">announcement</a></p>
 </div>
 
 ### Cody
 <div><a href="https://github.com/sourcegraph/cody"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/sourcegraph/cody?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://sourcegraph.com/cody">website</a> | <a href="https://github.com/sourcegraph/cody">github</a></p>
 </div>
 
 ### Cognee
 <div><a href="https://github.com/topoteretes/cognee"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/topoteretes/cognee?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>Cognee is an open-source framework aimed at simplifying data processing for large language models (LLMs) by creating knowledge graphs and data models, offering tools for information addition, knowledge creation, and similarity-based search</p>
 
@@ -572,7 +572,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Command R+ by Cohere
 <div><a href="https://txt.cohere.com/command-r-plus-microsoft-azure/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #f52827; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Model Providers With Function Calling Support</span></div>
+<div>`Model Providers With Function Calling Support f52827`</div>
 
 <p>Cohere introduces Command R+, an advanced, scalable LLM optimized for enterprise needs with advanced RAG, multilingual support, and sophisticated tool-use capabilities for automating complex business workflows, available first on Microsoft Azure</p>
 
@@ -581,7 +581,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Composio
 <div><a href="https://x.com/AlexReibman/status/1772776340368081211"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #1a2b00; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Function Calling</span></div>
+<div>`Function Calling 1a2b00`</div>
 
 <p>Composio enables quick integration of 90+ tools for developers and agents, offering managed authentication, easy testing, and up-to-date APIs to simplify development and enhance functionality</p>
 
@@ -590,7 +590,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Context
 <div><a href="https://context.ai/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #83c2f5; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Observability Frameworks</span></div>
+<div>`Observability Frameworks 83c2f5`</div>
 
 <p>Context.ai is a tool for evaluating and analyzing products with LLMs, aiming to improve user experience and performance</p>
 
@@ -599,7 +599,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Continue
 <div><a href="https://github.com/continuedev/continue"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/continuedev/continue?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>Continue is an open-source autopilot plugin for VS Code and JetBrains, enhancing coding with LLMs through features like task and tab autocomplete, natural language edits, file generation, and customization options, available under the Apache 2.0 license</p>
 
@@ -608,21 +608,21 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Cosmo
 <div><a href="https://meetcosmo.ai/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://meetcosmo.ai/">website</a> | <a href="https://x.com/AlexReibman/status/1772775416044126608">demo</a></p>
 </div>
 
 ### crewAI by João Moura
 <div><a href="https://github.com/joaomdmoura/crewai"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/joaomdmoura/crewai?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p><a href="https://github.com/joaomdmoura/crewai">github</a> | <a href="https://github.com/joaomdmoura">github profile</a></p>
 </div>
 
 ### crewAI Tools
 <div><a href="https://github.com/joaomdmoura/crewai-tools"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/joaomdmoura/crewai-tools?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #1a2b00; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Function Calling</span></div>
+<div>`Function Calling 1a2b00`</div>
 
 <p>crewAI Tools is a library that provides a framework for developing sophisticated tools to enhance crewAI agents, with methods for subclassing BaseTool, utilizing the tool decorator, and guidelines for contributing to the ecosystem</p>
 
@@ -631,7 +631,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### crewAI+ by João Moura
 <div><a href="https://www.crewai.com/crewaiplus"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>CrewAI+ is in beta, offering seamless API integration, business support, and early access for design partners; apply now to shape future features</p>
 
@@ -640,7 +640,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Cursor
 <div><a href="https://github.com/getcursor/cursor/issues"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>Cursor is an AI-enhanced programming editor focusing on code discussion, editing, and debugging, with plans for advanced features like repository healing and AI-generated documentation</p>
 
@@ -649,7 +649,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Custom Tools by Bland AI
 <div><a href="https://docs.bland.ai/tutorials/custom-tools#creating-your-custom-tool"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #1a2b00; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Function Calling</span></div>
+<div>`Function Calling 1a2b00`</div>
 
 <p>Custom tools by Bland AI enable an agent to interact with any web API mid-call to perform actions like sending messages, scheduling appointments, creating support tickets, or updating CRM systems</p>
 
@@ -658,7 +658,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Data Questionnaire Agent
 <div><a href="https://github.com/onepointconsulting/data-questionnaire-agent"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/onepointconsulting/data-questionnaire-agent?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>A chatbot designed to query users on data integration practices, offering advice based on responses, utilizing a modified Chainlit library for operation</p>
 
@@ -667,7 +667,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### databerry
 <div><a href="https://github.com/gmpetrov/databerry/"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/gmpetrov/databerry?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>Chaindesk is a no-code platform for building custom LLM Agents, enabling users to quickly set up a semantic search system over personal data without technical knowledge</p>
 
@@ -676,7 +676,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### DB-GPT
 <div><a href="https://github.com/eosphoros-ai/DB-GPT"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/eosphoros-ai/DB-GPT?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>DB-GPT revolutionizes database interactions using private LLM technology, enabling streamlined AI-native data app development with multi-model management, Text2SQL optimization, and fine-tuning, facilitating enterprises and developers to create bespoke applications in the Data 3.0 era</p>
 
@@ -685,14 +685,14 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Deepgram
 <div><a href="https://x.com/AlexReibman/status/1772774552260788296"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://x.com/AlexReibman/status/1772774552260788296">demo</a></p>
 </div>
 
 ### DeepGram
 <div><a href="https://deepgram.com"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #fa4da0; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Voice Providers</span></div>
+<div>`Voice Providers fa4da0`</div>
 
 <p>Deepgram is an AI-powered speech recognition and summarization platform that enables users to automatically transcribe, summarize, and extract insights from audio content</p>
 
@@ -701,7 +701,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### DeepGram
 <div><a href="https://deepgram.com"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #cfdca4; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Transcriber Providers</span></div>
+<div>`Transcriber Providers cfdca4`</div>
 
 <p>Deepgram is a leading speech-to-text (STT) API provider that offers highly accurate, fast, and cost-effective transcription services with advanced features like custom model training, real-time support, and flexible deployment options</p>
 
@@ -710,7 +710,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### DeepInfra
 <div><a href="https://deepinfra.com"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #8f89f9; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Model Providers</span></div>
+<div>`Model Providers 8f89f9`</div>
 
 <p>DeepInfra is a comprehensive platform that simplifies the deployment and management of machine learning models, offering a range of open-source models for tasks like text generation and embeddings, with easy integration through REST API calls</p>
 
@@ -719,14 +719,14 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Deepunit
 <div><a href="https://x.com/AlexReibman/status/1772773773772779533"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://x.com/AlexReibman/status/1772773773772779533">demo</a></p>
 </div>
 
 ### Devid by Agency Swarm
 <div><a href="https://github.com/VRSEN/agency-swarm/tree/main/agency_swarm/agents/Devid"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/VRSEN/agency-swarm?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>Devid Agent, a new AI software development tool, has been integrated into the Agency Swarm framework to enhance automated AI agency operations, alternative to Cognition AI's Devin</p>
 
@@ -735,7 +735,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Devika
 <div><a href="https://github.com/stitionai/devika"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/stitionai/devika?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>Devika is an open-source AI software engineer designed to understand and execute high-level coding tasks by researching, planning, and writing code, aiming to be a competitive alternative to Cognition AI's Devin</p>
 
@@ -744,7 +744,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Devin by Cognition
 <div><a href="https://www.cognition-labs.com/introducing-devin"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>Devin is a fully autonomous AI software engineer, revolutionizing coding with advanced reasoning and planning capabilities</p>
 
@@ -753,7 +753,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Devon (previously Gilfoyle)
 <div><a href="https://github.com/entropy-research/Devon"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/entropy-research/Devon?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>Devon, not Devin, aims to perfect code correction for fill-in-the-middle, bug spotting, and completion tasks, using JSON for metadata in edits, and incorporates looping until user termination in function updates</p>
 
@@ -762,7 +762,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### DevOpsGPT
 <div><a href="https://github.com/kuafuai/DevOpsGPT"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/kuafuai/DevOpsGPT?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>DevOpsGPT is an AI-driven software development automation solution that combines large language models with DevOps tools to convert natural language requirements into working software, enhancing development efficiency, shortening cycles, and reducing communication costs</p>
 
@@ -771,21 +771,21 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### DSPY
 <div><a href="https://github.com/stanfordnlp/dspy"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/stanfordnlp/dspy?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #1b2b5c; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Flow Engineering (Platform Engineering)</span></div>
+<div>`Flow Engineering (Platform Engineering) 1b2b5c`</div>
 
 <p><a href="https://github.com/stanfordnlp/dspy">github</a></p>
 </div>
 
 ### E2B
 <div><a href="https://github.com/e2b-dev/E2B"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/e2b-dev/E2B?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p><a href="https://github.com/e2b-dev/E2B">github</a> | <a href="https://github.com/e2b-dev">github profile</a></p>
 </div>
 
 ### ElevenLabs
 <div><a href="https://elevenlabs.io/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #fa4da0; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Voice Providers</span></div>
+<div>`Voice Providers fa4da0`</div>
 
 <p>ElevenLabs is a software company that develops AI-powered, natural-sounding speech synthesis and text-to-speech software, with the mission of making content universally accessible in any language and voice</p>
 
@@ -794,7 +794,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### elia
 <div><a href="https://github.com/darrenburns/elia"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/darrenburns/elia?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #0d4a41; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Terminal-Friendly</span></div>
+<div>`Terminal-Friendly 0d4a41`</div>
 
 <p>Keyboard-centric terminal user interface for interacting with large language models (LLMs) like ChatGPT, Claude, Llama 3, Phi 3, Mistral, and Gemma, offering benefits such as efficient, terminal-based interaction, easy switching between multiple models, local model support, and the ability to store conversations in a local SQLite database</p>
 
@@ -803,7 +803,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Enact
 <div><a href="https://github.com/agentic-ai/enact"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/agentic-ai/enact?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>Enact is a Python framework for building generative software that integrates machine learning models or APIs, offering features like tracking and replaying executions, asynchronous flows, and higher-order generative processes</p>
 
@@ -812,7 +812,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Evolutionary Model Merge
 <div><a href="https://github.com/SakanaAI/evolutionary-model-merge/"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/SakanaAI/evolutionary-model-merge?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e3ab0c; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Model Merges</span></div>
+<div>`Model Merges e3ab0c`</div>
 
 <p>Sakana AI's evolutionary model merge (EMM) combines 500,000 open-source models using evolutionary techniques to create new foundation models, achieving groundbreaking results without being explicitly optimized for specific benchmarks, marking a significant step toward AGI by empowering AI with combined knowledge akin to Retrieval Augmented Generation</p>
 
@@ -821,7 +821,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Fairgo
 <div><a href="https://x.com/AnnieLiao_2000/status/1792175460044193992"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #a62299; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Build Club</span></div>
+<div>`Build Club a62299`</div>
 
 <p>Fairgo.ai is a platform built by Julian to streamline and scale hiring processes using real-time AI video interviews, tackling unconscious biases and ensuring all candidates are interviewed without human input</p>
 
@@ -830,7 +830,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### FastChat
 <div><a href="https://github.com/lm-sys/FastChat"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/lm-sys/FastChat?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #0c5b53; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Local Inference</span></div>
+<div>`Local Inference 0c5b53`</div>
 
 <p>FastChat is a platform for training, serving, and evaluating large language model chatbots, featuring an open-source distributed multi-model system, API compatibility, and a dataset for LLM conversations</p>
 
@@ -839,7 +839,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Fetch
 <div><a href="https://fetch.ai"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>Fetch by Fetch AI offers a platform for launching AI apps and services, including agent hosting, analytics, IoT gateways, and a Web3-based open network, alongside an open network for AI Agents that allows for connectivity, transactions, and the formation of dynamic marketplaces, facilitating the deployment and monetization of AI and ML models through agent technology</p>
 
@@ -848,7 +848,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Fine
 <div><a href="https://www.fine.dev"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>Fine.dev offers AI-powered agents designed to automate software development tasks, seamlessly integrating into engineering teams to manage tedious tasks, technical debt, code reviews, and migrations, while customizing to project needs and learning from team feedback for improved efficiency</p>
 
@@ -857,7 +857,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### FinGen
 <div><a href="https://github.com/sullyo/fingen"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/sullyo/fingen?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>FinGen is a financial analysis agent using RSC, LangChain, and Polygon finance API, emphasizing it's not financial advice and requires API keys for use</p>
 
@@ -866,21 +866,21 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Flowise
 <div><a href="https://github.com/FlowiseAI/Flowise"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/FlowiseAI/Flowise?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p><a href="https://github.com/FlowiseAI/Flowise">github</a> | <a href="https://flowiseai.com/">website</a> | <a href="https://docs.flowiseai.com/">docs</a> | <a href="https://github.com/FlowiseAI">github profile</a></p>
 </div>
 
 ### FuzzTypes
 <div><a href="https://github.com/genomoncology/FuzzTypes"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/genomoncology/FuzzTypes?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #6d5a4a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Structured Outputs</span></div>
+<div>`Structured Outputs 6d5a4a`</div>
 
 <p><a href="https://github.com/genomoncology/FuzzTypes">github</a> | <a href="https://www.genomoncology.com/">website</a></p>
 </div>
 
 ### Gated 402 API
 <div><a href="https://github.com/aibtcdev/gated-402-api"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/aibtcdev/gated-402-api?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #d023ec; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Bitcoin</span></div>
+<div>`Bitcoin d023ec`</div>
 
 <p>An API using a Stacks smart contract to control access, issuing a 200 status for access approval and a 402 with payment instructions for denial</p>
 
@@ -889,7 +889,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### GitWit
 <div><a href="https://gitwit.dev/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>GitWit is an online tool that accelerates web app development with AI, supporting React, Tailwind, and NodeJS, boasting a 3X speed increase and over 1000 projects generated</p>
 
@@ -898,7 +898,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Google STT
 <div><a href="https://cloud.google.com/speech-to-text"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #fa4da0; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Voice Providers</span></div>
+<div>`Voice Providers fa4da0`</div>
 
 <p>Google Cloud Speech-to-Text is a comprehensive speech recognition service that leverages Google's years of research in automatic speech recognition and transcription technology to provide developers with a high-quality, easy-to-use speech-to-text API</p>
 
@@ -907,7 +907,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### GPT Computer Assistant
 <div><a href="https://github.com/onuratakan/gpt-computer-assistant"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/onuratakan/gpt-computer-assistant?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #034df0; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Operating System (OS)</span></div>
+<div>`Operating System (OS) 034df0`</div>
 
 <p>GPT Computer Assistant is an unofficial app that brings ChatGPT functionality to Windows and Linux, allowing for screen reading, microphone use, system audio interaction, clipboard management, script execution, and more</p>
 
@@ -916,7 +916,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### GPT Engineer
 <div><a href="https://github.com/gpt-engineer-org/gpt-engineer"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/gpt-engineer-org/gpt-engineer?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>GPT-Engineer is an AI-powered tool allowing users to specify software in natural language, automatically generating and executing code, with options for improvement suggestions, and fostering collaboration within the open-source community</p>
 
@@ -925,7 +925,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### GPT models by OpenAI
 <div><a href="https://platform.openai.com/docs/guides/function-calling"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #f52827; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Model Providers With Function Calling Support</span></div>
+<div>`Model Providers With Function Calling Support f52827`</div>
 
 <p>Function calling or tool use is supported with the following models: `gpt-4-turbo`, `gpt-4-turbo-2024-04-09`, `gpt-4-turbo-preview`, `gpt-4-0125-preview`, `gpt-4-1106-preview`, `gpt-4`, `gpt-4-0613`, `gpt-3.5-turbo`, `gpt-3.5-turbo-0125`, `gpt-3.5-turbo-1106`, and `gpt-3.5-turbo-0613`</p>
 
@@ -934,14 +934,14 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### GPT Newspaper by Tavily
 <div><a href="https://github.com/rotemweiss57/gpt-newspaper"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/rotemweiss57/gpt-newspaper?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://github.com/rotemweiss57/gpt-newspaper">github</a> | <a href="https://github.com/rotemweiss57">github profile</a></p>
 </div>
 
 ### GPT Pilot
 <div><a href="https://github.com/Pythagora-io/gpt-pilot"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/Pythagora-io/gpt-pilot?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>GPT Pilot is an open-source AI developer tool that aims to provide a comprehensive development companion, capable of writing features, debugging, and interacting with users, presenting itself as an alternative to Devin, the world's first AI software engineer developed by Cognition Labs</p>
 
@@ -950,7 +950,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### GPT Researcher by Tavily
 <div><a href="https://github.com/assafelovic/gpt-researcher"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/assafelovic/gpt-researcher?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>GPT Researcher is an AI-powered autonomous agent designed for efficient and unbiased online research, generating detailed reports by leveraging recent advancements in AI and web scraping, with a focus on speed, reliability, and cost-effectiveness</p>
 
@@ -959,14 +959,14 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### GPTeam
 <div><a href="https://github.com/101dotxyz/GPTeam"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/101dotxyz/GPTeam?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p><a href="https://github.com/101dotxyz/GPTeam">github</a> | <a href="https://github.com/101dotxyz">github profile</a></p>
 </div>
 
 ### Groq
 <div><a href="https://groq.com/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #8f89f9; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Model Providers</span> <span style="background-color: #f52827; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Model Providers With Function Calling Support</span></div>
+<div>`Model Providers 8f89f9` `Model Providers With Function Calling Support f52827`</div>
 
 <p>GroqCloud API endpoints support tool use for programmatic execution of specified operations through requests with explicitly defined operations, allowing Groq API model endpoints to deliver structured JSON output that can be used to directly invoke functions from desired codebases; these following models powered by Groq all support tool use: `llama3-70b`, `llama3-8b`, `mixtral-8x7b`, `gemma-7b-it`; parallel tool calling is enabled for both Llama3 models</p>
 
@@ -975,7 +975,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Guardrails
 <div><a href="https://github.com/guardrails-ai/guardrails"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/guardrails-ai/guardrails?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #d5a2a8; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Safety Guardrails (Safeguarding)</span></div>
+<div>`Safety Guardrails (Safeguarding) d5a2a8`</div>
 
 <p>Guardrails is a Python framework for building reliable AI applications, offering Input/Output Guards to detect and mitigate risks, along with structured data generation from large language models (LLMs)</p>
 
@@ -984,7 +984,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Guidance
 <div><a href="https://github.com/guidance-ai/guidance"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/guidance-ai/guidance?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #d5a2a8; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Safety Guardrails (Safeguarding)</span></div>
+<div>`Safety Guardrails (Safeguarding) d5a2a8`</div>
 
 <p>The text describes 'guidance,' a programming paradigm that enhances control and efficiency in model generation by allowing for constraints like regex and CFGs, integrating stateful control, and offering a simplified interface for complex generation scenarios</p>
 
@@ -993,14 +993,14 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Harpa
 <div><a href="https://harpa.ai/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://harpa.ai/">website</a></p>
 </div>
 
 ### Haystack
 <div><a href="https://github.com/deepset-ai/haystack"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/deepset-ai/haystack?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>Haystack is an end-to-end LLM framework facilitating the construction of applications powered by LLMs, Transformer models, vector search, and more, offering flexibility, transparency, and extensibility, with features including retrieval-augmented generation, document search, question answering, and semantic search, along with a diverse user base including companies like Airbus, Apple, and Netflix</p>
 
@@ -1009,7 +1009,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Helicone
 <div><a href="https://github.com/Helicone/helicone"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/Helicone/helicone?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #83c2f5; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Observability Frameworks</span></div>
+<div>`Observability Frameworks 83c2f5`</div>
 
 <p>Helicone is an open-source observability platform for Language Learning Models (LLMs), providing features like request logging, caching, rate limiting, cost and latency tracking, UI-based prompt iteration, and collaboration tools</p>
 
@@ -1018,7 +1018,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Humane
 <div><a href="https://humane.com/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #c5b3b5; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Hardware (Wearables)</span></div>
+<div>`Hardware (Wearables) c5b3b5`</div>
 
 <p>AI Pin, a wearable, multi-modal device, enhances ambient computing in the real world, offering a suite of AI digital assistants for various tasks while prioritizing user privacy for a more intuitive, human-centered experience</p>
 
@@ -1027,14 +1027,14 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Hume AI
 <div><a href="https://www.hume.ai/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://www.hume.ai/">website</a> | <a href="https://discord.com/invite/WPRSugvAm6">discord</a></p>
 </div>
 
 ### Imbue
 <div><a href="https://imbue.com/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>Imbue, previously known as Generally Intelligent, is developing AI systems designed for reasoning and coding, aiming to create truly personal computers that enhance human freedom, dignity, and agency, supported by a $200M funding round to advance their technology</p>
 
@@ -1043,21 +1043,21 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Instructor
 <div><a href="https://github.com/jxnl/instructor"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/jxnl/instructor?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #6d5a4a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Structured Outputs</span></div>
+<div>`Structured Outputs 6d5a4a`</div>
 
 <p><a href="https://github.com/jxnl/instructor">github</a> | <a href="https://python.useinstructor.com/">website</a></p>
 </div>
 
 ### Instructor Cloud
 <div><a href="https://github.com/instructor-ai/cloud"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/instructor-ai/cloud?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #6d5a4a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Structured Outputs</span></div>
+<div>`Structured Outputs 6d5a4a`</div>
 
 <p><a href="https://github.com/instructor-ai/cloud">github</a> | <a href="https://twitter.com/jxnlco/status/1774822440922763707">announcement</a></p>
 </div>
 
 ### IvyCheck
 <div><a href="https://github.com/ivycheck/ivycheck-python-sdk"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/ivycheck/ivycheck-python-sdk?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #d5a2a8; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Safety Guardrails (Safeguarding)</span></div>
+<div>`Safety Guardrails (Safeguarding) d5a2a8`</div>
 
 <p>IvyCheck offers an API for real-time AI application safety checks, preventing prompt injection attacks, PII data leakage, and hallucinations in agentic AI development</p>
 
@@ -1066,14 +1066,14 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Jaiqu
 <div><a href="https://github.com/AgentOps-AI/Jaiqu"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/AgentOps-AI/Jaiqu?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #6d5a4a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Structured Outputs</span></div>
+<div>`Structured Outputs 6d5a4a`</div>
 
 <p><a href="https://github.com/AgentOps-AI/Jaiqu">github</a> | <a href="https://x.com/AlexReibman/status/1774314258379190770">demo</a> | <a href="https://jaiqu-agent.streamlit.app/">website</a> | <a href="https://twitter.com/agentopsai/">twitter</a> | <a href="https://discord.gg/JHPt4C7r">discord</a></p>
 </div>
 
 ### Jan
 <div><a href="https://github.com/janhq/jan"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/janhq/jan?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #0c5b53; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Local Inference</span></div>
+<div>`Local Inference 0c5b53`</div>
 
 <p>Jan is an open-source, development-stage ChatGPT alternative that operates fully offline on diverse hardware platforms, supporting universal architectures from PCs to multi-GPU clusters</p>
 
@@ -1082,7 +1082,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### JARVIS by Microsoft
 <div><a href="https://github.com/microsoft/JARVIS"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/microsoft/JARVIS?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>JARVIS aims to advance artificial general intelligence (AGI) through cutting-edge research and facilitate broader community engagement</p>
 
@@ -1091,7 +1091,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Jsonify
 <div><a href="https://jsonify.com/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #6d5a4a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Structured Outputs</span></div>
+<div>`Structured Outputs 6d5a4a`</div>
 
 <p>Jsonify provides a no-code platform for AI data agents that convert webpages and documents into structured JSON, enhancing efficiency and customer satisfaction, with use cases including scraping webpages, extracting document data, and building structured datasets</p>
 
@@ -1100,7 +1100,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Kapa
 <div><a href="https://www.kapa.ai/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #ab2e2a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">No-Code Development Frameworks</span></div>
+<div>`No-Code Development Frameworks ab2e2a`</div>
 
 <p>Kapa.ai is an AI-powered chatbot service for developers that automates answering technical questions by learning from technical resources, thus helping identify gaps in documentation, with features including data security, PII anonymization, and continuous updating from a range of knowledge sources</p>
 
@@ -1109,7 +1109,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### LangChain
 <div><a href="https://github.com/langchain-ai/langchain"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/langchain-ai/langchain?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>LangChain is a framework enabling context-aware reasoning applications with integrated libraries, templates, and developer tools</p>
 
@@ -1118,7 +1118,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### LangChain JS
 <div><a href="https://github.com/langchain-ai/langchainjs"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/langchain-ai/langchainjs?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>LangChain JS is a framework for developing applications powered by language models, enabling context-aware and reasoning-based applications through composable tools and off-the-shelf chains, with seamless integration with the LangChain Python package</p>
 
@@ -1127,7 +1127,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### LangChain JS Tools
 <div><a href="https://github.com/langchain-ai/langchainjs"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/langchain-ai/langchainjs?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #1a2b00; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Function Calling</span></div>
+<div>`Function Calling 1a2b00`</div>
 
 <p>Langchain features VectorDBQAChain, which integrates LLMs and vector databases into agent tools for enhanced question-answering capabilities by leveraging data ingested into vector stores</p>
 
@@ -1136,14 +1136,14 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### LangChain Tools
 <div><a href="https://github.com/langchain-ai/langchain/"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/langchain-ai/langchain?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #1a2b00; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Function Calling</span></div>
+<div>`Function Calling 1a2b00`</div>
 
 <p><a href="https://github.com/langchain-ai/langchain/">github</a> | <a href="https://python.langchain.com/docs/integrations/tools">docs</a></p>
 </div>
 
 ### LangChainBitcoin
 <div><a href="https://github.com/lightninglabs/LangChainBitcoin"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/lightninglabs/LangChainBitcoin?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #d023ec; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Bitcoin</span></div>
+<div>`Bitcoin d023ec`</div>
 
 <p>LangChainBitcoin is a toolset for enabling LangChain agents to interact with Bitcoin, the Lightning Network, and APIs requiring L402-based authentication, including features for Bitcoin transactions and API traversal with automated Lightning payments</p>
 
@@ -1152,7 +1152,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### LangFuse
 <div><a href="https://github.com/langfuse/langfuse"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/langfuse/langfuse?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #311bec; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Evaluation Frameworks</span></div>
+<div>`Evaluation Frameworks 311bec`</div>
 
 <p>Langfuse, an open-source LLM engineering platform, offers debugging, prompt management, metrics for LLM apps improvement, and won the #1 Golden Kitty in the AI Infra Category from Product Hunt</p>
 
@@ -1161,7 +1161,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### LangGraph
 <div><a href="https://github.com/langchain-ai/langgraph"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/langchain-ai/langgraph?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>LangGraph is a Python library facilitating the construction of stateful, multi-actor applications with LLMs, enabling cyclic coordination across multiple computation steps, particularly suited for agent-like behaviors, while also providing streaming support, and various guides and examples for implementation and usage</p>
 
@@ -1170,7 +1170,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### LangGraph.js
 <div><a href="https://github.com/langchain-ai/langgraphjs"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/langchain-ai/langgraphjs?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>LangGraph.js is a TypeScript and JavaScript library enabling the development of stateful, multi-actor applications with LLMs, featuring capabilities to construct cyclic coordination across multiple computation steps for complex agent-like behaviors, with support for conditional edges and cycles, not limited to DAGs, and extensive documentation with examples on implementation</p>
 
@@ -1179,7 +1179,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### LangServe
 <div><a href="https://github.com/langchain-ai/langserve"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/langchain-ai/langserve?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>LangServe facilitates the deployment of LangChain runnables and chains as a REST API, providing features like automatic schema inference, efficient endpoints, and a playground page, with plans for a hosted version for one-click deployments</p>
 
@@ -1188,14 +1188,14 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### LangSmith by LangChain
 <div><a href="https://github.com/langchain-ai/langsmith-sdk"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/langchain-ai/langsmith-sdk?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #83c2f5; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Observability Frameworks</span></div>
+<div>`Observability Frameworks 83c2f5`</div>
 
 <p><a href="https://github.com/langchain-ai/langsmith-sdk">github</a> | <a href="https://docs.smith.langchain.com">docs</a> | <a href="https://smith.langchain.com">website</a></p>
 </div>
 
 ### Libraria
 <div><a href="https://libraria.ai/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #ab2e2a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">No-Code Development Frameworks</span></div>
+<div>`No-Code Development Frameworks ab2e2a`</div>
 
 <p>Libraria AI offers a platform to create, manage, and embed custom AI chatbots with natural language processing and features like call-to-actions, link carousels, and analytics for enhanced customer interactions and satisfaction, alongside free and paid plans tailored for different business needs</p>
 
@@ -1204,14 +1204,14 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### LiteLLM
 <div><a href="https://github.com/BerriAI/litellm"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/BerriAI/litellm?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #550e04; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Assistants API</span></div>
+<div>`Assistants API 550e04`</div>
 
 <p><a href="https://github.com/BerriAI/litellm">github</a></p>
 </div>
 
 ### LiveKit Agents
 <div><a href="https://github.com/livekit/agents"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a></div>
-<div><span style="background-color: #c134fd; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Real-Time</span></div>
+<div>`Real-Time c134fd`</div>
 
 <p>An open-source framework for building real-time, programmable participants that run on servers, enabling easy integration with LiveKit WebRTC sessions for processing or generating audio, video, and data streams</p>
 
@@ -1220,14 +1220,14 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### LiveRecall
 <div><a href="https://github.com/VedankPurohit/LiveRecall"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a></div>
-<div><span style="background-color: #09938d; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Personal Assistants</span></div>
+<div>`Personal Assistants 09938d`</div>
 
 <p><a href="https://github.com/VedankPurohit/LiveRecall">GitHub</a></p>
 </div>
 
 ### LlamaCloud by LlamaIndex
 <div><a href="https://www.llamaindex.ai/enterprise"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #ab2e2a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">No-Code Development Frameworks</span></div>
+<div>`No-Code Development Frameworks ab2e2a`</div>
 
 <p>LlamaCloud by LlamaIndex streamlines AI development by enabling developers to minimize infrastructure management and parameter tuning, focusing instead on creating AI products, with features for proprietary parsing of complex documents, easy data ingestion and storage, and advanced data retrieval</p>
 
@@ -1236,14 +1236,14 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### LlamaGym
 <div><a href="https://github.com/KhoomeiK/LlamaGym"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/KhoomeiK/LlamaGym?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #44f899; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Reinforcement Learning</span></div>
+<div>`Reinforcement Learning 44f899`</div>
 
 <p><a href="https://github.com/KhoomeiK/LlamaGym">github</a> | <a href="https://github.com/KhoomeiK">github profile</a></p>
 </div>
 
 ### LlamaIndex Tools
 <div><a href="https://github.com/run-llama/llama_index"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/run-llama/llama_index?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #1a2b00; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Function Calling</span></div>
+<div>`Function Calling 1a2b00`</div>
 
 <p>LlamaIndex offers a variety of tools for building data agents, with top downloads including IonicShoppingToolSpec, OpenAPIToolSpec, WikipediaToolSpec, GmailToolSpec, and GoogleCalendarToolSpec, enabling seamless integration with user-defined functions, query engines, and third-party services</p>
 
@@ -1252,7 +1252,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### LM Studio
 <div><a href="https://lmstudio.ai/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #0c5b53; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Local Inference</span></div>
+<div>`Local Inference 0c5b53`</div>
 
 <p>LM Studio offers a platform for running various local LLMs like LLaMa, Falcon, MPT, and others offline, featuring a Chat UI, OpenAI-compatible server, and model downloads from Hugging Face, with support for Mac, Windows, and Linux, emphasizing privacy and no data collection, free for personal use</p>
 
@@ -1261,7 +1261,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### LMNT
 <div><a href="https://www.lmnt.com"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #fa4da0; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Voice Providers</span></div>
+<div>`Voice Providers fa4da0`</div>
 
 <p>LMNT is an AI-powered text-to-speech platform that offers ultrafast, lifelike, and reliable voice cloning and generation services for conversational apps, agents, and content creation at scale</p>
 
@@ -1270,7 +1270,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### LMQL
 <div><a href="https://github.com/eth-sri/lmql"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/eth-sri/lmql?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #b95bd8; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">LLM-Friendly Languages</span></div>
+<div>`LLM-Friendly Languages b95bd8`</div>
 
 <p>LMQL is a Python-based programming language for large language models, allowing seamless integration of LLMs into code with advanced features like conditional logic, constraints, and multi-model support</p>
 
@@ -1279,14 +1279,14 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Lobe Chat
 <div><a href="https://github.com/lobehub/lobe-chat"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/lobehub/lobe-chat?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p><a href="https://github.com/lobehub/lobe-chat">github</a> | <a href="https://chat-preview.lobehub.com/">website</a></p>
 </div>
 
 ### LocalGPT
 <div><a href="https://github.com/PromtEngineer/localGPT"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/PromtEngineer/localGPT?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #0c5b53; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Local Inference</span></div>
+<div>`Local Inference 0c5b53`</div>
 
 <p>LocalGPT is an open-source project for secure, private interactions with documents locally, featuring comprehensive model support, embeddings, API for RAG applications, and GUI options, with a focus on privacy and local data processing</p>
 
@@ -1295,7 +1295,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### LoopGPT
 <div><a href="https://github.com/farizrahman4u/loopgpt"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/farizrahman4u/loopgpt?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>LoopGPT is a modular auto-GPT framework with features such as a 'Plug N Play' API, GPT 3.5 compatibility, minimal prompt overhead, human-in-the-loop capability, and full state serialization, facilitating easy installation and usage through Python code, CLI, or Docker, with the ability to add custom tools and course correction, along with saving and loading agent state, requiring Python 3.8+ and an OpenAI API Key, and optional setup for Google search support</p>
 
@@ -1304,7 +1304,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Lumos
 <div><a href="https://github.com/allenai/lumos"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/allenai/lumos?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>Lumos introduces a modular, open-source language agent framework with unified data formats that competes with or outperforms GPT-series and larger agents across various complex interactive tasks</p>
 
@@ -1313,21 +1313,21 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Lyzr
 <div><a href="https://www.lyzr.ai/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p><a href="https://www.lyzr.ai/">website</a> | <a href="https://www.lyzr.ai/blog/">blog</a> | <a href="https://twitter.com/lyzrai">twitter</a></p>
 </div>
 
 ### Marvin
 <div><a href="https://github.com/PrefectHQ/marvin/"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/PrefectHQ/marvin?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #6d5a4a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Structured Outputs</span></div>
+<div>`Structured Outputs 6d5a4a`</div>
 
 <p><a href="https://github.com/PrefectHQ/marvin/">github</a> | <a href="https://askmarvin.ai/">website</a></p>
 </div>
 
 ### MemGPT
 <div><a href="https://github.com/cpacker/MemGPT/"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/cpacker/MemGPT?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #85568a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Long-Term Memory</span></div>
+<div>`Long-Term Memory 85568a`</div>
 
 <p>MemGPT introduces a customizable AI chatbot framework with self-editing memory and access to unlimited data, promoting perpetual, context-rich conversations</p>
 
@@ -1336,7 +1336,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Mendable
 <div><a href="https://www.mendable.ai/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #ab2e2a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">No-Code Development Frameworks</span></div>
+<div>`No-Code Development Frameworks ab2e2a`</div>
 
 <p>Mendable offers an AI chatbot solution that enables companies to build and deploy technical assistants trained on their specific documentation and resources, aiming to improve customer and employee support, with features including enterprise-grade security, continuous model training, and integration with a wide range of data sources and APIs</p>
 
@@ -1345,14 +1345,14 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### MergeKit
 <div><a href="https://github.com/arcee-ai/mergekit"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/arcee-ai/mergekit?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e3ab0c; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Model Merges</span></div>
+<div>`Model Merges e3ab0c`</div>
 
 <p><a href="https://github.com/arcee-ai/mergekit">github</a></p>
 </div>
 
 ### MetaGPT
 <div><a href="https://github.com/geekan/MetaGPT"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/geekan/MetaGPT?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>MetaGPT is a multi-agent framework enabling GPT to collaborate within a software company, facilitating complex tasks by assigning different roles to GPTs</p>
 
@@ -1361,7 +1361,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Miranda
 <div><a href="https://x.com/AnnieLiao_2000/status/1792175658178855112"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #a62299; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Build Club</span></div>
+<div>`Build Club a62299`</div>
 
 <p>Miranda is a platform that simplifies dashboard creation, aiming to be the 'Canva for dashboards'</p>
 
@@ -1370,7 +1370,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### MultiOn
 <div><a href="https://www.multion.ai/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>MultiOn utilizes AI to automate actions within web browsers, such as form filling, data retrieval, and executing web searches, mimicking human interaction but without manual input, facilitated through a Chrome extension and API for developers</p>
 
@@ -1379,7 +1379,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### NavAIGuide
 <div><a href="https://github.com/francedot/NavAIGuide-TS"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/francedot/NavAIGuide-TS?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #f170aa; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Mobile-Friendly Frameworks</span></div>
+<div>`Mobile-Friendly Frameworks f170aa`</div>
 
 <p>NavAIGuide is an extensible, mobile-friendly, multi-modal agentic framework designed to integrate with mobile and desktop apps, featuring visual task detection, advanced code selectors, action-oriented execution, and resilient error handling</p>
 
@@ -1388,7 +1388,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Neets
 <div><a href="https://neets.ai/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #fa4da0; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Voice Providers</span></div>
+<div>`Voice Providers fa4da0`</div>
 
 <p>Neets.ai is a text-to-speech (TTS) API that offers a wide range of voices and languages, allowing users to easily integrate TTS capabilities into their applications</p>
 
@@ -1397,28 +1397,28 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### NeMo Guardrails
 <div><a href="https://github.com/NVIDIA/NeMo-Guardrails"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/NVIDIA/NeMo-Guardrails?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #d5a2a8; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Safety Guardrails (Safeguarding)</span></div>
+<div>`Safety Guardrails (Safeguarding) d5a2a8`</div>
 
 <p><a href="https://github.com/NVIDIA/NeMo-Guardrails">github</a> | <a href="https://arxiv.org/abs/2310.10501">research paper</a></p>
 </div>
 
 ### NexusGPT
 <div><a href="https://gpt.nexus/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://gpt.nexus/">website</a></p>
 </div>
 
 ### NPI
 <div><a href="https://github.com/npi-ai/npi"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/npi-ai/npi?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #1a2b00; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Function Calling</span></div>
+<div>`Function Calling 1a2b00`</div>
 
 <p><a href="https://github.com/npi-ai/npi">github</a> | <a href="https://www.npi.ai/">website</a> | <a href="https://www.npi.ai/docs">docs</a> | <a href="https://www.npi.ai/blog">blog</a></p>
 </div>
 
 ### Ollama
 <div><a href="https://github.com/ollama/ollama"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/ollama/ollama?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #0c5b53; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Local Inference</span></div>
+<div>`Local Inference 0c5b53`</div>
 
 <p>Ollama is a tool for running large language models locally, offering easy setup for macOS, Windows, Linux, and Docker, along with a library of models and quickstart guides for customization and integration</p>
 
@@ -1427,21 +1427,21 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Open Assistant API
 <div><a href="https://github.com/MLT-OSS/open-assistant-api"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/MLT-OSS/open-assistant-api?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #550e04; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Assistants API</span></div>
+<div>`Assistants API 550e04`</div>
 
 <p><a href="https://github.com/MLT-OSS/open-assistant-api">github</a></p>
 </div>
 
 ### Open Interpreter
 <div><a href="https://github.com/OpenInterpreter/open-interpreter"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/OpenInterpreter/open-interpreter?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://github.com/OpenInterpreter/open-interpreter">github</a></p>
 </div>
 
 ### Open Interpreter
 <div><a href="https://github.com/OpenInterpreter/open-interpreter"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/OpenInterpreter/open-interpreter?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #034df0; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Operating System (OS)</span></div>
+<div>`Operating System (OS) 034df0`</div>
 
 It features interactive and programmatic chats, system message customization, and can control your computer's keyboard and mouse, allowing for enhanced control and flexibility in development environments</p>
 
@@ -1450,7 +1450,7 @@ It features interactive and programmatic chats, system message customization, an
 
 ### OpenAGI
 <div><a href="https://github.com/agiresearch/OpenAGI"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/agiresearch/OpenAGI?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>OpenAGI by AGI Research is an open-source platform integrating Large Language Models (LLMs) with domain-specific expert models for complex task-solving, fostering a paradigm where LLMs operate various external models, accompanied by a Reinforcement Learning from Task Feedback (RLTF) mechanism for self-improvement</p>
 
@@ -1459,14 +1459,14 @@ It features interactive and programmatic chats, system message customization, an
 
 ### OpenAI
 <div><a href="https://openai.com"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #8f89f9; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Model Providers</span></div>
+<div>`Model Providers 8f89f9`</div>
 
 <p><a href="https://openai.com">website</a> | <a href="https://platform.openai.com/docs/overview">docs</a></p>
 </div>
 
 ### OpenAI TTS
 <div><a href="https://platform.openai.com/docs/guides/text-to-speech"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #fa4da0; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Voice Providers</span></div>
+<div>`Voice Providers fa4da0`</div>
 
 <p>The OpenAI Text-to-Speech (TTS) API allows users to convert text into high-quality, natural-sounding spoken audio in multiple languages, with various voice options and customization capabilities</p>
 
@@ -1475,7 +1475,7 @@ It features interactive and programmatic chats, system message customization, an
 
 ### OpenDevin
 <div><a href="https://github.com/OpenDevin/OpenDevin"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/OpenDevin/OpenDevin?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>OpenDevin is an open-source initiative aimed at replicating and enhancing the autonomous AI software engineer Devin, focusing on collaboration and complex task execution in software development, emphasizing its relevance to advancing agentic AI technologies</p>
 
@@ -1484,7 +1484,7 @@ It features interactive and programmatic chats, system message customization, an
 
 ### OpenGPTs
 <div><a href="https://github.com/langchain-ai/opengpts"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/langchain-ai/opengpts?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>OpenGPTs is an open-source project providing customizable GPT-based experiences, offering control over language models, prompts, tools, vector databases, retrieval algorithms, and chat history databases, featuring three cognitive architectures: Assistant, RAG, and Chatbot, with support for various language models and deployment options including Docker, Cloud Run, and Kubernetes</p>
 
@@ -1493,21 +1493,21 @@ It features interactive and programmatic chats, system message customization, an
 
 ### OpenPipe
 <div><a href="https://x.com/AlexReibman/status/1772782206957895797"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://x.com/AlexReibman/status/1772782206957895797">demo</a></p>
 </div>
 
 ### OpenRecall
 <div><a href="https://github.com/openrecall/openrecall"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a></div>
-<div><span style="background-color: #09938d; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Personal Assistants</span></div>
+<div>`Personal Assistants 09938d`</div>
 
 <p><a href="https://github.com/openrecall/openrecall">GitHub</a> | <a href="https://discord.gg/RzvCYRgUkx">Discord</a> | <a href="https://t.me/+5DULWTesqUYwYjY0">Telegram</a></p>
 </div>
 
 ### OpenRouter
 <div><a href="https://openrouter.ai/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #8f89f9; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Model Providers</span></div>
+<div>`Model Providers 8f89f9`</div>
 
 <p>OpenRouter.ai is a platform that provides access to a wide range of large language models, including open-source and proprietary options like ChatGPT, Gemini, and Perplexity, allowing users to find the best models and pricing for their prompts and use cases</p>
 
@@ -1516,14 +1516,14 @@ It features interactive and programmatic chats, system message customization, an
 
 ### Outlines
 <div><a href="https://github.com/outlines-dev/outlines"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/outlines-dev/outlines?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #6d5a4a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Structured Outputs</span></div>
+<div>`Structured Outputs 6d5a4a`</div>
 
 <p><a href="https://github.com/outlines-dev/outlines">github</a> | <a href="https://outlines-dev.github.io/outlines/">website</a> | <a href="https://discord.gg/ZxBxyWmW5n">discord</a></p>
 </div>
 
 ### Perplexity
 <div><a href="https://www.perplexity.ai/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #8f89f9; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Model Providers</span></div>
+<div>`Model Providers 8f89f9`</div>
 
 <p>Perplexity AI is an AI-powered search engine that offers summarized answers with cited sources, content generation, accurate information retrieval, user-friendly interface, and versatility, making it a valuable tool for various users</p>
 
@@ -1532,7 +1532,7 @@ It features interactive and programmatic chats, system message customization, an
 
 ### Perplexity-Inspired LLM Answer Engine
 <div><a href="https://github.com/developersdigest/llm-answer-engine"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/developersdigest/llm-answer-engine?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #6d5a4a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Structured Outputs</span></div>
+<div>`Structured Outputs 6d5a4a`</div>
 
 <p>A versatile answer engine leveraging Groq, Mistral AI, Langchain.JS, Brave Search, Serper API, and OpenAI to deliver efficient and sophisticated responses with reduced hallucination through RAG for citation-backed search queries</p>
 
@@ -1541,14 +1541,14 @@ It features interactive and programmatic chats, system message customization, an
 
 ### Personal Assistant by HyperWrite
 <div><a href="https://www.hyperwriteai.com/personal-assistant"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://www.hyperwriteai.com/personal-assistant">website</a> | <a href="https://github.com/OthersideAI">github profile</a></p>
 </div>
 
 ### Pieces
 <div><a href="https://pieces.app/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>Pieces is an AI-powered productivity tool for developers that enhances efficiency through a unified toolchain, offering on-device workflow assistance, intelligent code snippet management, and seamless integration with development tools and plugins</p>
 
@@ -1557,14 +1557,14 @@ It features interactive and programmatic chats, system message customization, an
 
 ### Pinokio
 <div><a href="https://github.com/pinokiocomputer/pinokio"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/pinokiocomputer/pinokio?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #0c5b53; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Local Inference</span></div>
+<div>`Local Inference 0c5b53`</div>
 
 <p><a href="https://pinokio.computer/">website</a> | <a href="https://github.com/pinokiocomputer/pinokio">github</a> | <a href="https://github.com/pinokiocomputer">github profile</a></p>
 </div>
 
 ### PlayAI
 <div><a href="https://play.ai/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #8f5605; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Phone Calling</span></div>
+<div>`Phone Calling 8f5605`</div>
 
 <p>Play.ai offers conversational AI voice solutions, with a mission to enable customizable, natural language-based user interfaces, promoting rapid innovation and a performance-driven culture</p>
 
@@ -1573,7 +1573,7 @@ It features interactive and programmatic chats, system message customization, an
 
 ### PlayHT
 <div><a href="https://play.ht/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #fa4da0; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Voice Providers</span></div>
+<div>`Voice Providers fa4da0`</div>
 
 <p>PlayHT's AI Voice Generator offers a state-of-the-art TTS service that creates natural, humanlike voiceovers in multiple languages and accents, ideal for various audio content needs with full commercial rights</p>
 
@@ -1582,14 +1582,14 @@ It features interactive and programmatic chats, system message customization, an
 
 ### PraisonAI
 <div><a href="https://github.com/MervinPraison/PraisonAI/"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/MervinPraison/PraisonAI?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p><a href="https://github.com/MervinPraison/PraisonAI/">github</a> | <a href="https://www.youtube.com/watch?v=Fn1lQjC0GO0">demo</a> | <a href="https://mer.vin/2024/03/praison-ai-agents-yml/">website</a></p>
 </div>
 
 ### Priompt
 <div><a href="https://github.com/anysphere/priompt"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/anysphere/priompt?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #c53edd; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Prompt Engineering</span></div>
+<div>`Prompt Engineering c53edd`</div>
 
 <p>Priompt is a JSX-based library for designing prompts with priorities, aiming to optimize inclusion of content within token limits, inspired by React and detailed with installation instructions, examples, principles, and future considerations</p>
 
@@ -1598,21 +1598,21 @@ It features interactive and programmatic chats, system message customization, an
 
 ### PrivateGPT
 <div><a href="https://github.com/zylon-ai/private-gpt/"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/zylon-ai/private-gpt?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #0c5b53; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Local Inference</span></div>
+<div>`Local Inference 0c5b53`</div>
 
 <p><a href="https://github.com/zylon-ai/private-gpt/">github</a></p>
 </div>
 
 ### Produvia
 <div><a href="https://produvia.com/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #ffdcde; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Custom Development</span></div>
+<div>`Custom Development ffdcde`</div>
 
 <p><a href="https://produvia.com/">website</a> | <a href="https://twitter.com/produvia">twitter</a> | <a href="https://linkedin.com/company/produvia">linkedin</a></p>
 </div>
 
 ### Prompt2UI by sullyo
 <div><a href="https://github.com/sullyo/prompt2ui"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/sullyo/prompt2ui?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #8714c8; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">UI Development</span></div>
+<div>`UI Development 8714c8`</div>
 
 <p>An open-source project that converts prompts to user interfaces, demonstrated by creating a basic Google Calendar clone using Claude in about 2 hours, inspired by Claude Artifacts</p>
 
@@ -1621,14 +1621,14 @@ It features interactive and programmatic chats, system message customization, an
 
 ### Pydantic
 <div><a href="https://github.com/pydantic/pydantic"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/pydantic/pydantic?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #6d5a4a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Structured Outputs</span></div>
+<div>`Structured Outputs 6d5a4a`</div>
 
 <p><a href="https://github.com/pydantic/pydantic">github</a> | <a href="https://docs.pydantic.dev/">website</a></p>
 </div>
 
 ### Relevance
 <div><a href="https://relevanceai.com/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #ab2e2a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">No-Code Development Frameworks</span></div>
+<div>`No-Code Development Frameworks ab2e2a`</div>
 
 <p>Relevance AI offers a platform for building and deploying AI workers to automate tasks, integrate with tech stacks, and manage security, aiming to enhance business efficiency without increasing headcount</p>
 
@@ -1637,7 +1637,7 @@ It features interactive and programmatic chats, system message customization, an
 
 ### Rime AI
 <div><a href="https://rime.ai/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #fa4da0; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Voice Providers</span></div>
+<div>`Voice Providers fa4da0`</div>
 
 <p>Rime is a speech synthesis API offering natural-sounding, demographically tailored voices with fast response times for various uses, including customer service and narration</p>
 
@@ -1646,14 +1646,14 @@ It features interactive and programmatic chats, system message customization, an
 
 ### ScrapeGraphAI
 <div><a href="https://github.com/VinciGit00/Scrapegraph-ai"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/VinciGit00/Scrapegraph-ai?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e2765b; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Web Browsing Frameworks</span></div>
+<div>`Web Browsing Frameworks e2765b`</div>
 
 <p><a href="https://github.com/VinciGit00/Scrapegraph-ai">github</a> | <a href="https://scrapegraph-doc.onrender.com/">docs</a> | <a href="https://scrapegraph-ai-demo.streamlit.appn/">demo</a></p>
 </div>
 
 ### Self Operating Computer
 <div><a href="https://github.com/OthersideAI/self-operating-computer"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/OthersideAI/self-operating-computer?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #034df0; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Operating System (OS)</span></div>
+<div>`Operating System (OS) 034df0`</div>
 
 <p>Self Operating Computer (SOC) enables multimodal models to autonomously interact with a computer using human-like inputs and outputs, including controlling the keyboard and mouse. It is compatible with various models and under ongoing development for more accurate functionalities</p>
 
@@ -1662,7 +1662,7 @@ It features interactive and programmatic chats, system message customization, an
 
 ### Self Operating Computer by Otherside
 <div><a href="https://github.com/OthersideAI/self-operating-computer"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/OthersideAI/self-operating-computer?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>Self Operating Computer (SOC) enables multimodal models to autonomously interact with a computer using human-like inputs and outputs, compatible with various models, and under ongoing development for more accurate functionalities</p>
 
@@ -1671,14 +1671,14 @@ It features interactive and programmatic chats, system message customization, an
 
 ### Self Operating Computer by Otherside
 <div><a href="https://github.com/OthersideAI/self-operating-computer"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/OthersideAI/self-operating-computer?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://github.com/OthersideAI/self-operating-computer">github</a> | <a href="https://github.com/OthersideAI">github profile</a></p>
 </div>
 
 ### ShortGPT by RayVentura
 <div><a href="https://github.com/RayVentura/ShortGPT"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/RayVentura/ShortGPT?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>ShortGPT is an AI-powered framework for automating content creation, including video editing, voiceover synthesis, caption generation, and asset sourcing, with support for multiple languages and seamless integration with Google Colab and Docker for easy deployment</p>
 
@@ -1687,7 +1687,7 @@ It features interactive and programmatic chats, system message customization, an
 
 ### ShortX by RayVentura
 <div><a href="https://shortx.ai/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>ShortX is a AI-powered video automation platform for YouTube Shorts, Instagram Reels, TikTok, and Snapchat, offering customizable templates, AI services, and a subscription model with an affiliate program and user testimonials</p>
 
@@ -1696,7 +1696,7 @@ It features interactive and programmatic chats, system message customization, an
 
 ### Streaming Assistants
 <div><a href="https://github.com/phact/streaming-assistants"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/phact/streaming-assistants?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #550e04; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Assistants API</span></div>
+<div>`Assistants API 550e04`</div>
 
 <p>The `streaming-assistants` library on GitHub enables streaming for OpenAI Assistants API using Astra Assistants, providing a workaround for the lack of streaming support in the official OpenAI Assistants API</p>
 
@@ -1705,7 +1705,7 @@ It features interactive and programmatic chats, system message customization, an
 
 ### Streamlit Agent by Langchain
 <div><a href="https://github.com/langchain-ai/streamlit-agent"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/langchain-ai/streamlit-agent?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>This repository showcases various LangChain agents as Streamlit apps, including a basic streaming app, a memory-based conversation app, a demo replicating MRKL functionality, a minimal agent with search capability, chatbots with feedback options, document querying, database communication, and pandas DataFrame interaction, featuring LangChain and Streamlit integrations</p>
 
@@ -1714,7 +1714,7 @@ It features interactive and programmatic chats, system message customization, an
 
 ### Streamship
 <div><a href="https://github.com/steamship-core/python-client"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/steamship-core/python-client?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>A development platform for AI Agents offering Python SDK, cloud deployment, serverless hosting, vector search, webhooks, and media generation, with a focus on simplicity, scalability, and integration with popular models and services</p>
 
@@ -1723,14 +1723,14 @@ It features interactive and programmatic chats, system message customization, an
 
 ### Superagent
 <div><a href="https://github.com/superagent-ai/superagent"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/superagent-ai/superagent?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p><a href="https://github.com/superagent-ai/superagent">github</a> | <a href="https://github.com/superagent-ai">github profile</a></p>
 </div>
 
 ### SuperAGI
 <div><a href="https://github.com/TransformerOptimus/SuperAGI"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/TransformerOptimus/SuperAGI?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>SuperAGI is an open-source framework facilitating the development, management, and operation of useful Autonomous AI Agents with a variety of features and toolkits available, including a graphical user interface, action console, and multiple vector databases</p>
 
@@ -1739,28 +1739,28 @@ It features interactive and programmatic chats, system message customization, an
 
 ### Swarms
 <div><a href="https://github.com/kyegomez/swarms/"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/kyegomez/swarms?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p><a href="https://github.com/kyegomez/swarms/">github</a> | <a href="https://discord.gg/DbjBMJTSWD">discord</a> | <a href="https://swarms.apac.ai/">docs</a></p>
 </div>
 
 ### SWE-agent
 <div><a href="https://github.com/princeton-nlp/SWE-agent"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/princeton-nlp/SWE-agent?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p><a href="https://github.com/princeton-nlp/SWE-agent">github</a> | <a href="https://swe-agent.com/">website</a></p>
 </div>
 
 ### Sweep
 <div><a href="https://github.com/sweepai/sweep"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/sweepai/sweep?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://github.com/sweepai/sweep">github</a> | <a href="https://sweep.dev/">website</a></p>
 </div>
 
 ### Synthflow AI
 <div><a href="https://synthflow.ai/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #8f5605; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Phone Calling</span></div>
+<div>`Phone Calling 8f5605`</div>
 
 <p>Synthflow is a platform enabling the creation of human-like conversational AI voice agents with no-code customization, integrating directly with apps like HubSpot and Eleven Labs for voice services</p>
 
@@ -1769,14 +1769,14 @@ It features interactive and programmatic chats, system message customization, an
 
 ### Tabby
 <div><a href="https://github.com/TabbyML/tabby"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/TabbyML/tabby?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://github.com/TabbyML/tabby">github</a> | <a href="https://tabby.tabbyml.com/">website</a> | <a href="https://tabby.tabbyml.com/docs">docs</a></p>
 </div>
 
 ### Talkscriber
 <div><a href="https://www.talkscriber.com"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #cfdca4; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Transcriber Providers</span></div>
+<div>`Transcriber Providers cfdca4`</div>
 
 <p>Talkscriber is an enterprise-grade speech-to-text (STT) platform that offers industry-leading accuracy, security, and cost-effectiveness, enabling organizations to transform spoken language into digital text and unlock new possibilities in data analysis while hosting Whisper (OpenAI) model</p>
 
@@ -1785,14 +1785,14 @@ It features interactive and programmatic chats, system message customization, an
 
 ### Tarsier by Reworkd
 <div><a href="https://github.com/reworkd/tarsier"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/reworkd/tarsier?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p><a href="https://github.com/reworkd/tarsier">github</a> | <a href="https://reworkd.ai/">website</a></p>
 </div>
 
 ### Taskade AI
 <div><a href="https://www.taskade.com/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>Taskade AI is an AI-powered productivity suite offering tools like task and project management, notes, docs, mind maps, and AI chat to enhance team productivity and automate over 700 tasks</p>
 
@@ -1801,7 +1801,7 @@ It features interactive and programmatic chats, system message customization, an
 
 ### TaskingAI
 <div><a href="https://github.com/TaskingAI/TaskingAI"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/TaskingAI/TaskingAI?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p>TaskingAI is a platform enhancing AI-native app development with Firebase-like simplicity, offering an all-in-one LLM platform with intuitive project management, BaaS-inspired workflow, and customizable integration for developing GPTs-like multi-tenant applications</p>
 
@@ -1810,7 +1810,7 @@ It features interactive and programmatic chats, system message customization, an
 
 ### Tavily
 <div><a href="https://tavily.com/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>Tavily AI is your comprehensive research assistant, offering a platform for rapid insights with a Search API for LLMs, ensuring real-time, accurate, and bias-reduced data gathering and organization, suitable for both individual and enterprise needs</p>
 
@@ -1819,14 +1819,14 @@ It features interactive and programmatic chats, system message customization, an
 
 ### TeamX
 <div><a href="https://teamx.work/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://teamx.work/">website</a></p>
 </div>
 
 ### TogetherAI
 <div><a href="https://www.together.ai/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #8f89f9; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Model Providers</span></div>
+<div>`Model Providers 8f89f9`</div>
 
 <p>TogetherAI is a platform that facilitates efficient and accurate summarization of text using advanced AI algorithms and user-friendly tools</p>
 
@@ -1835,7 +1835,7 @@ It features interactive and programmatic chats, system message customization, an
 
 ### Tools by Taskade
 <div><a href="https://help.taskade.com/en/articles/8958457-custom-ai-agents#h_c9a93fc5b9"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #1a2b00; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Function Calling</span></div>
+<div>`Function Calling 1a2b00`</div>
 
 <p>Enable your agents with the right set of tools to get the job done: web search (allow the agent to browse the web), WolframAlpha (enhance the agent's computational skills), add-ons (enable additional tools and extensions)</p>
 
@@ -1844,7 +1844,7 @@ It features interactive and programmatic chats, system message customization, an
 
 ### tortoise-tts
 <div><a href="https://github.com/neonbjb/tortoise-tts"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/neonbjb/tortoise-tts?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #3f4682; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Voice Providers (TTS Models)</span></div>
+<div>`Voice Providers (TTS Models) 3f4682`</div>
 
 <p>A multi-voice TTS system trained with an emphasis on quality</p>
 
@@ -1853,14 +1853,14 @@ It features interactive and programmatic chats, system message customization, an
 
 ### Traces by Weights & Biases
 <div><a href="https://wandb.ai/site/traces"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #83c2f5; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Observability Frameworks</span></div>
+<div>`Observability Frameworks 83c2f5`</div>
 
 <p><a href="https://wandb.ai/site/traces">website</a></p>
 </div>
 
 ### Twilio
 <div><a href="https://www.twilio.com"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #a6ec79; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Phone Number Providers</span></div>
+<div>`Phone Number Providers a6ec79`</div>
 
 <p>Twilio is a cloud communications platform that enables developers to programmatically make phone calls, send and receive text messages, and integrate other communication features into their applications using its web APIs</p>
 
@@ -1869,7 +1869,7 @@ It features interactive and programmatic chats, system message customization, an
 
 ### TypeChat
 <div><a href="https://github.com/microsoft/TypeChat"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/microsoft/TypeChat?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #1a2b00; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Function Calling</span></div>
+<div>`Function Calling 1a2b00`</div>
 
 <p>TypeChat is a library that facilitates building natural language interfaces by using schema engineering as an alternative to traditional function calling in LLMs, avoiding JSON schema-based constraints</p>
 
@@ -1878,21 +1878,21 @@ It features interactive and programmatic chats, system message customization, an
 
 ### uAgents by Fetch AI
 <div><a href="https://github.com/fetchai/uAgents"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/fetchai/uAgents?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #e8538a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Development Frameworks</span></div>
+<div>`Development Frameworks e8538a`</div>
 
 <p><a href="https://github.com/fetchai/uAgents">github</a> | <a href="https://github.com/fetchai">github profile</a></p>
 </div>
 
 ### VacAIgent
 <div><a href="https://github.com/tonykipkemboi/trip_planner_agent"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/tonykipkemboi/trip_planner_agent?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://github.com/tonykipkemboi/trip_planner_agent">github</a></p>
 </div>
 
 ### Vapi
 <div><a href="https://vapi.ai/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #8f5605; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Phone Calling</span></div>
+<div>`Phone Calling 8f5605`</div>
 
 <p>Vapi is a developer-friendly platform that enables the rapid creation, testing, and deployment of voicebots, revolutionizing voice AI integration with seamless support from voice providers</p>
 
@@ -1901,14 +1901,14 @@ It features interactive and programmatic chats, system message customization, an
 
 ### Vertex AI by Google
 <div><a href="https://cloud.google.com/vertex-ai"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #ab2e2a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">No-Code Development Frameworks</span></div>
+<div>`No-Code Development Frameworks ab2e2a`</div>
 
 <p><a href="https://cloud.google.com/vertex-ai">website</a></p>
 </div>
 
 ### Verve
 <div><a href="https://x.com/AnnieLiao_2000/status/1792175562712285645"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #a62299; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Build Club</span></div>
+<div>`Build Club a62299`</div>
 
 <p>Verve is an AI data copilot that aims to streamline analytics and significantly reduce manual work for growing organizations</p>
 
@@ -1917,14 +1917,14 @@ It features interactive and programmatic chats, system message customization, an
 
 ### vimGPT
 <div><a href="https://github.com/ishan0102/vimGPT"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/ishan0102/vimGPT?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://github.com/ishan0102/vimGPT">github</a> | <a href="https://github.com/ishan0102/vimGPT/tree/main?tab=readme-ov-file#vimgpt">demo</a> | <a href="https://news.ycombinator.com/item?id=38200308">hackernews</a></p>
 </div>
 
 ### Vonage
 <div><a href="https://vonage.com/"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #a6ec79; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Phone Number Providers</span></div>
+<div>`Phone Number Providers a6ec79`</div>
 
 <p>Vonage is a leading provider of phone services that offers a range of features and options for residential and business customers, including local, toll-free, and international numbers, as well as virtual receptionist and call management capabilities</p>
 
@@ -1933,14 +1933,14 @@ It features interactive and programmatic chats, system message customization, an
 
 ### Waii
 <div><a href="https://x.com/AlexReibman/status/1772777493122163107"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p><a href="https://x.com/AlexReibman/status/1772777493122163107">demo</a></p>
 </div>
 
 ### XAgent
 <div><a href="https://github.com/OpenBMB/XAgent"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/OpenBMB/XAgent?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #27f083; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">AI Agents</span></div>
+<div>`AI Agents 27f083`</div>
 
 <p>XAgent is an open-source, experimental Large Language Model-driven autonomous agent designed to autonomously solve a wide range of tasks with features like autonomy, safety, extensibility, a GUI for easy interaction, and the ability to cooperate with humans</p>
 
@@ -1949,7 +1949,7 @@ It features interactive and programmatic chats, system message customization, an
 
 ### Zep
 <div><a href="https://github.com/getzep/zep/"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <img src="https://img.shields.io/github/stars/getzep/zep?style=social" alt="GitHub stars"></div>
-<div><span style="background-color: #85568a; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; display: inline-block; margin-right: 5px;">Long-Term Memory</span></div>
+<div>`Long-Term Memory 85568a`</div>
 
 <p>Zep is a long-term memory service for AI assistants that enhances recall, understanding, and data extraction from chat histories to power personalized AI experiences</p>
 
