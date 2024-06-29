@@ -11,7 +11,7 @@
 
 This project tracks the latest agentic AI projects and provides a list of 100+ resources, curated by Slava Kurilyak
 
-## Wait But Why
+## AI Agents
 
 ${SECTIONS}
 
