@@ -9,9 +9,13 @@
 <a href="https://twitter.com/slavakurilyak">🐦 Twitter</a> | <a href="https://linkedin.com/in/slavakurilyak">💼 LinkedIn</a> | <a href="https://github.com/slavakurilyak">🐙 Github</a>
 </p>
 
-This project tracks the latest agentic AI projects and provides a list of 100+ resources, curated by Slava Kurilyak
+This project tracks the latest agentic AI projects and provides a list of 200+ resources, curated by Slava Kurilyak
 
-## AI Agents
+**Wait But Why**
+
+According to [Andrew Ng (@andrewyng)](https://github.com/andrewyng):
+
+## Awesome AI Agents
 
 ${SECTIONS}
 
