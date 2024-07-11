@@ -59,7 +59,7 @@ The code that builds this repository was written with AI tools. No model output 
 <div><a href="https://github.com/AI-Engineer-Foundation/agent-protocol"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a> <a href="https://github.com/AI-Engineer-Foundation/agent-protocol"><img src="https://img.shields.io/github/stars/AI-Engineer-Foundation/agent-protocol?style=social" alt="GitHub stars"></a></div>
 <p>📏 Standardization</p>
 
-<p><a href="https://agentprotocol.ai/">website</a> | <a href="https://www.aie.foundation/">website</a> | <a href="https://github.com/AI-Engineer-Foundation/agent-protocol">github</a> | <a href="https://github.com/AI-Engineer-Foundation">github profile</a></p>
+<p><a href="https://www.aie.foundation/">website</a> | <a href="https://www.aie.foundation/">website</a> | <a href="https://github.com/AI-Engineer-Foundation/agent-protocol">github</a> | <a href="https://github.com/AI-Engineer-Foundation">github profile</a></p>
 </div>
 
 ### Agent Tools
@@ -217,6 +217,13 @@ The code that builds this repository was written with AI tools. No model output 
 <p>Azure AI Studio offers a platform for developing generative AI applications and custom copilots, featuring prebuilt models, training capabilities, free Azure Cosmos DB access for 90 days, and built-in security with no extra charge during preview</p>
 
 <p><a href="https://azure.microsoft.com/en-us/products/ai-studio">website</a></p>
+</div>
+
+### ai-artifacts
+<div><a href="https://github.com/e2b-dev/ai-artifacts"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <a href="https://github.com/e2b-dev/ai-artifacts"><img src="https://img.shields.io/github/stars/e2b-dev/ai-artifacts?style=social" alt="GitHub stars"></a></div>
+<p>🖥️ UI Development</p>
+
+<p><a href="https://github.com/e2b-dev/ai-artifacts">github example</a> | <a href="https://www.reddit.com/r/ClaudeAI/comments/1dmy6y2/open_source_version_of_anthropics_artifacts_ui/">reddit announcement</a> | <a href="https://github.com/e2b-dev/ai-artifacts">github</a></p>
 </div>
 
 ### Aider
@@ -524,6 +531,15 @@ The code that builds this repository was written with AI tools. No model output 
 <p><a href="https://github.com/ozgrozer/chatgpt-artifacts">github</a> | <a href="https://x.com/ozgrozer/status/1808677091996541251">twitter announcement</a></p>
 </div>
 
+### ChatGPT-code-preview
+<div><a href="https://github.com/ykyritsis/ChatGPT-code-preview"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <a href="https://github.com/ykyritsis/ChatGPT-code-preview"><img src="https://img.shields.io/github/stars/ykyritsis/ChatGPT-code-preview?style=social" alt="GitHub stars"></a></div>
+<p>🖥️ UI Development</p>
+
+<p>Artifacts-like chrome extension for ChatGPT, inspired by Claude 3.5 Sonnet, which requires CSP unblocker for JS to function</p>
+
+<p><a href="https://github.com/ykyritsis/ChatGPT-code-preview">github</a></p>
+</div>
+
 ### Claude 3 Artifacts by PierrunoYT
 <div><a href="https://github.com/PierrunoYT/claude-3-artifacts"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <a href="https://github.com/PierrunoYT/claude-3-artifacts"><img src="https://img.shields.io/github/stars/PierrunoYT/claude-3-artifacts?style=social" alt="GitHub stars"></a></div>
 <p>🖥️ UI Development</p>
@@ -540,6 +556,20 @@ The code that builds this repository was written with AI tools. No model output 
 <p>Function calling or tool use is supported with the following models: `claude-3-opus-20240229`, `claude-3-sonnet-20240229`, and `claude-3-haiku-20240307`</p>
 
 <p><a href="https://docs.anthropic.com/claude/docs/tool-use">docs</a></p>
+</div>
+
+### claude-artifacts-react
+<div><a href="https://github.com/risonsimon/claude-artifacts-react"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <a href="https://github.com/risonsimon/claude-artifacts-react"><img src="https://img.shields.io/github/stars/risonsimon/claude-artifacts-react?style=social" alt="GitHub stars"></a></div>
+<p>🖥️ UI Development</p>
+
+<p><a href="https://github.com/risonsimon/claude-artifacts-react">github</a> | <a href="https://www.reddit.com/r/ClaudeAI/comments/1dtquuh/i_made_an_opensource_template_for_sharing_claudes/">reddit announcement</a></p>
+</div>
+
+### Claude-React-Jumpstart
+<div><a href="https://github.com/Bklieger/Claude-React-Jumpstart"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <a href="https://github.com/Bklieger/Claude-React-Jumpstart"><img src="https://img.shields.io/github/stars/Bklieger/Claude-React-Jumpstart?style=social" alt="GitHub stars"></a></div>
+<p>🖥️ UI Development</p>
+
+<p><a href="https://github.com/Bklieger/Claude-React-Jumpstart">github</a> | <a href="https://x.com/BenjaminKlieger/status/1804264035464155220">twitter announcement</a></p>
 </div>
 
 ### CLIN
@@ -589,12 +619,12 @@ The code that builds this repository was written with AI tools. No model output 
 </div>
 
 ### Composio
-<div><a href="https://x.com/AlexReibman/status/1772776340368081211"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
+<div><a href="https://www.youtube.com/watch?v=ujxKzS0b5qg"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
 <p> Function Calling</p>
 
 <p>Composio enables quick integration of 90+ tools for developers and agents, offering managed authentication, easy testing, and up-to-date APIs to simplify development and enhance functionality</p>
 
-<p><a href="https://x.com/AlexReibman/status/1772776340368081211">demo</a> | <a href="https://www.youtube.com/watch?v=ujxKzS0b5qg">demo</a> | <a href="https://www.composio.dev/">website</a> | <a href="https://docs.composio.dev/">docs</a> | <a href="https://blog.composio.dev/">blog</a> | <a href="https://github.com/SamparkAI">github profile</a></p>
+<p><a href="https://www.youtube.com/watch?v=ujxKzS0b5qg">demo</a> | <a href="https://www.youtube.com/watch?v=ujxKzS0b5qg">demo</a> | <a href="https://www.composio.dev/">website</a> | <a href="https://docs.composio.dev/">docs</a> | <a href="https://blog.composio.dev/">blog</a> | <a href="https://github.com/SamparkAI">github profile</a></p>
 </div>
 
 ### Context
@@ -694,7 +724,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Deepgram
 <div><a href="https://x.com/AlexReibman/status/1772774552260788296"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
-<p>🎙️ Transcriber Providers | 🤖 AI Agents | 🗣️ Voice Providers</p>
+<p>🎙️ Transcriber Providers | 🤖 AI Agents</p>
 
 <p><a href="https://x.com/AlexReibman/status/1772774552260788296">demo</a></p>
 </div>
@@ -1425,7 +1455,9 @@ The code that builds this repository was written with AI tools. No model output 
 
 ### Open Interpreter
 <div><a href="https://github.com/OpenInterpreter/open-interpreter"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <a href="https://github.com/OpenInterpreter/open-interpreter"><img src="https://img.shields.io/github/stars/OpenInterpreter/open-interpreter?style=social" alt="GitHub stars"></a></div>
-<p>💻 Operating System (OS) | 🤖 AI Agents</p>
+<p>💻 Operating System (OS)</p>
+
+It features interactive and programmatic chats, system message customization, and can control your computer's keyboard and mouse, allowing for enhanced control and flexibility in development environments</p>
 
 <p><a href="https://github.com/OpenInterpreter/open-interpreter">github</a></p>
 </div>
@@ -1646,9 +1678,7 @@ The code that builds this repository was written with AI tools. No model output 
 <div><a href="https://github.com/OthersideAI/self-operating-computer"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <a href="https://github.com/OthersideAI/self-operating-computer"><img src="https://img.shields.io/github/stars/OthersideAI/self-operating-computer?style=social" alt="GitHub stars"></a></div>
 <p>🤖 AI Agents</p>
 
-<p>Self Operating Computer (SOC) enables multimodal models to autonomously interact with a computer using human-like inputs and outputs, compatible with various models, and under ongoing development for more accurate functionalities</p>
-
-<p><a href="https://www.hyperwriteai.com/self-operating-computer">landing page</a> | <a href="https://github.com/OthersideAI/self-operating-computer">github</a> | <a href="https://github.com/OthersideAI">github profile</a></p>
+<p><a href="https://github.com/OthersideAI/self-operating-computer">github</a> | <a href="https://github.com/OthersideAI">github profile</a> | <a href="https://www.hyperwriteai.com/self-operating-computer">landing page</a></p>
 </div>
 
 ### ShortGPT by RayVentura
