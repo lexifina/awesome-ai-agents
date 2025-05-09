@@ -15,17 +15,25 @@ This project tracks the latest agentic AI projects and provides a list of 200+ r
 
 According to [Andrew Ng (@andrewyng)](https://github.com/andrewyng):
 
-## Awesome AI Agents
+## 🏆 Top 10 Projects
+
+${TOP_STARRED_PROJECTS}
+
+## 🚀 Rising 10 Projects (Last Month)
+
+${RISING_PROJECTS}
+
+## ✍️ All Projects
 
 ${SECTIONS}
 
-## Hire Me
+## 🙋‍♂️ Hire Me
 
-[Schedule a discovery call](https://cal.com/produvia/discovery-call) with me
+[Schedule a discovery call](https://cal.com/slavakurilyak/discovery-call) with me
 
 Disclaimer: Slava Kurilyak is the Founder/CEO at Produvia
 
-## Show Your Support
+## ❤️ Show Your Support
 
 To express your support, you can take the following actions:
 
@@ -33,7 +41,7 @@ To express your support, you can take the following actions:
 2. **Submit Suggestions**: If you have any ideas or feedback, please open a new issue [here](https://github.com/slavakurilyak/awesome-ai-agents/issues/new).
 3. **Contribute Directly**: You can contribute by forking this repository and then submitting your contributions through a new pull request [here](https://github.com/slavakurilyak/awesome-ai-agents/fork).
 
-## Star History
+## 🚀 Star History
 
 <a href="https://star-history.com/#slavakurilyak/awesome-ai-agents&Date">
  <picture>
