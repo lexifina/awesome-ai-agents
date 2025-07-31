@@ -811,7 +811,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### Deepgram
 <div><a href="https://x.com/AlexReibman/status/1772774552260788296"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a></div>
 
-<p>🎙️ Transcriber Providers | 🤖 AI Agents</p>
+<p>🤖 AI Agents | 🎙️ Transcriber Providers</p>
 
 <p><a href="https://x.com/AlexReibman/status/1772774552260788296">demo</a></p>
 </div>
