@@ -1400,6 +1400,13 @@ An optional paid MCP server provides web and iOS design references.</p>
 <p><a href="https://github.com/ZeroPointRepo/zillow-skills">github</a></p>
 </div>
 
+### Zooid
+<div><a href="https://github.com/zooid-ai/zooid"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/zooid-ai/zooid"><img src="https://img.shields.io/github/stars/zooid-ai/zooid?style=social" alt="GitHub stars"></a></div>
+<p>🖥️ UI Development</p>
+
+<p><a href="https://github.com/zooid-ai/zooid">github</a></p>
+</div>
+
 ## 🙋‍♂️ Hire Me
 
 [Schedule a discovery call](https://cal.com/slavakurilyak/discovery-call) with me
