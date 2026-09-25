@@ -442,6 +442,12 @@ The code that builds this repository was written with AI tools. No model output 
 <p><a href="https://github.com/venkat22022202/black-vault">github</a> | <a href="https://black-vault-murex.vercel.app">demo</a></p>
 </div>
 
+### Blave Agent
+<div><a href="https://github.com/Blave-TW/blave-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Blave-TW/blave-agent"><img src="https://img.shields.io/github/stars/Blave-TW/blave-agent?style=social" alt="GitHub stars"></a></div>
+<p>🤖 AI Agents</p>
+
+Live trading runs through a separate deterministic process with position reconciliation and a kill switch.</p>
+
 ### Bloop
 <div><a href="https://github.com/BloopAI/bloop"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/BloopAI/bloop"><img src="https://img.shields.io/github/stars/BloopAI/bloop?style=social" alt="GitHub stars"></a></div>
 <p>⭐ 9,480 stars (Updated: 2025-07-30)</p>
