@@ -180,6 +180,10 @@ The code that builds this repository was written with AI tools. No model output 
 <p><a href="https://github.com/agno-agi/agno">github</a></p>
 </div>
 
+### AGX
+<div><a href="https://github.com/ramarlina/agx"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ramarlina/agx"><img src="https://img.shields.io/github/stars/ramarlina/agx?style=social" alt="GitHub stars"></a></div>
+<p>🤖 AI Agents | ⚙️ Development Frameworks</p>
+
 ### AI for Database MCP Server
 <div><a href="https://github.com/dann26parr69/aifordatabase-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/dann26parr69/aifordatabase-mcp"><img src="https://img.shields.io/github/stars/dann26parr69/aifordatabase-mcp?style=social" alt="GitHub stars"></a></div>
 <p>🔌 MCP Servers | 🔧 Tool Calling (Function Calling)</p>
