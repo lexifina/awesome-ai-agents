@@ -1848,6 +1848,10 @@ It supports local and container-based execution backends, whose isolation proper
 <p><strong>Interfaces:</strong> TypeScript package on npm · Python package on PyPI · MCP servers · Docker sidecar</p>
 </div>
 
+### TeamHero
+<div><a href="https://github.com/sagiyaacoby/TeamHero"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sagiyaacoby/TeamHero"><img src="https://img.shields.io/github/stars/sagiyaacoby/TeamHero?style=social" alt="GitHub stars"></a></div>
+<p>⚙️ Development Frameworks | 🧠 Long-Term Memory</p>
+
 ### The Agentic Leaderboard
 <div><a href="https://github.com/ifyoubuildit/the-agentic-leaderboard-data"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ifyoubuildit/the-agentic-leaderboard-data"><img src="https://img.shields.io/github/stars/ifyoubuildit/the-agentic-leaderboard-data?style=social" alt="GitHub stars"></a></div>
 <p>📊 Evaluation Frameworks</p>
