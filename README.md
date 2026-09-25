@@ -1518,6 +1518,10 @@ An optional paid MCP server provides web and iOS design references.</p>
 <p><a href="https://github.com/OpenBMB/XAgent">github</a> | <a href="https://www.youtube.com/watch?v=QGkpd-tsFPA">demo</a> | <a href="https://xagent-doc.readthedocs.io/en/latest/">docs</a> | <a href="https://blog.x-agent.net/blog/xagent/">blog</a></p>
 </div>
 
+### XMACNA Funcionario Digital AgentGet Pack
+<div><a href="https://github.com/xmacna/funcionario-digital-agentget"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/xmacna/funcionario-digital-agentget"><img src="https://img.shields.io/github/stars/xmacna/funcionario-digital-agentget?style=social" alt="GitHub stars"></a></div>
+<p>🤖 AI Agents</p>
+
 ### YouTube Skills for AI Agents
 <div><a href="https://github.com/ZeroPointRepo/youtube-skills"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ZeroPointRepo/youtube-skills"><img src="https://img.shields.io/github/stars/ZeroPointRepo/youtube-skills?style=social" alt="GitHub stars"></a></div>
 <p>🤖 AI Agents</p>
