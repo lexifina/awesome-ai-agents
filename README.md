@@ -47,6 +47,10 @@ Projects are ranked by stars gained in each window; the percentage shows growth 
 <p><a href="https://github.com/VRSEN/agency-swarm">github</a></p>
 </div>
 
+### Agent 007
+<div><a href="https://github.com/bill10/agent-007"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/bill10/agent-007"><img src="https://img.shields.io/github/stars/bill10/agent-007?style=social" alt="GitHub stars"></a></div>
+<p>🤖 AI Agents</p>
+
 ### Agent by Stately AI
 
 The code that builds this repository was written with AI tools. No model output is used as legal text.
