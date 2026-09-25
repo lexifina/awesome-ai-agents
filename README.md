@@ -136,10 +136,10 @@ The code that builds this repository was written with AI tools. No model output 
 </div>
 
 ### ai-artifacts
-<div><a href="https://github.com/e2b-dev/ai-artifacts"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/e2b-dev/ai-artifacts"><img src="https://img.shields.io/github/stars/e2b-dev/ai-artifacts?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/e2b-dev/fragments"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/e2b-dev/fragments"><img src="https://img.shields.io/github/stars/e2b-dev/fragments?style=social" alt="GitHub stars"></a></div>
 <p>🖥️ UI Development</p>
 
-<p><a href="https://github.com/e2b-dev/ai-artifacts">github</a> | <a href="https://www.reddit.com/r/ClaudeAI/comments/1dmy6y2/open_source_version_of_anthropics_artifacts_ui/">reddit announcement</a> | <a href="https://github.com/e2b-dev/ai-artifacts">github</a></p>
+<p><a href="https://github.com/e2b-dev/fragments">github</a> | <a href="https://www.reddit.com/r/ClaudeAI/comments/1dmy6y2/open_source_version_of_anthropics_artifacts_ui/">reddit announcement</a> | <a href="https://github.com/e2b-dev/fragments">github</a></p>
 </div>
 
 ### AIActGuard
@@ -152,11 +152,11 @@ The code that builds this repository was written with AI tools. No model output 
 </div>
 
 ### Aider
-<div><a href="https://github.com/paul-gauthier/aider"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/paul-gauthier/aider"><img src="https://img.shields.io/github/stars/paul-gauthier/aider?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/Aider-AI/aider"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Aider-AI/aider"><img src="https://img.shields.io/github/stars/Aider-AI/aider?style=social" alt="GitHub stars"></a></div>
 <p>⭐ 36,185 stars (Updated: 2025-07-30)</p>
 <p>🤖 AI Agents</p>
 
-<p><a href="https://github.com/paul-gauthier/aider">github</a></p>
+<p><a href="https://github.com/Aider-AI/aider">github</a></p>
 </div>
 
 ### AIGEN Protocol
@@ -204,11 +204,11 @@ The code that builds this repository was written with AI tools. No model output 
 </div>
 
 ### AutoDev
-<div><a href="https://github.com/unit-mesh/auto-dev"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/unit-mesh/auto-dev"><img src="https://img.shields.io/github/stars/unit-mesh/auto-dev?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/phodal/auto-dev"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/phodal/auto-dev"><img src="https://img.shields.io/github/stars/phodal/auto-dev?style=social" alt="GitHub stars"></a></div>
 <p>⭐ 4,039 stars (Updated: 2025-07-30)</p>
 <p>🤖 AI Agents</p>
 
-<p><a href="https://github.com/unit-mesh/auto-dev">github</a> | <a href="https://ide.unitmesh.cc">docs</a></p>
+<p><a href="https://github.com/phodal/auto-dev">github</a> | <a href="https://ide.unitmesh.cc">docs</a></p>
 </div>
 
 ### AutoGen by Microsoft
@@ -265,13 +265,13 @@ The code that builds this repository was written with AI tools. No model output 
 </div>
 
 ### Bazed
-<div><a href="https://github.com/bazed-ai/bazed-af"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/bazed-ai/bazed-af"><img src="https://img.shields.io/github/stars/bazed-ai/bazed-af?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/sagentic-ai/sagentic-af"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sagentic-ai/sagentic-af"><img src="https://img.shields.io/github/stars/sagentic-ai/sagentic-af?style=social" alt="GitHub stars"></a></div>
 <p>⭐ 73 stars (Updated: 2025-07-30)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Bazed Agent Framework, aimed at empowering developers to build autonomous agent swarms without requiring deep Python ML knowledge, is facilitating the creation of sophisticated systems through TypeScript for enhanced autonomy and reliability</p>
 
-<p><a href="https://github.com/bazed-ai/bazed-af">github</a> | <a href="https://bazed.ai/">website</a> | <a href="https://discord.gg/VmEEUrc7dg">discord</a></p>
+<p><a href="https://github.com/sagentic-ai/sagentic-af">github</a> | <a href="https://bazed.ai/">website</a> | <a href="https://discord.gg/VmEEUrc7dg">discord</a></p>
 </div>
 
 ### BindAI
@@ -401,11 +401,11 @@ Live trading runs through a separate deterministic process with position reconci
 </div>
 
 ### crewAI by João Moura
-<div><a href="https://github.com/joaomdmoura/crewai"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/joaomdmoura/crewai"><img src="https://img.shields.io/github/stars/joaomdmoura/crewai?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/crewAIInc/crewAI"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/crewAIInc/crewAI"><img src="https://img.shields.io/github/stars/crewAIInc/crewAI?style=social" alt="GitHub stars"></a></div>
 <p>⭐ 35,054 stars (Updated: 2025-07-30)</p>
 <p>⚙️ Development Frameworks</p>
 
-<p><a href="https://github.com/joaomdmoura/crewai">github</a> | <a href="https://github.com/joaomdmoura">github profile</a></p>
+<p><a href="https://github.com/crewAIInc/crewAI">github</a> | <a href="https://github.com/joaomdmoura">github profile</a></p>
 </div>
 
 ### DB-GPT
@@ -498,13 +498,13 @@ Live trading runs through a separate deterministic process with position reconci
 </div>
 
 ### GPT Computer Assistant
-<div><a href="https://github.com/onuratakan/gpt-computer-assistant"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/onuratakan/gpt-computer-assistant"><img src="https://img.shields.io/github/stars/onuratakan/gpt-computer-assistant?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/Upsonic/Upsonic"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Upsonic/Upsonic"><img src="https://img.shields.io/github/stars/Upsonic/Upsonic?style=social" alt="GitHub stars"></a></div>
 <p>⭐ 7,625 stars (Updated: 2025-07-30)</p>
 <p>💻 Operating System (OS)</p>
 
 <p>GPT Computer Assistant is an unofficial app that brings ChatGPT functionality to Windows and Linux, allowing for screen reading, microphone use, system audio interaction, clipboard management, script execution, and more</p>
 
-<p><a href="https://github.com/onuratakan/gpt-computer-assistant">github</a></p>
+<p><a href="https://github.com/Upsonic/Upsonic">github</a></p>
 </div>
 
 ### GPT Pilot
@@ -568,11 +568,11 @@ Live trading runs through a separate deterministic process with position reconci
 </div>
 
 ### Instructor
-<div><a href="https://github.com/jxnl/instructor"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/jxnl/instructor"><img src="https://img.shields.io/github/stars/jxnl/instructor?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/567-labs/instructor"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/567-labs/instructor"><img src="https://img.shields.io/github/stars/567-labs/instructor?style=social" alt="GitHub stars"></a></div>
 <p>⭐ 11,088 stars (Updated: 2025-07-30)</p>
 <p>🏗️ Structured Outputs</p>
 
-<p><a href="https://github.com/jxnl/instructor">github</a> | <a href="https://python.useinstructor.com/">website</a></p>
+<p><a href="https://github.com/567-labs/instructor">github</a> | <a href="https://python.useinstructor.com/">website</a></p>
 </div>
 
 ### InsumerAPI Agent Tools
@@ -735,11 +735,11 @@ Live trading runs through a separate deterministic process with position reconci
 </div>
 
 ### Lobe Chat
-<div><a href="https://github.com/lobehub/lobe-chat"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/lobehub/lobe-chat"><img src="https://img.shields.io/github/stars/lobehub/lobe-chat?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/lobehub/lobehub"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/lobehub/lobehub"><img src="https://img.shields.io/github/stars/lobehub/lobehub?style=social" alt="GitHub stars"></a></div>
 <p>⭐ 63,923 stars (Updated: 2025-07-30)</p>
 <p>⚙️ Development Frameworks</p>
 
-<p><a href="https://github.com/lobehub/lobe-chat">github</a> | <a href="https://chat-preview.lobehub.com/">website</a></p>
+<p><a href="https://github.com/lobehub/lobehub">github</a> | <a href="https://chat-preview.lobehub.com/">website</a></p>
 </div>
 
 ### LocalGPT
@@ -781,13 +781,13 @@ Live trading runs through a separate deterministic process with position reconci
 </div>
 
 ### MemGPT
-<div><a href="https://github.com/cpacker/MemGPT/"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/cpacker/MemGPT/"><img src="https://img.shields.io/github/stars/cpacker/MemGPT?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/letta-ai/letta/"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/letta-ai/letta/"><img src="https://img.shields.io/github/stars/letta-ai/letta?style=social" alt="GitHub stars"></a></div>
 <p>⭐ 17,568 stars (Updated: 2025-07-30)</p>
 <p>🧠 Long-Term Memory</p>
 
 <p>MemGPT introduces a customizable AI chatbot framework with self-editing memory and access to unlimited data, promoting perpetual, context-rich conversations</p>
 
-<p><a href="https://memgpt.ai/">website</a> | <a href="https://github.com/cpacker/MemGPT/">github</a></p>
+<p><a href="https://memgpt.ai/">website</a> | <a href="https://github.com/letta-ai/letta/">github</a></p>
 </div>
 
 ### MergeKit
@@ -813,11 +813,11 @@ Live trading runs through a separate deterministic process with position reconci
 </div>
 
 ### NeMo Guardrails
-<div><a href="https://github.com/NVIDIA/NeMo-Guardrails"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/NVIDIA/NeMo-Guardrails"><img src="https://img.shields.io/github/stars/NVIDIA/NeMo-Guardrails?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/NVIDIA-NeMo/Guardrails"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/NVIDIA-NeMo/Guardrails"><img src="https://img.shields.io/github/stars/NVIDIA-NeMo/Guardrails?style=social" alt="GitHub stars"></a></div>
 <p>⭐ 4,937 stars (Updated: 2025-07-30)</p>
 <p>🛡️ Safety Guardrails (Safeguarding)</p>
 
-<p><a href="https://github.com/NVIDIA/NeMo-Guardrails">github</a> | <a href="https://arxiv.org/abs/2310.10501">research paper</a></p>
+<p><a href="https://github.com/NVIDIA-NeMo/Guardrails">github</a> | <a href="https://arxiv.org/abs/2310.10501">research paper</a></p>
 </div>
 
 ### Nexus-Agent
@@ -926,11 +926,11 @@ It features interactive and programmatic chats, system message customization, an
 </div>
 
 ### Outlines
-<div><a href="https://github.com/outlines-dev/outlines"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/outlines-dev/outlines"><img src="https://img.shields.io/github/stars/outlines-dev/outlines?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/dottxt-ai/outlines"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/dottxt-ai/outlines"><img src="https://img.shields.io/github/stars/dottxt-ai/outlines?style=social" alt="GitHub stars"></a></div>
 <p>⭐ 12,182 stars (Updated: 2025-07-30)</p>
 <p>🏗️ Structured Outputs</p>
 
-<p><a href="https://github.com/outlines-dev/outlines">github</a> | <a href="https://outlines-dev.github.io/outlines/">website</a> | <a href="https://discord.gg/ZxBxyWmW5n">discord</a></p>
+<p><a href="https://github.com/dottxt-ai/outlines">github</a> | <a href="https://outlines-dev.github.io/outlines/">website</a> | <a href="https://discord.gg/ZxBxyWmW5n">discord</a></p>
 </div>
 
 ### Perplexity-Inspired LLM Answer Engine
@@ -1088,11 +1088,11 @@ It supports local and container-based execution backends, whose isolation proper
 </div>
 
 ### SWE-agent
-<div><a href="https://github.com/princeton-nlp/SWE-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/princeton-nlp/SWE-agent"><img src="https://img.shields.io/github/stars/princeton-nlp/SWE-agent?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/SWE-agent/SWE-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/SWE-agent/SWE-agent"><img src="https://img.shields.io/github/stars/SWE-agent/SWE-agent?style=social" alt="GitHub stars"></a></div>
 <p>⭐ 16,847 stars (Updated: 2025-07-30)</p>
 <p>⚙️ Development Frameworks</p>
 
-<p><a href="https://github.com/princeton-nlp/SWE-agent">github</a> | <a href="https://swe-agent.com/">website</a></p>
+<p><a href="https://github.com/SWE-agent/SWE-agent">github</a> | <a href="https://swe-agent.com/">website</a></p>
 </div>
 
 ### Synapse Messenger
