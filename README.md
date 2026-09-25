@@ -601,6 +601,15 @@ Live trading runs through a separate deterministic process with position reconci
 <div><a href="https://github.com/agentweave/cortex"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/agentweave/cortex"><img src="https://img.shields.io/github/stars/agentweave/cortex?style=social" alt="GitHub stars"></a></div>
 <p>⚙️ Development Frameworks</p>
 
+### Cortex Memory
+<div><a href="https://github.com/SKULLFIRE07/cortex-memory"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/SKULLFIRE07/cortex-memory"><img src="https://img.shields.io/github/stars/SKULLFIRE07/cortex-memory?style=social" alt="GitHub stars"></a></div>
+<p>🧠 Long-Term Memory</p>
+
+<p><a href="https://github.com/SKULLFIRE07/cortex-memory">github</a></p>
+<p><strong>Capabilities:</strong> Capture project decisions, patterns, and context across coding sessions · Persist and retrieve multi-layer project memory · Inject relevant memory into new assistant sessions</p>
+<p><strong>Interfaces:</strong> VS Code extension · CLI · MCP server</p>
+</div>
+
 ### CorvinOS
 <div><a href="https://github.com/CorvinLabs/CorvinOS"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/CorvinLabs/CorvinOS"><img src="https://img.shields.io/github/stars/CorvinLabs/CorvinOS?style=social" alt="GitHub stars"></a></div>
 <p>🤖 AI Agents | 💻 Local Inference | 💻 Operating System (OS)</p>
