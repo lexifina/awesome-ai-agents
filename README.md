@@ -598,6 +598,10 @@ Live trading runs through a separate deterministic process with position reconci
 <p><a href="https://github.com/topoteretes/cognee">github</a></p>
 </div>
 
+### ConnectOnion
+<div><a href="https://github.com/openonion/connectonion"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/openonion/connectonion"><img src="https://img.shields.io/github/stars/openonion/connectonion?style=social" alt="GitHub stars"></a></div>
+<p>⚙️ Development Frameworks | 🔧 Tool Calling (Function Calling)</p>
+
 ### Context7
 <div><a href="https://github.com/upstash/context7"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/upstash/context7"><img src="https://img.shields.io/github/stars/upstash/context7?style=social" alt="GitHub stars"></a></div>
 <p>🔌 MCP Servers</p>
