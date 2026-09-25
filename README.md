@@ -630,6 +630,17 @@ Live trading runs through a separate deterministic process with position reconci
 <p><a href="https://github.com/CorvinLabs/CorvinOS">github</a></p>
 </div>
 
+### CoWorker Protocol
+<div><a href="https://github.com/ZiwayZhao/agent-coworker"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ZiwayZhao/agent-coworker"><img src="https://img.shields.io/github/stars/ZiwayZhao/agent-coworker?style=social" alt="GitHub stars"></a></div>
+<p>⚙️ Development Frameworks | 📏 Standardization</p>
+
+<p>A peer-to-peer protocol for serving and invoking agent skills over XMTP with encrypted communication and revocable trust.</p>
+
+<p><a href="https://github.com/ZiwayZhao/agent-coworker">github</a></p>
+<p><strong>Capabilities:</strong> Serve remote agent skills without distributing their implementation · Delegate tasks asynchronously between agents · Apply trust levels and version checks to remote skill calls</p>
+<p><strong>Interfaces:</strong> Python package · MCP server · XMTP</p>
+</div>
+
 ### crewAI by João Moura
 <div><a href="https://github.com/crewAIInc/crewAI"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/crewAIInc/crewAI"><img src="https://img.shields.io/github/stars/crewAIInc/crewAI?style=social" alt="GitHub stars"></a></div>
 <p>⭐ 35,054 stars (Updated: 2025-07-30)</p>
