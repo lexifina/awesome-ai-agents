@@ -168,6 +168,12 @@ The code that builds this repository was written with AI tools. No model output 
 <p><a href="https://github.com/smartcomputer-ai/agent-os">github</a></p>
 </div>
 
+### Agents Squads
+<div><a href="https://github.com/agents-squads/squads-cli"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/agents-squads/squads-cli"><img src="https://img.shields.io/github/stars/agents-squads/squads-cli?style=social" alt="GitHub stars"></a></div>
+<p>⚙️ Development Frameworks</p>
+
+<p>Agents Squads is a CLI for defining and running autonomous AI squads with persistent memory, shared goals, git-backed state, and verification across engineering, research, product, and operations.</p>
+
 ### AgentServices
 <div><a href="https://github.com/vbkotecha/agentservices-api"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/vbkotecha/agentservices-api"><img src="https://img.shields.io/github/stars/vbkotecha/agentservices-api?style=social" alt="GitHub stars"></a></div>
 <p>🔌 MCP Servers</p>
