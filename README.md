@@ -125,6 +125,15 @@ The code that builds this repository was written with AI tools. No model output 
 <p><a href="https://github.com/Josh-XT/AGiXT">github</a> | <a href="https://agixt.com/">website</a></p>
 </div>
 
+### Agno
+<div><a href="https://github.com/agno-agi/agno"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/agno-agi/agno"><img src="https://img.shields.io/github/stars/agno-agi/agno?style=social" alt="GitHub stars"></a></div>
+<p>⚙️ Development Frameworks</p>
+
+<p>Agno is a model-agnostic framework for building multi-agent systems with memory, knowledge, and reasoning.</p>
+
+<p><a href="https://github.com/agno-agi/agno">github</a></p>
+</div>
+
 ### AI SDK by Vercel
 <div><a href="https://github.com/vercel/ai"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/vercel/ai"><img src="https://img.shields.io/github/stars/vercel/ai?style=social" alt="GitHub stars"></a></div>
 <p>⭐ 16,133 stars (Updated: 2025-07-30)</p>
@@ -255,6 +264,15 @@ The code that builds this repository was written with AI tools. No model output 
 <p><a href="https://github.com/chaitin/baizhi-agent-toolkit">github</a></p>
 </div>
 
+### BAML
+<div><a href="https://github.com/BoundaryML/baml"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/BoundaryML/baml"><img src="https://img.shields.io/github/stars/BoundaryML/baml?style=social" alt="GitHub stars"></a></div>
+<p>🏗️ Structured Outputs</p>
+
+<p>BAML is a domain-specific language for building typed LLM functions with structured outputs and streaming.</p>
+
+<p><a href="https://github.com/BoundaryML/baml">github</a></p>
+</div>
+
 ### BasedAgents
 <div><a href="https://github.com/maxfain/basedagents"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/maxfain/basedagents"><img src="https://img.shields.io/github/stars/maxfain/basedagents?style=social" alt="GitHub stars"></a></div>
 <p>🤖 AI Agents</p>
@@ -295,6 +313,13 @@ The code that builds this repository was written with AI tools. No model output 
 <p>🤖 AI Agents</p>
 
 Live trading runs through a separate deterministic process with position reconciliation and a kill switch.</p>
+
+### browser-use
+<div><a href="https://github.com/browser-use/browser-use"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/browser-use/browser-use"><img src="https://img.shields.io/github/stars/browser-use/browser-use?style=social" alt="GitHub stars"></a></div>
+<p>🌐 Web Browsing Frameworks</p>
+
+<p><a href="https://github.com/browser-use/browser-use">github</a></p>
+</div>
 
 ### BrowsingAgent by Agency Swarm
 <div><a href="https://github.com/VRSEN/agency-swarm/tree/main/agency_swarm/agents/BrowsingAgent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/VRSEN/agency-swarm/tree/main/agency_swarm/agents/BrowsingAgent"><img src="https://img.shields.io/github/stars/VRSEN/agency-swarm?style=social" alt="GitHub stars"></a></div>
@@ -349,6 +374,13 @@ Live trading runs through a separate deterministic process with position reconci
 <p>ChatDev is a virtual software company utilizing intelligent agents to revolutionize the digital world through programming, offering a highly customizable framework and integrating innovative approaches like Experiential Co-Learning, Docker support, Git management, and Human-Agent Interaction</p>
 
 <p><a href="https://github.com/OpenBMB/ChatDev">github</a> | <a href="https://github.com/OpenBMB">github profile</a></p>
+</div>
+
+### Claude Agent SDK
+<div><a href="https://github.com/anthropics/claude-agent-sdk-python"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/anthropics/claude-agent-sdk-python"><img src="https://img.shields.io/github/stars/anthropics/claude-agent-sdk-python?style=social" alt="GitHub stars"></a></div>
+<p>⚙️ Development Frameworks</p>
+
+<p><a href="https://github.com/anthropics/claude-agent-sdk-python">github</a></p>
 </div>
 
 ### ClawBench
@@ -491,6 +523,13 @@ Live trading runs through a separate deterministic process with position reconci
 <p><a href="https://github.com/Mafengwo292/evo-ai">github</a></p>
 </div>
 
+### Firecrawl
+<div><a href="https://github.com/firecrawl/firecrawl"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/firecrawl/firecrawl"><img src="https://img.shields.io/github/stars/firecrawl/firecrawl?style=social" alt="GitHub stars"></a></div>
+<p>🌐 Web Browsing Frameworks</p>
+
+<p><a href="https://github.com/firecrawl/firecrawl">github</a></p>
+</div>
+
 ### Flowise
 <div><a href="https://github.com/FlowiseAI/Flowise"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/FlowiseAI/Flowise"><img src="https://img.shields.io/github/stars/FlowiseAI/Flowise?style=social" alt="GitHub stars"></a></div>
 <p>⭐ 42,100 stars (Updated: 2025-07-30)</p>
@@ -511,6 +550,15 @@ Live trading runs through a separate deterministic process with position reconci
 <p>🔌 MCP Servers | 🔧 Tool Calling (Function Calling)</p>
 
 <p><a href="https://github.com/github/github-mcp-server">github</a></p>
+</div>
+
+### Google ADK
+<div><a href="https://github.com/google/adk-python"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/google/adk-python"><img src="https://img.shields.io/github/stars/google/adk-python?style=social" alt="GitHub stars"></a></div>
+<p>⚙️ Development Frameworks</p>
+
+<p>Google's open-source Agent Development Kit for building, evaluating, and deploying multi-agent systems.</p>
+
+<p><a href="https://github.com/google/adk-python">github</a></p>
 </div>
 
 ### GPT Computer Assistant
@@ -786,6 +834,13 @@ Live trading runs through a separate deterministic process with position reconci
 <p><a href="https://github.com/PrefectHQ/marvin/">github</a> | <a href="https://askmarvin.ai/">website</a></p>
 </div>
 
+### Mastra
+<div><a href="https://github.com/mastra-ai/mastra"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/mastra-ai/mastra"><img src="https://img.shields.io/github/stars/mastra-ai/mastra?style=social" alt="GitHub stars"></a></div>
+<p>⚙️ Development Frameworks</p>
+
+<p><a href="https://github.com/mastra-ai/mastra">github</a></p>
+</div>
+
 ### mem0
 <div><a href="https://github.com/mem0ai/mem0"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/mem0ai/mem0"><img src="https://img.shields.io/github/stars/mem0ai/mem0?style=social" alt="GitHub stars"></a></div>
 <p>⭐ 37,574 stars (Updated: 2025-07-30)</p>
@@ -814,6 +869,13 @@ Live trading runs through a separate deterministic process with position reconci
 <p><a href="https://github.com/arcee-ai/mergekit">github</a></p>
 </div>
 
+### Microsoft Agent Framework
+<div><a href="https://github.com/microsoft/agent-framework"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/microsoft/agent-framework"><img src="https://img.shields.io/github/stars/microsoft/agent-framework?style=social" alt="GitHub stars"></a></div>
+<p>⚙️ Development Frameworks</p>
+
+<p><a href="https://github.com/microsoft/agent-framework">github</a></p>
+</div>
+
 ### Mnemoverse
 <div><a href="https://github.com/mnemoverse/mcp-memory-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/mnemoverse/mcp-memory-server"><img src="https://img.shields.io/github/stars/mnemoverse/mcp-memory-server?style=social" alt="GitHub stars"></a></div>
 <p>🧠 Long-Term Memory</p>
@@ -826,6 +888,15 @@ Live trading runs through a separate deterministic process with position reconci
 <p>💻 Operating System (OS)</p>
 
 <p><a href="https://github.com/moching-ai-dev/moching">github</a></p>
+</div>
+
+### Model Context Protocol
+<div><a href="https://github.com/modelcontextprotocol/modelcontextprotocol"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/modelcontextprotocol/modelcontextprotocol"><img src="https://img.shields.io/github/stars/modelcontextprotocol/modelcontextprotocol?style=social" alt="GitHub stars"></a></div>
+<p>📏 Standardization | 🔧 Tool Calling (Function Calling)</p>
+
+<p>An open protocol standard for connecting AI applications to tools and data sources through a client-server interface.</p>
+
+<p><a href="https://github.com/modelcontextprotocol/modelcontextprotocol">github</a></p>
 </div>
 
 ### NeMo Guardrails
@@ -924,14 +995,22 @@ It features interactive and programmatic chats, system message customization, an
 <p><a href="https://github.com/the-open-agent/openagent">github</a></p>
 </div>
 
-### OpenDevin
-<div><a href="https://github.com/OpenDevin/OpenDevin"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/OpenDevin/OpenDevin"><img src="https://img.shields.io/github/stars/OpenDevin/OpenDevin?style=social" alt="GitHub stars"></a></div>
-<p>⭐ 61,429 stars (Updated: 2025-07-30)</p>
+### OpenAI Agents SDK
+<div><a href="https://github.com/openai/openai-agents-python"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/openai/openai-agents-python"><img src="https://img.shields.io/github/stars/openai/openai-agents-python?style=social" alt="GitHub stars"></a></div>
+<p>⚙️ Development Frameworks</p>
+
+<p>OpenAI's framework for building agent workflows with tools, handoffs, guardrails, sessions, and tracing.</p>
+
+<p><a href="https://github.com/openai/openai-agents-python">github</a></p>
+</div>
+
+### OpenHands (formerly OpenDevin)
+<div><a href="https://github.com/OpenHands/OpenHands"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/OpenHands/OpenHands"><img src="https://img.shields.io/github/stars/OpenHands/OpenHands?style=social" alt="GitHub stars"></a></div>
 <p>🤖 AI Agents</p>
 
-<p>OpenDevin is an open-source initiative aimed at replicating and enhancing the autonomous AI software engineer Devin, focusing on collaboration and complex task execution in software development, emphasizing its relevance to advancing agentic AI technologies</p>
+<p>OpenHands is an open-source software development agent platform that can edit code, run commands, and interact with tools.</p>
 
-<p><a href="https://github.com/OpenDevin/OpenDevin">github</a> | <a href="https://github.com/OpenDevin">github profile</a></p>
+<p><a href="https://github.com/OpenHands/OpenHands">github</a></p>
 </div>
 
 ### Orkas
@@ -1079,6 +1158,24 @@ It supports local and container-based execution backends, whose isolation proper
 <p><strong>Interfaces:</strong> MCP server · HTTP API · Web application</p>
 </div>
 
+### smolagents
+<div><a href="https://github.com/huggingface/smolagents"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/huggingface/smolagents"><img src="https://img.shields.io/github/stars/huggingface/smolagents?style=social" alt="GitHub stars"></a></div>
+<p>⚙️ Development Frameworks | 💻 Terminal-Friendly</p>
+
+<p>Hugging Face's lightweight agent framework, including code agents that write and execute Python actions.</p>
+
+<p><a href="https://github.com/huggingface/smolagents">github</a></p>
+</div>
+
+### Stagehand
+<div><a href="https://github.com/browserbase/stagehand"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/browserbase/stagehand"><img src="https://img.shields.io/github/stars/browserbase/stagehand?style=social" alt="GitHub stars"></a></div>
+<p>🌐 Web Browsing Frameworks</p>
+
+<p>Stagehand adds natural-language act, extract, and observe APIs to Playwright for browser automation.</p>
+
+<p><a href="https://github.com/browserbase/stagehand">github</a></p>
+</div>
+
 ### stipend.sh
 <div><a href="https://github.com/stipend-sh/stipend"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/stipend-sh/stipend"><img src="https://img.shields.io/github/stars/stipend-sh/stipend?style=social" alt="GitHub stars"></a></div>
 <p>🔧 Tool Calling (Function Calling)</p>
@@ -1091,6 +1188,15 @@ It supports local and container-based execution backends, whose isolation proper
 <p>🤖 AI Agents</p>
 
 <p>A GPS-aware mobile web app that discovers nearby landmarks, generates location-based stories with an LLM, and narrates them as users walk.</p>
+
+### Strands Agents
+<div><a href="https://github.com/strands-agents/harness-sdk"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/strands-agents/harness-sdk"><img src="https://img.shields.io/github/stars/strands-agents/harness-sdk?style=social" alt="GitHub stars"></a></div>
+<p>⚙️ Development Frameworks</p>
+
+<p>AWS's model-driven SDK for building agents that use tools through a model-directed loop.</p>
+
+<p><a href="https://github.com/strands-agents/harness-sdk">github</a></p>
+</div>
 
 ### Strata
 <div><a href="https://github.com/ItSeemedLikeAGoodIdeaAtTheTime/strata"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ItSeemedLikeAGoodIdeaAtTheTime/strata"><img src="https://img.shields.io/github/stars/ItSeemedLikeAGoodIdeaAtTheTime/strata?style=social" alt="GitHub stars"></a></div>
