@@ -741,6 +741,10 @@ Live trading runs through a separate deterministic process with position reconci
 <p><a href="https://github.com/JesseGdotIO/hermesplant-mcp-server">github</a></p>
 </div>
 
+### HVTracker
+<div><a href="https://github.com/YugantM/hvtracker"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/YugantM/hvtracker"><img src="https://img.shields.io/github/stars/YugantM/hvtracker?style=social" alt="GitHub stars"></a></div>
+<p>🛡️ Safety Guardrails (Safeguarding)</p>
+
 ### Instructor
 <div><a href="https://github.com/567-labs/instructor"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/567-labs/instructor"><img src="https://img.shields.io/github/stars/567-labs/instructor?style=social" alt="GitHub stars"></a></div>
 <p>⭐ 11,088 stars (Updated: 2025-07-30)</p>
