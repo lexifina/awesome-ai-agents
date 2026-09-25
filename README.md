@@ -549,6 +549,10 @@ Live trading runs through a separate deterministic process with position reconci
 <p><a href="https://github.com/continuedev/continue">github</a> | <a href="https://continue.dev">website</a></p>
 </div>
 
+### Corellis
+<div><a href="https://github.com/CorellisOrg/Corellis"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/CorellisOrg/Corellis"><img src="https://img.shields.io/github/stars/CorellisOrg/Corellis?style=social" alt="GitHub stars"></a></div>
+<p>🤖 AI Agents | 🧠 Long-Term Memory | 🛡️ Safety Guardrails (Safeguarding)</p>
+
 ### CorvinOS
 <div><a href="https://github.com/CorvinLabs/CorvinOS"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/CorvinLabs/CorvinOS"><img src="https://img.shields.io/github/stars/CorvinLabs/CorvinOS?style=social" alt="GitHub stars"></a></div>
 <p>🤖 AI Agents | 💻 Local Inference | 💻 Operating System (OS)</p>
