@@ -1324,6 +1324,13 @@ It keeps the live call available while work runs and returns results as local fi
 <p><strong>Interfaces:</strong> Voice call · Desktop app · MCP</p>
 </div>
 
+### Tree Ring Memory Framework
+<div><a href="https://github.com/TerminallyLazy/Tree-Ring-Memory"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/TerminallyLazy/Tree-Ring-Memory"><img src="https://img.shields.io/github/stars/TerminallyLazy/Tree-Ring-Memory?style=social" alt="GitHub stars"></a></div>
+<p>🧠 Long-Term Memory</p>
+
+<p><a href="https://github.com/TerminallyLazy/Tree-Ring-Memory">github</a></p>
+</div>
+
 ### TypeChat
 <div><a href="https://github.com/microsoft/TypeChat"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/microsoft/TypeChat"><img src="https://img.shields.io/github/stars/microsoft/TypeChat?style=social" alt="GitHub stars"></a></div>
 <p>⭐ 8,536 stars (Updated: 2025-07-30)</p>
