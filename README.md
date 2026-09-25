@@ -1508,6 +1508,10 @@ It supports local and container-based execution backends, whose isolation proper
 <p><a href="https://github.com/Bengtsson78/genesis-accord-standard">github</a></p>
 </div>
 
+### The Polyglot Protocol
+<div><a href="https://github.com/sabir-gbs/the-polyglot-protocol"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sabir-gbs/the-polyglot-protocol"><img src="https://img.shields.io/github/stars/sabir-gbs/the-polyglot-protocol?style=social" alt="GitHub stars"></a></div>
+<p>📏 Standardization</p>
+
 ### Thursday
 <div><a href="https://github.com/cgoinglove/thursday"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/cgoinglove/thursday"><img src="https://img.shields.io/github/stars/cgoinglove/thursday?style=social" alt="GitHub stars"></a></div>
 <p>👤 Personal Assistants</p>
