@@ -107,6 +107,15 @@ The code that builds this repository was written with AI tools. No model output 
 <div><a href="https://github.com/madarco/agentbox"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/madarco/agentbox"><img src="https://img.shields.io/github/stars/madarco/agentbox?style=social" alt="GitHub stars"></a></div>
 <p>🤖 AI Agents | ⚙️ Development Frameworks</p>
 
+### AgentField
+<div><a href="https://github.com/Agent-Field/agentfield"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Agent-Field/agentfield"><img src="https://img.shields.io/github/stars/Agent-Field/agentfield?style=social" alt="GitHub stars"></a></div>
+<p>🤖 AI Agents | ⚙️ Development Frameworks | 👁️ Observability Frameworks</p>
+
+<p><a href="https://github.com/Agent-Field/agentfield">github</a></p>
+<p><strong>Capabilities:</strong> Expose agent functions as REST endpoints for services and other agents · Coordinate multi-agent workflows with fan-out, queues, and retries · Operate agent backends with memory and execution observability</p>
+<p><strong>Interfaces:</strong> Python SDK · Go SDK · TypeScript SDK · REST API · Control plane</p>
+</div>
+
 ### agentfix-mini-scanner
 <div><a href="https://github.com/Virt92/agentfix-oss-scanner"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Virt92/agentfix-oss-scanner"><img src="https://img.shields.io/github/stars/Virt92/agentfix-oss-scanner?style=social" alt="GitHub stars"></a></div>
 <p>📊 Evaluation Frameworks</p>
