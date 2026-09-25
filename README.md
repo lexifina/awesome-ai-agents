@@ -1135,6 +1135,15 @@ Live trading runs through a separate deterministic process with position reconci
 <p><a href="https://github.com/danielyedaniel/jevme">github</a></p>
 </div>
 
+### Julep
+<div><a href="https://github.com/julep-ai/julep"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/julep-ai/julep"><img src="https://img.shields.io/github/stars/julep-ai/julep?style=social" alt="GitHub stars"></a></div>
+<p>⚙️ Development Frameworks</p>
+
+<p><a href="https://github.com/julep-ai/julep">github</a></p>
+<p><strong>Capabilities:</strong> durable agent workflows · safe retries and failure recovery · step-level execution tracing</p>
+<p><strong>Interfaces:</strong> Python SDK · API</p>
+</div>
+
 ### k8s4claw
 <div><a href="https://github.com/Prismer-AI/k8s4claw"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Prismer-AI/k8s4claw"><img src="https://img.shields.io/github/stars/Prismer-AI/k8s4claw?style=social" alt="GitHub stars"></a></div>
 <p>🤖 AI Agents | ⚙️ Development Frameworks | 🛡️ Safety Guardrails (Safeguarding)</p>
