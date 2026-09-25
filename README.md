@@ -961,6 +961,10 @@ It features interactive and programmatic chats, system message customization, an
 <p><a href="https://github.com/superagent-ai/superagent">github</a> | <a href="https://github.com/superagent-ai">github profile</a></p>
 </div>
 
+### Superagent for Mac
+<div><a href="https://github.com/pungme/superagent-desktop"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/pungme/superagent-desktop"><img src="https://img.shields.io/github/stars/pungme/superagent-desktop?style=social" alt="GitHub stars"></a></div>
+<p>💻 Operating System (OS)</p>
+
 ### Swarms
 <div><a href="https://github.com/kyegomez/swarms/"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/kyegomez/swarms/"><img src="https://img.shields.io/github/stars/kyegomez/swarms?style=social" alt="GitHub stars"></a></div>
 <p>⭐ 5,068 stars (Updated: 2025-07-30)</p>
