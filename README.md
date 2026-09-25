@@ -137,6 +137,10 @@ The code that builds this repository was written with AI tools. No model output 
 <p><a href="https://github.com/vbkotecha/agentservices-api">github</a></p>
 </div>
 
+### AgentTrace
+<div><a href="https://github.com/luoyuctl/agenttrace"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/luoyuctl/agenttrace"><img src="https://img.shields.io/github/stars/luoyuctl/agenttrace?style=social" alt="GitHub stars"></a></div>
+<p>👁️ Observability Frameworks | 💻 Terminal-Friendly</p>
+
 ### AgentWatch
 <div><a href="https://github.com/nicofains1/agentwatch"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/nicofains1/agentwatch"><img src="https://img.shields.io/github/stars/nicofains1/agentwatch?style=social" alt="GitHub stars"></a></div>
 <p>👁️ Observability Frameworks</p>
