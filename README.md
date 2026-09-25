@@ -999,6 +999,13 @@ It supports local and container-based execution backends, whose isolation proper
 <p><strong>Interfaces:</strong> MCP server · HTTP API · Web application</p>
 </div>
 
+### stipend.sh
+<div><a href="https://github.com/stipend-sh/stipend"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/stipend-sh/stipend"><img src="https://img.shields.io/github/stars/stipend-sh/stipend?style=social" alt="GitHub stars"></a></div>
+<p>🔧 Tool Calling (Function Calling)</p>
+
+<p><a href="https://github.com/stipend-sh/stipend">github</a></p>
+</div>
+
 ### StoryRoute
 <div><a href="https://github.com/samirasadov28-code/storyroute"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/samirasadov28-code/storyroute"><img src="https://img.shields.io/github/stars/samirasadov28-code/storyroute?style=social" alt="GitHub stars"></a></div>
 <p>🤖 AI Agents</p>
