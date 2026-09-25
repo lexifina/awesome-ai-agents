@@ -1102,6 +1102,13 @@ The code that builds this repository was written with AI tools. No model output 
 <p><a href="https://github.com/mnemoverse/mcp-memory-server">github</a></p>
 </div>
 
+### Moching
+<div><a href="https://github.com/moching-ai-dev/moching"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/moching-ai-dev/moching"><img src="https://img.shields.io/github/stars/moching-ai-dev/moching?style=social" alt="GitHub stars"></a></div>
+<p>💻 Operating System (OS)</p>
+
+<p><a href="https://github.com/moching-ai-dev/moching">github</a></p>
+</div>
+
 ### NavAIGuide
 <div><a href="https://github.com/francedot/NavAIGuide-TS"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/francedot/NavAIGuide-TS"><img src="https://img.shields.io/github/stars/francedot/NavAIGuide-TS?style=social" alt="GitHub stars"></a></div>
 <p>⭐ 114 stars (Updated: 2025-07-30)</p>
