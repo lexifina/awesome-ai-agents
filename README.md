@@ -1454,6 +1454,10 @@ Live trading runs through a separate deterministic process with position reconci
 <p><a href="https://github.com/ollama/ollama">github</a> | <a href="https://github.com/ollama">github profile</a></p>
 </div>
 
+### OMEGA Memory
+<div><a href="https://github.com/omega-memory/omega-memory"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/omega-memory/omega-memory"><img src="https://img.shields.io/github/stars/omega-memory/omega-memory?style=social" alt="GitHub stars"></a></div>
+<p>🧠 Long-Term Memory</p>
+
 ### Open Index
 <div><a href="https://github.com/DrDroidLab/open-index"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/DrDroidLab/open-index"><img src="https://img.shields.io/github/stars/DrDroidLab/open-index?style=social" alt="GitHub stars"></a></div>
 <p>🧠 Long-Term Memory</p>
