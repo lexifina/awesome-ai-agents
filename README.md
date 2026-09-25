@@ -1984,6 +1984,10 @@ An optional paid MCP server provides web and iOS design references.</p>
 
 <p>A self-hosted AI terminal that shares the user's PTY, drafts commands in the terminal input for review, and supports SSH and agent integrations.</p>
 
+### WritBase
+<div><a href="https://github.com/Writbase/writbase"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Writbase/writbase"><img src="https://img.shields.io/github/stars/Writbase/writbase?style=social" alt="GitHub stars"></a></div>
+<p>⚙️ Development Frameworks</p>
+
 ### XAgent
 <div><a href="https://github.com/OpenBMB/XAgent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/OpenBMB/XAgent"><img src="https://img.shields.io/github/stars/OpenBMB/XAgent?style=social" alt="GitHub stars"></a></div>
 <p>⭐ 8,404 stars (Updated: 2025-07-30)</p>
