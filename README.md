@@ -723,6 +723,10 @@ Live trading runs through a separate deterministic process with position reconci
 <div><a href="https://github.com/momenbasel/CryptoGuard"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/momenbasel/CryptoGuard"><img src="https://img.shields.io/github/stars/momenbasel/CryptoGuard?style=social" alt="GitHub stars"></a></div>
 <p>🤖 AI Agents | 🛡️ Safety Guardrails (Safeguarding)</p>
 
+### CUGA
+<div><a href="https://github.com/cuga-project/cuga-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/cuga-project/cuga-agent"><img src="https://img.shields.io/github/stars/cuga-project/cuga-agent?style=social" alt="GitHub stars"></a></div>
+<p>⚙️ Development Frameworks</p>
+
 ### Cycles
 <div><a href="https://github.com/runcycles/cycles-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/runcycles/cycles-server"><img src="https://img.shields.io/github/stars/runcycles/cycles-server?style=social" alt="GitHub stars"></a></div>
 <p>🤖 AI Agents | 🛡️ Safety Guardrails (Safeguarding) | 📏 Standardization</p>
