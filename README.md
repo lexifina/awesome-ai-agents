@@ -1405,6 +1405,10 @@ It supports local and container-based execution backends, whose isolation proper
 <p><a href="https://github.com/huggingface/smolagents">github</a></p>
 </div>
 
+### sparkbtcbot-skill
+<div><a href="https://github.com/echennells/sparkbtcbot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/echennells/sparkbtcbot"><img src="https://img.shields.io/github/stars/echennells/sparkbtcbot?style=social" alt="GitHub stars"></a></div>
+<p>₿ Bitcoin</p>
+
 ### Stagehand
 <div><a href="https://github.com/browserbase/stagehand"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/browserbase/stagehand"><img src="https://img.shields.io/github/stars/browserbase/stagehand?style=social" alt="GitHub stars"></a></div>
 <p>🌐 Web Browsing Frameworks</p>
