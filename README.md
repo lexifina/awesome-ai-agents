@@ -1516,6 +1516,10 @@ It features interactive and programmatic chats, system message customization, an
 <p><strong>Interfaces:</strong> MCP server · npm package</p>
 </div>
 
+### ORCH
+<div><a href="https://github.com/oxgeneral/ORCH"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/oxgeneral/ORCH"><img src="https://img.shields.io/github/stars/oxgeneral/ORCH?style=social" alt="GitHub stars"></a></div>
+<p>⚙️ Development Frameworks</p>
+
 ### Orkas
 <div><a href="https://github.com/Orkas-AI/Orkas"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Orkas-AI/Orkas"><img src="https://img.shields.io/github/stars/Orkas-AI/Orkas?style=social" alt="GitHub stars"></a></div>
 <p>🤖 AI Agents | 💻 Operating System (OS)</p>
