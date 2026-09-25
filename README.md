@@ -1199,6 +1199,13 @@ The code that builds this repository was written with AI tools. No model output 
 <p><a href="https://github.com/parkain707/nexus-agent">github</a></p>
 </div>
 
+### Nobulex
+<div><a href="https://github.com/arian-gogani/nobulex-registry"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/arian-gogani/nobulex-registry"><img src="https://img.shields.io/github/stars/arian-gogani/nobulex-registry?style=social" alt="GitHub stars"></a></div>
+<p>🛡️ Safety Guardrails (Safeguarding)</p>
+
+<p><a href="https://github.com/arian-gogani/nobulex-registry">github</a></p>
+</div>
+
 ### NPI
 <div><a href="https://github.com/npi-ai/npi"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/npi-ai/npi"><img src="https://img.shields.io/github/stars/npi-ai/npi?style=social" alt="GitHub stars"></a></div>
 <p>⭐ 222 stars (Updated: 2025-07-30)</p>
