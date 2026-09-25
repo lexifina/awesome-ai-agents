@@ -669,6 +669,12 @@ Live trading runs through a separate deterministic process with position reconci
 <p><a href="https://github.com/guidance-ai/guidance">github</a> | <a href="https://guidance.readthedocs.org/">docs</a></p>
 </div>
 
+### HagiCode Desktop
+<div><a href="https://github.com/HagiCode-org/desktop"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/HagiCode-org/desktop"><img src="https://img.shields.io/github/stars/HagiCode-org/desktop?style=social" alt="GitHub stars"></a></div>
+<p>⚙️ Development Frameworks | 🖥️ UI Development</p>
+
+<p>An Electron desktop app for installing, running, monitoring, and updating HagiCode Server, with local resource monitoring and agent executor selection.</p>
+
 ### halo-record
 <div><a href="https://github.com/bkuan001/halo-record"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/bkuan001/halo-record"><img src="https://img.shields.io/github/stars/bkuan001/halo-record?style=social" alt="GitHub stars"></a></div>
 <p>👁️ Observability Frameworks</p>
