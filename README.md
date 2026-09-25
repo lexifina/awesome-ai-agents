@@ -497,6 +497,15 @@ The code that builds this repository was written with AI tools. No model output 
 <p><a href="https://github.com/topoteretes/cognee">github</a></p>
 </div>
 
+### ContextStream
+<div><a href="https://github.com/contextstream/mcp-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/contextstream/mcp-server"><img src="https://img.shields.io/github/stars/contextstream/mcp-server?style=social" alt="GitHub stars"></a></div>
+<p>🧠 Long-Term Memory</p>
+
+<p>ContextStream is an MCP server for shared project context and persistent agent memory, with semantic search, traceable sources, and scoped access.</p>
+
+<p><a href="https://github.com/contextstream/mcp-server">github</a></p>
+</div>
+
 ### Continue
 <div><a href="https://github.com/continuedev/continue"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/continuedev/continue"><img src="https://img.shields.io/github/stars/continuedev/continue?style=social" alt="GitHub stars"></a></div>
 <p>⭐ 27,982 stars (Updated: 2025-07-30)</p>
@@ -1448,6 +1457,13 @@ It features interactive and programmatic chats, system message customization, an
 <p>🤖 AI Agents</p>
 
 <p><a href="https://github.com/tonykipkemboi/trip_planner_agent">github</a></p>
+</div>
+
+### Vetto
+<div><a href="https://github.com/shleder/vetto"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/shleder/vetto"><img src="https://img.shields.io/github/stars/shleder/vetto?style=social" alt="GitHub stars"></a></div>
+<p>⚙️ Development Frameworks | 🛡️ Safety Guardrails (Safeguarding)</p>
+
+<p><a href="https://github.com/shleder/vetto">github</a></p>
 </div>
 
 ### vimGPT
