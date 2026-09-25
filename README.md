@@ -262,6 +262,10 @@ The code that builds this repository was written with AI tools. No model output 
 <p><a href="https://github.com/x-zheng16/Awesome-Embodied-AI-Safety">github</a></p>
 </div>
 
+### ax
+<div><a href="https://github.com/Necmttn/ax"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Necmttn/ax"><img src="https://img.shields.io/github/stars/Necmttn/ax?style=social" alt="GitHub stars"></a></div>
+<p>👁️ Observability Frameworks | 💻 Terminal-Friendly</p>
+
 ### Baizhi Agent Toolkit
 <div><a href="https://github.com/chaitin/baizhi-agent-toolkit"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/chaitin/baizhi-agent-toolkit"><img src="https://img.shields.io/github/stars/chaitin/baizhi-agent-toolkit?style=social" alt="GitHub stars"></a></div>
 <p>🔧 Tool Calling (Function Calling)</p>
