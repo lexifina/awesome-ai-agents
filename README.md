@@ -1107,6 +1107,15 @@ It keeps the live call available while work runs and returns results as local fi
 <p><strong>Interfaces:</strong> Agent Skills</p>
 </div>
 
+### Zapier SDK
+<div><a href="https://github.com/zapier/sdk"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/zapier/sdk"><img src="https://img.shields.io/github/stars/zapier/sdk?style=social" alt="GitHub stars"></a></div>
+<p>⚙️ Development Frameworks</p>
+
+<p><a href="https://github.com/zapier/sdk">github</a> | <a href="https://docs.zapier.com/sdk">docs</a></p>
+<p><strong>Capabilities:</strong> Build agent tools and integrations · Discover connected apps and actions · Run actions through Zapier connections</p>
+<p><strong>Interfaces:</strong> TypeScript SDK · CLI</p>
+</div>
+
 ### Zep
 <div><a href="https://github.com/getzep/zep/"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/getzep/zep/"><img src="https://img.shields.io/github/stars/getzep/zep?style=social" alt="GitHub stars"></a></div>
 <p>⭐ 3,447 stars (Updated: 2025-07-30)</p>
