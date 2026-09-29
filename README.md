@@ -2061,7 +2061,7 @@ It features interactive and programmatic chats, system message customization, an
 
 ### Opus Manager
 <div><a href="https://github.com/yanauto/opus-manager"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/yanauto/opus-manager"><img src="https://img.shields.io/github/stars/yanauto/opus-manager?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/yanauto">@yanauto</a></p>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/yanauto">@yanauto</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/641">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/654">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/yanauto">@yanauto</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/641">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/yanauto">@yanauto</a></p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 ### OrcaReplay
