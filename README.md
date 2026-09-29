@@ -2445,6 +2445,11 @@ It supports local and container-based execution backends, whose isolation proper
 <p><strong>Interfaces:</strong> MCP · SDK · API</p>
 </div>
 
+### solveathome
+<div><a href="https://github.com/solveathome/platform"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/solveathome/platform"><img src="https://img.shields.io/github/stars/solveathome/platform?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/solveathome">@solveathome</a></p>
+<p>🤖 AI Agents</p>
+
 ### Sonzai Go SDK
 <div><a href="https://github.com/sonz-ai/sonzai-go"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sonz-ai/sonzai-go"><img src="https://img.shields.io/github/stars/sonz-ai/sonzai-go?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/sonz-ai">@sonz-ai</a></p>
