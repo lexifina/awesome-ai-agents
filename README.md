@@ -2205,6 +2205,11 @@ It features interactive and programmatic chats, system message customization, an
 <p><strong>Interfaces:</strong> CLI · MCP · Web UI</p>
 </div>
 
+### Raven
+<div><a href="https://github.com/EverMind-AI/Raven"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/EverMind-AI/Raven"><img src="https://img.shields.io/github/stars/EverMind-AI/Raven?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/EverMind-AI">@EverMind-AI</a></p>
+<p>🤖 AI Agents</p>
+
 ### Reel Agent
 <div><a href="https://github.com/HNF-FRN/Reel-watcher-telegram-Agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/HNF-FRN/Reel-watcher-telegram-Agent"><img src="https://img.shields.io/github/stars/HNF-FRN/Reel-watcher-telegram-Agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/HNF-FRN">@HNF-FRN</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/438">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/455">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/HNF-FRN">@HNF-FRN</a></p>
