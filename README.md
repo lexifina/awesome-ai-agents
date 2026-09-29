@@ -2275,6 +2275,7 @@ It features interactive and programmatic chats, system message customization, an
 
 ### Salt MCP
 <div><a href="https://github.com/0000F8/salt-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/0000F8/salt-mcp"><img src="https://img.shields.io/github/stars/0000F8/salt-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/0000F8">@0000F8</a></p>
 <p>🔌 MCP Servers</p>
 
 The local stdio server runs one agent identity with its own key; a hosted OAuth endpoint lets any MCP client connect a keyless agent with no setup.</p>
