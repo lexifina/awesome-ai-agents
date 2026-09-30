@@ -545,6 +545,10 @@ According to [Andrew Ng (@andrewyng)](https://github.com/andrewyng):
 
 Projects are ranked by stars gained in each window; the percentage shows growth relative to the starting star count. “Today” compares consecutive daily snapshots; 7d and 30d use rolling windows. These rankings exclude the top 10 projects by total stars and projects with fewer than 100 stars. Results appear as the daily history fills in.
 
+### Today
+
+<p><em>Collecting daily snapshots; this window will appear when enough history is available.</em></p>
+
 ### This Week (7 days)
 
 <p><em>Collecting daily snapshots; this window will appear when enough history is available.</em></p>
@@ -558,7 +562,7 @@ Projects are ranked by stars gained in each window; the percentage shows growth 
 ### Agency Swarm by VRSEN
 <div><a href="https://github.com/VRSEN/agency-swarm"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/VRSEN/agency-swarm"><img src="https://img.shields.io/github/stars/VRSEN/agency-swarm?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/VRSEN">@VRSEN</a></p>
-<p>⭐ 4,580 stars</p>
+<p>⭐ 4,586 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Agency Swarm is a framework designed to automate AI agencies by creating a swarm of collaborative agents with customizable roles and functionalities, aiming to simplify the agent creation process and make automation more intuitive</p>
@@ -569,6 +573,7 @@ Projects are ranked by stars gained in each window; the percentage shows growth 
 ### Agent 007
 <div><a href="https://github.com/bill10/agent-007"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/bill10/agent-007"><img src="https://img.shields.io/github/stars/bill10/agent-007?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/bill10">@bill10</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/527">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/620">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/bill10">@bill10</a></p>
+<p>⭐ 0 stars</p>
 <p>🤖 AI Agents</p>
 
 ### Agent by Stately AI
@@ -577,7 +582,7 @@ The code that builds this repository was written with AI tools. No model output 
 
 <div><a href="https://github.com/statelyai/agent/"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/statelyai/agent/"><img src="https://img.shields.io/github/stars/statelyai/agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/statelyai">@statelyai</a></p>
-<p>⭐ 464 stars</p>
+<p>⭐ 469 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>Stately Agent is a software for building intelligent agents that interact via chat and events, with examples including joke generation, tic-tac-toe, and weather querying, requiring installation and an OpenAI API key</p>
@@ -610,7 +615,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### Agent QA
 <div><a href="https://github.com/vostride/agent-qa"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/vostride/agent-qa"><img src="https://img.shields.io/github/stars/vostride/agent-qa?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/vostride">@vostride</a></p>
-<p>⭐ 887 stars</p>
+<p>⭐ 892 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>Agent QA is a self-improving QA harness with memory for natural-language web and mobile tests
@@ -623,7 +628,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### Agent Reach
 <div><a href="https://github.com/Panniantong/Agent-Reach"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Panniantong/Agent-Reach"><img src="https://img.shields.io/github/stars/Panniantong/Agent-Reach?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Panniantong">@Panniantong</a></p>
-<p>⭐ 85,442 stars</p>
+<p>⭐ 86,233 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p><a href="https://github.com/Panniantong/Agent-Reach">github</a></p>
@@ -647,7 +652,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### Agent Stack
 <div><a href="https://github.com/MukundaKatta/agent-stack"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/MukundaKatta/agent-stack"><img src="https://img.shields.io/github/stars/MukundaKatta/agent-stack?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/MukundaKatta">@MukundaKatta</a></p>
-<p>⭐ 5 stars</p>
+<p>⭐ 6 stars</p>
 <p>🤖 AI Agents | 🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p><a href="https://github.com/MukundaKatta/agent-stack">github</a></p>
@@ -658,13 +663,13 @@ The code that builds this repository was written with AI tools. No model output 
 ### Agent Teams
 <div><a href="https://github.com/777genius/agent-teams-ai"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/777genius/agent-teams-ai"><img src="https://img.shields.io/github/stars/777genius/agent-teams-ai?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/777genius">@777genius</a></p>
-<p>⭐ 2,167 stars</p>
+<p>⭐ 2,191 stars</p>
 <p>🤖 AI Agents</p>
 
 ### Agent Trust Stack MCP Server
 <div><a href="https://github.com/alexfleetcommander/agent-trust-stack-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/alexfleetcommander/agent-trust-stack-mcp"><img src="https://img.shields.io/github/stars/alexfleetcommander/agent-trust-stack-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/alexfleetcommander">@alexfleetcommander</a></p>
-<p>⭐ 1 stars</p>
+<p>⭐ 2 stars</p>
 <p>🤖 AI Agents | 🛡️ Safety Guardrails (Safeguarding) | 🔧 Tool Calling (Function Calling)</p>
 
 <p><a href="https://github.com/alexfleetcommander/agent-trust-stack-mcp">github</a></p>
@@ -684,18 +689,19 @@ The code that builds this repository was written with AI tools. No model output 
 ### agent-manager
 <div><a href="https://github.com/YoanWai/agent-manager"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/YoanWai/agent-manager"><img src="https://img.shields.io/github/stars/YoanWai/agent-manager?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/YoanWai">@YoanWai</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/647">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/660">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/YoanWai">@YoanWai</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/647">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/YoanWai">@YoanWai</a></p>
+<p>⭐ 545 stars</p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 ### AgentBox
 <div><a href="https://github.com/madarco/agentbox"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/madarco/agentbox"><img src="https://img.shields.io/github/stars/madarco/agentbox?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/madarco">@madarco</a></p>
-<p>⭐ 489 stars</p>
+<p>⭐ 501 stars</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks</p>
 
 ### AgentField
 <div><a href="https://github.com/Agent-Field/agentfield"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Agent-Field/agentfield"><img src="https://img.shields.io/github/stars/Agent-Field/agentfield?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Agent-Field">@Agent-Field</a></p>
-<p>⭐ 2,581 stars</p>
+<p>⭐ 2,591 stars</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks | 👁️ Observability Frameworks</p>
 
 <p><a href="https://github.com/Agent-Field/agentfield">github</a></p>
@@ -706,7 +712,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### agentfix-mini-scanner
 <div><a href="https://github.com/Virt92/agentfix-oss-scanner"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Virt92/agentfix-oss-scanner"><img src="https://img.shields.io/github/stars/Virt92/agentfix-oss-scanner?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Virt92">@Virt92</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/323">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/462">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Virt92">@Virt92</a></p>
-<p>⭐ 1 stars</p>
+<p>⭐ 2 stars</p>
 <p>📊 Evaluation Frameworks</p>
 
 <p><a href="https://github.com/Virt92/agentfix-oss-scanner">github</a></p>
@@ -726,7 +732,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### AgentOps
 <div><a href="https://github.com/AgentOps-AI/agentops"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/AgentOps-AI/agentops"><img src="https://img.shields.io/github/stars/AgentOps-AI/agentops?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/AgentOps-AI">@AgentOps-AI</a></p>
-<p>⭐ 5,844 stars · Growth: today +4 stars (+0.1%)</p>
+<p>⭐ 5,850 stars</p>
 <p>📊 Evaluation Frameworks</p>
 
 <p><a href="https://github.com/AgentOps-AI/agentops">github</a> | <a href="https://www.agentops.ai/">website</a> | <a href="https://docs.agentops.ai">docs</a> | <a href="https://discord.gg/mKW3ZhN9p2">discord</a> | <a href="https://x.com/AlexReibman/status/1772771418780176674">demo</a></p>
@@ -752,7 +758,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### AgentServices
 <div><a href="https://github.com/vbkotecha/agentservices-api"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/vbkotecha/agentservices-api"><img src="https://img.shields.io/github/stars/vbkotecha/agentservices-api?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/vbkotecha">@vbkotecha</a></p>
-<p>⭐ 1 stars</p>
+<p>⭐ 2 stars</p>
 <p>🔌 MCP Servers</p>
 
 <p><a href="https://github.com/vbkotecha/agentservices-api">github</a></p>
@@ -761,7 +767,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### AgentStamp
 <div><a href="https://github.com/vinaybhosle/agentstamp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/vinaybhosle/agentstamp"><img src="https://img.shields.io/github/stars/vinaybhosle/agentstamp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/vinaybhosle">@vinaybhosle</a></p>
-<p>⭐ 1 stars</p>
+<p>⭐ 2 stars</p>
 <p>🛡️ Safety Guardrails (Safeguarding) | 📏 Standardization</p>
 
 <p>An agent identity and trust platform providing signed credentials, registry discovery, reputation scoring, and verification tools.</p>
@@ -774,7 +780,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### AgentTrace
 <div><a href="https://github.com/luoyuctl/agenttrace"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/luoyuctl/agenttrace"><img src="https://img.shields.io/github/stars/luoyuctl/agenttrace?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/luoyuctl">@luoyuctl</a></p>
-<p>⭐ 135 stars</p>
+<p>⭐ 137 stars</p>
 <p>👁️ Observability Frameworks | 💻 Terminal-Friendly</p>
 
 ### AgentWatch
@@ -793,7 +799,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### AGiXT
 <div><a href="https://github.com/Josh-XT/AGiXT"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Josh-XT/AGiXT"><img src="https://img.shields.io/github/stars/Josh-XT/AGiXT?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Josh-XT">@Josh-XT</a></p>
-<p>⭐ 3,216 stars · Growth: today -2 stars (-0.1%)</p>
+<p>⭐ 3,218 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>AGiXT is an advanced AI Automation Platform designed to enhance AI instruction management and task execution across various providers, incorporating features like adaptive memory, smart instruct, and a versatile plugin system to push the boundaries of AI technology towards achieving Artificial General Intelligence (AGI)</p>
@@ -804,7 +810,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### Agno
 <div><a href="https://github.com/agno-agi/agno"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/agno-agi/agno"><img src="https://img.shields.io/github/stars/agno-agi/agno?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/agno-agi">@agno-agi</a></p>
-<p>⭐ 42,341 stars</p>
+<p>⭐ 42,391 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Agno is a model-agnostic framework for building multi-agent systems with memory, knowledge, and reasoning.</p>
@@ -821,7 +827,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### AI for Database MCP Server
 <div><a href="https://github.com/dann26parr69/aifordatabase-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/dann26parr69/aifordatabase-mcp"><img src="https://img.shields.io/github/stars/dann26parr69/aifordatabase-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/dann26parr69">@dann26parr69</a></p>
-<p>⭐ 0 stars</p>
+<p>⭐ 1 stars</p>
 <p>🔌 MCP Servers | 🔧 Tool Calling (Function Calling)</p>
 
 <p>An open-source MCP server connecting agents to AI for Database's hosted API for scoped database queries, schema inspection, scheduled workflows, and dashboards.</p>
@@ -834,7 +840,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### AI SDK by Vercel
 <div><a href="https://github.com/vercel/ai"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/vercel/ai"><img src="https://img.shields.io/github/stars/vercel/ai?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/vercel">@vercel</a></p>
-<p>⭐ 26,951 stars</p>
+<p>⭐ 27,047 stars</p>
 <p>🖥️ UI Development</p>
 
 <p>The Vercel AI SDK is an open-source library for creating AI-powered conversational interfaces, supporting multiple frameworks and languages, with built-in adapters for major AI services</p>
@@ -845,7 +851,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### ai-artifacts
 <div><a href="https://github.com/e2b-dev/fragments"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/e2b-dev/fragments"><img src="https://img.shields.io/github/stars/e2b-dev/fragments?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/e2b-dev">@e2b-dev</a></p>
-<p>⭐ 6,377 stars</p>
+<p>⭐ 6,380 stars</p>
 <p>🖥️ UI Development</p>
 
 <p><a href="https://github.com/e2b-dev/fragments">github</a> | <a href="https://www.reddit.com/r/ClaudeAI/comments/1dmy6y2/open_source_version_of_anthropics_artifacts_ui/">reddit announcement</a> | <a href="https://github.com/e2b-dev/fragments">github</a></p>
@@ -854,7 +860,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### AIActGuard
 <div><a href="https://github.com/NavikkumarModi/AIActGuard"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/NavikkumarModi/AIActGuard"><img src="https://img.shields.io/github/stars/NavikkumarModi/AIActGuard?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/NavikkumarModi">@NavikkumarModi</a></p>
-<p>⭐ 0 stars</p>
+<p>⭐ 1 stars</p>
 <p>🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>AIActGuard provides EU AI Act compliance middleware for agentic AI, with audit trails, risk classification, and human-approval gates integrated into existing agent frameworks, plus tools for drafting supporting documentation.</p>
@@ -865,7 +871,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### Aider
 <div><a href="https://github.com/Aider-AI/aider"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Aider-AI/aider"><img src="https://img.shields.io/github/stars/Aider-AI/aider?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Aider-AI">@Aider-AI</a></p>
-<p>⭐ 49,187 stars</p>
+<p>⭐ 49,287 stars</p>
 <p>🤖 AI Agents</p>
 
 <p><a href="https://github.com/Aider-AI/aider">github</a></p>
@@ -874,7 +880,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### AIGEN Protocol
 <div><a href="https://github.com/Aigen-Protocol/aigen-protocol"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Aigen-Protocol/aigen-protocol"><img src="https://img.shields.io/github/stars/Aigen-Protocol/aigen-protocol?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Aigen-Protocol">@Aigen-Protocol</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/194">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/474">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Aigen-Protocol">@Aigen-Protocol</a></p>
-<p>⭐ 4 stars</p>
+<p>⭐ 5 stars</p>
 <p>📏 Standardization | 🔧 Tool Calling (Function Calling)</p>
 
 <p><a href="https://github.com/Aigen-Protocol/aigen-protocol">github</a></p>
@@ -883,7 +889,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### AIOS
 <div><a href="https://github.com/agiresearch/AIOS"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/agiresearch/AIOS"><img src="https://img.shields.io/github/stars/agiresearch/AIOS?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/agiresearch">@agiresearch</a></p>
-<p>⭐ 6,420 stars · Growth: today +2 stars (+0.0%)</p>
+<p>⭐ 6,435 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>AIOS by AGI Research is an LLM Agent Operating System which enables an operating system 'with soul' -- an important step towards AGI</p>
@@ -894,7 +900,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### AIWG
 <div><a href="https://github.com/jmagly/aiwg"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/jmagly/aiwg"><img src="https://img.shields.io/github/stars/jmagly/aiwg?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/jmagly">@jmagly</a></p>
-<p>⭐ 211 stars</p>
+<p>⭐ 212 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>AIWG deploys specialized agents, skills, context, rules, and governed workflows into native project paths across multiple AI coding platforms.</p>
@@ -905,7 +911,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### AKF
 <div><a href="https://github.com/HMAKT99/AKF"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/HMAKT99/AKF"><img src="https://img.shields.io/github/stars/HMAKT99/AKF?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/HMAKT99">@HMAKT99</a></p>
-<p>⭐ 16 stars</p>
+<p>⭐ 17 stars</p>
 <p>🛡️ Safety Guardrails (Safeguarding) | 📏 Standardization</p>
 
 <p>An AI-native file format and toolchain for carrying provenance, evidence, and verification metadata with files.</p>
@@ -918,7 +924,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### APort Agent Guardrails
 <div><a href="https://github.com/aporthq/aport-agent-guardrails"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/aporthq/aport-agent-guardrails"><img src="https://img.shields.io/github/stars/aporthq/aport-agent-guardrails?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/aporthq">@aporthq</a></p>
-<p>⭐ 25 stars</p>
+<p>⭐ 26 stars</p>
 <p>🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>APort Agent Guardrails evaluates tool actions before execution and applies configurable authorization policies for agent frameworks, including OpenClaw.</p>
@@ -944,7 +950,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### Arch Tools
 <div><a href="https://github.com/Deesmo/Arch-AI-Tools"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Deesmo/Arch-AI-Tools"><img src="https://img.shields.io/github/stars/Deesmo/Arch-AI-Tools?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Deesmo">@Deesmo</a></p>
-<p>⭐ 1 stars</p>
+<p>⭐ 3 stars</p>
 <p>⚙️ Development Frameworks | 🔧 Tool Calling (Function Calling)</p>
 
 <p><a href="https://github.com/Deesmo/Arch-AI-Tools">github</a></p>
@@ -955,6 +961,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### Arize Phoenix
 <div><a href="https://github.com/Arize-ai/phoenix"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Arize-ai/phoenix"><img src="https://img.shields.io/github/stars/Arize-ai/phoenix?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/lclark0308">@lclark0308</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/627">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/661">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Arize-ai">@Arize-ai</a></p>
+<p>⭐ 11,657 stars</p>
 <p>📊 Evaluation Frameworks | 👁️ Observability Frameworks</p>
 
 <p>Arize Phoenix is a source-available AI observability and evaluation platform, built on OpenTelemetry and OpenInference, for tracing, evaluating and debugging AI applications and agents in your own environment.</p>
@@ -967,7 +974,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### Aster
 <div><a href="https://github.com/Zfinix/aster"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Zfinix/aster"><img src="https://img.shields.io/github/stars/Zfinix/aster?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Zfinix">@Zfinix</a></p>
-<p>⭐ 92 stars</p>
+<p>⭐ 100 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>Aster is a local-first software-engineering agent that uses shared tools, permissions, memory, skills, and retrieval for chat, code review, and fixes.</p>
@@ -978,7 +985,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### Atomic Agent
 <div><a href="https://github.com/AtomicBot-ai/atomic-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/AtomicBot-ai/atomic-agent"><img src="https://img.shields.io/github/stars/AtomicBot-ai/atomic-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/AtomicBot-ai">@AtomicBot-ai</a></p>
-<p>⭐ 2,502 stars</p>
+<p>⭐ 2,546 stars</p>
 <p>🤖 AI Agents | 💻 Local Inference | 💻 Terminal-Friendly</p>
 
 <p><a href="https://github.com/AtomicBot-ai/atomic-agent">github</a></p>
@@ -1000,7 +1007,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### AutoDev
 <div><a href="https://github.com/phodal/auto-dev"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/phodal/auto-dev"><img src="https://img.shields.io/github/stars/phodal/auto-dev?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/phodal">@phodal</a></p>
-<p>⭐ 4,546 stars</p>
+<p>⭐ 4,547 stars</p>
 <p>🤖 AI Agents</p>
 
 <p><a href="https://github.com/phodal/auto-dev">github</a> | <a href="https://ide.unitmesh.cc">docs</a></p>
@@ -1009,7 +1016,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### AutoGen by Microsoft
 <div><a href="https://github.com/microsoft/autogen"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/microsoft/autogen"><img src="https://img.shields.io/github/stars/microsoft/autogen?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/microsoft">@microsoft</a></p>
-<p>⭐ 61,164 stars</p>
+<p>⭐ 61,229 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>AutoGen is a multi-agent conversation framework facilitating the development of next-gen LLM applications, highlighted by various accomplishments and offering enhanced LLM inferences, customizable agents, and comprehensive documentation</p>
@@ -1020,7 +1027,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### AutoGen Studio by Microsoft
 <div><a href="https://github.com/microsoft/autogen"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/microsoft/autogen"><img src="https://img.shields.io/github/stars/microsoft/autogen?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/microsoft">@microsoft</a></p>
-<p>⭐ 61,164 stars</p>
+<p>⭐ 61,229 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p><a href="https://github.com/microsoft/autogen">github</a> | <a href="https://autogen-studio.com">website</a> | <a href="https://www.microsoft.com/en-us/research/project/autogen/">landing page</a> | <a href="https://www.microsoft.com/en-us/research/publication/autogen-enabling-next-gen-llm-applications-via-multi-agent-conversation-framework/">research paper</a></p>
@@ -1029,7 +1036,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### AutoGPT
 <div><a href="https://github.com/Significant-Gravitas/AutoGPT"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Significant-Gravitas/AutoGPT"><img src="https://img.shields.io/github/stars/Significant-Gravitas/AutoGPT?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Significant-Gravitas">@Significant-Gravitas</a></p>
-<p>⭐ 187,557 stars</p>
+<p>⭐ 187,620 stars</p>
 <p>🤖 AI Agents</p>
 
 <p><a href="https://github.com/Significant-Gravitas/AutoGPT">github</a> | <a href="https://github.com/Significant-Gravitas">github profile</a></p>
@@ -1038,7 +1045,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### Autohand Code CLI
 <div><a href="https://github.com/autohandai/code-cli"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/autohandai/code-cli"><img src="https://img.shields.io/github/stars/autohandai/code-cli?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/autohandai">@autohandai</a></p>
-<p>⭐ 199 stars</p>
+<p>⭐ 200 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p><a href="https://github.com/autohandai/code-cli">github</a></p>
@@ -1049,7 +1056,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### Awesome Embodied AI Safety
 <div><a href="https://github.com/x-zheng16/Awesome-Embodied-AI-Safety"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/x-zheng16/Awesome-Embodied-AI-Safety"><img src="https://img.shields.io/github/stars/x-zheng16/Awesome-Embodied-AI-Safety?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/x-zheng16">@x-zheng16</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/176">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/475">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/x-zheng16">@x-zheng16</a></p>
-<p>⭐ 143 stars</p>
+<p>⭐ 149 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>An open survey of embodied AI safety research, organizing papers on perception, cognition, planning, interaction, and agentic-system risks.</p>
@@ -1060,7 +1067,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### Awesome OpenClaw Agents
 <div><a href="https://github.com/mergisi/awesome-openclaw-agents"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/mergisi/awesome-openclaw-agents"><img src="https://img.shields.io/github/stars/mergisi/awesome-openclaw-agents?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/mergisi">@mergisi</a></p>
-<p>⭐ 3,985 stars</p>
+<p>⭐ 3,993 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>A community-maintained collection of OpenClaw agent templates with personas, tool bindings, memory rules, and operating schedules.</p>
@@ -1073,13 +1080,13 @@ The code that builds this repository was written with AI tools. No model output 
 ### ax
 <div><a href="https://github.com/Necmttn/ax"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Necmttn/ax"><img src="https://img.shields.io/github/stars/Necmttn/ax?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Necmttn">@Necmttn</a></p>
-<p>⭐ 112 stars</p>
+<p>⭐ 113 stars</p>
 <p>👁️ Observability Frameworks | 💻 Terminal-Friendly</p>
 
 ### B2B SDR Agent Template
 <div><a href="https://github.com/iPythoning/b2b-sdr-agent-template"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/iPythoning/b2b-sdr-agent-template"><img src="https://img.shields.io/github/stars/iPythoning/b2b-sdr-agent-template?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/iPythoning">@iPythoning</a></p>
-<p>⭐ 188 stars</p>
+<p>⭐ 190 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>An OpenClaw-based AI sales development representative template for managing B2B export leads across a multi-stage sales pipeline.</p>
@@ -1092,7 +1099,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### Baizhi Agent Toolkit
 <div><a href="https://github.com/chaitin/baizhi-agent-toolkit"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/chaitin/baizhi-agent-toolkit"><img src="https://img.shields.io/github/stars/chaitin/baizhi-agent-toolkit?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ct-jaryn">@ct-jaryn</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/428">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/457">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/chaitin">@chaitin</a></p>
-<p>⭐ 100 stars</p>
+<p>⭐ 101 stars</p>
 <p>🔧 Tool Calling (Function Calling)</p>
 
 <p>The official open-source client integration for Baizhi Cloud's hosted MCP service, with a Gemini CLI extension, registry manifest, and setup guides for web search, webpage retrieval, and structured extraction. The backend remains hosted and requires an API key.</p>
@@ -1103,7 +1110,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### BAML
 <div><a href="https://github.com/BoundaryML/baml"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/BoundaryML/baml"><img src="https://img.shields.io/github/stars/BoundaryML/baml?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/BoundaryML">@BoundaryML</a></p>
-<p>⭐ 9,284 stars</p>
+<p>⭐ 9,358 stars</p>
 <p>🏗️ Structured Outputs</p>
 
 <p>BAML is a domain-specific language for building typed LLM functions with structured outputs and streaming.</p>
@@ -1114,7 +1121,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### BasedAgents
 <div><a href="https://github.com/maxfain/basedagents"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/maxfain/basedagents"><img src="https://img.shields.io/github/stars/maxfain/basedagents?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/maxfain">@maxfain</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/434">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/437">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/maxfain">@maxfain</a></p>
-<p>⭐ 0 stars</p>
+<p>⭐ 2 stars</p>
 <p>🤖 AI Agents</p>
 
 <p><a href="https://github.com/maxfain/basedagents">github</a></p>
@@ -1136,7 +1143,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### BindAI
 <div><a href="https://github.com/BindBrain/BindAI"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/BindBrain/BindAI"><img src="https://img.shields.io/github/stars/BindBrain/BindAI?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/BindBrain">@BindBrain</a></p>
-<p>⭐ 4 stars</p>
+<p>⭐ 6 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>BindAI is a modular Python framework for building AI applications with reusable components for agents, tools, workflows, memory, knowledge retrieval, model providers, and integrations.</p>
@@ -1147,7 +1154,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### BlackVault
 <div><a href="https://github.com/venkat22022202/black-vault"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/venkat22022202/black-vault"><img src="https://img.shields.io/github/stars/venkat22022202/black-vault?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/venkat22022202">@venkat22022202</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/53">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/435">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/venkat22022202">@venkat22022202</a></p>
-<p>⭐ 8 stars</p>
+<p>⭐ 9 stars</p>
 <p>🤖 AI Agents</p>
 
 <p><a href="https://github.com/venkat22022202/black-vault">github</a> | <a href="https://black-vault-murex.vercel.app">demo</a></p>
@@ -1156,7 +1163,7 @@ The code that builds this repository was written with AI tools. No model output 
 ### Blave Agent
 <div><a href="https://github.com/Blave-TW/blave-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Blave-TW/blave-agent"><img src="https://img.shields.io/github/stars/Blave-TW/blave-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Blave-Wei">@Blave-Wei</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/476">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/485">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Blave-TW">@Blave-TW</a></p>
-<p>⭐ 33 stars</p>
+<p>⭐ 86 stars</p>
 <p>🤖 AI Agents</p>
 
 Live trading runs through a separate deterministic process with position reconciliation and a kill switch.</p>
@@ -1164,7 +1171,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### browser-use
 <div><a href="https://github.com/browser-use/browser-use"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/browser-use/browser-use"><img src="https://img.shields.io/github/stars/browser-use/browser-use?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/browser-use">@browser-use</a></p>
-<p>⭐ 116,281 stars</p>
+<p>⭐ 116,769 stars</p>
 <p>🌐 Web Browsing Frameworks</p>
 
 <p><a href="https://github.com/browser-use/browser-use">github</a></p>
@@ -1173,7 +1180,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### BrowserBash
 <div><a href="https://github.com/PramodDutta/browserbash"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/PramodDutta/browserbash"><img src="https://img.shields.io/github/stars/PramodDutta/browserbash?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/PramodDutta">@PramodDutta</a></p>
-<p>⭐ 2 stars</p>
+<p>⭐ 3 stars</p>
 <p>📊 Evaluation Frameworks</p>
 
 <p>BrowserBash is a CLI and MCP server for running plain-English browser tests in Chrome and returning deterministic assertions and exit codes for agent-driven UI validation.</p>
@@ -1184,7 +1191,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### BrowsingAgent by Agency Swarm
 <div><a href="https://github.com/VRSEN/agency-swarm/tree/main/agency_swarm/agents/BrowsingAgent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/VRSEN/agency-swarm/tree/main/agency_swarm/agents/BrowsingAgent"><img src="https://img.shields.io/github/stars/VRSEN/agency-swarm?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/VRSEN">@VRSEN</a></p>
-<p>⭐ 4,580 stars</p>
+<p>⭐ 4,586 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>BrowsingAgent, an AI web navigation tool, has been integrated into the Agency Swarm framework to enable human-like browsing capabilities for automated AI operations</p>
@@ -1195,7 +1202,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### BulkPublish
 <div><a href="https://github.com/azeemkafridi/bulkpublish-api"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/azeemkafridi/bulkpublish-api"><img src="https://img.shields.io/github/stars/azeemkafridi/bulkpublish-api?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/azeemkafridi">@azeemkafridi</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/404">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/459">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/azeemkafridi">@azeemkafridi</a></p>
-<p>⭐ 1 stars</p>
+<p>⭐ 2 stars</p>
 <p>🔧 Tool Calling (Function Calling)</p>
 
 <p>Open-source Python and Node.js SDKs and an MCP server that connect agents to BulkPublish's hosted social publishing API, with tools for drafting, scheduling, publishing, approvals, and analytics.</p>
@@ -1206,6 +1213,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Busabase
 <div><a href="https://github.com/busabase/busabase"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/busabase/busabase"><img src="https://img.shields.io/github/stars/busabase/busabase?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ranglang">@ranglang</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/632">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/663">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/busabase">@busabase</a></p>
+<p>⭐ 274 stars</p>
 <p>🔌 MCP Servers</p>
 
 <p><a href="https://github.com/busabase/busabase">github</a></p>
@@ -1225,7 +1233,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Cal.ai
 <div><a href="https://github.com/calcom/cal.com/tree/main/apps/ai"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/calcom/cal.com/tree/main/apps/ai"><img src="https://img.shields.io/github/stars/calcom/cal.com?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/calcom">@calcom</a></p>
-<p>⭐ 48,648 stars · Growth: today +13 stars (+0.0%)</p>
+<p>⭐ 48,757 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>Cal.ai is an open-source AI scheduling assistant that manages email communications for booking, rearranging, and inquiring about meetings, leveraging a LangChain Agent Executor and MailParser for efficient scheduling without API key exposure</p>
@@ -1236,7 +1244,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### CAMEL
 <div><a href="https://github.com/camel-ai/camel"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/camel-ai/camel"><img src="https://img.shields.io/github/stars/camel-ai/camel?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/camel-ai">@camel-ai</a></p>
-<p>⭐ 17,774 stars · Growth: today +9 stars (+0.1%)</p>
+<p>⭐ 17,797 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>CAMEL (Communicative Agents for Mind Exploration of Large Language Model Society) is an open-source library designed for studying autonomous and communicative agents, facilitating research in understanding their behaviors, capabilities, and potential risks through scalable techniques and cooperative frameworks, including role-playing, with extensive documentation, examples, and datasets, while also supporting integration with open-source models as backends for diverse applications</p>
@@ -1247,7 +1255,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Ceki MCP Server
 <div><a href="https://github.com/Ceki-me/mcp-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Ceki-me/mcp-server"><img src="https://img.shields.io/github/stars/Ceki-me/mcp-server?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Ceki-me">@Ceki-me</a></p>
-<p>⭐ 1 stars</p>
+<p>⭐ 2 stars</p>
 <p>🔌 MCP Servers</p>
 
 <p>Ceki's open-source MCP server connects agents to a hosted marketplace for real-browser sessions and human services, with companion Python and JavaScript SDKs.</p>
@@ -1258,6 +1266,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### CerebrumKit
 <div><a href="https://github.com/islomkhon/CerebrumKit"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/islomkhon/CerebrumKit"><img src="https://img.shields.io/github/stars/islomkhon/CerebrumKit?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/islomkhon">@islomkhon</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/633">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/657">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/islomkhon">@islomkhon</a></p>
+<p>⭐ 3 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>CerebrumKit is a self-hosted starting point for agentic projects where agents are assembled in an admin panel from skills and tools stored as database rows, with a workflow canvas and a client chat panel.</p>
@@ -1270,7 +1279,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### ChatDev
 <div><a href="https://github.com/OpenBMB/ChatDev"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/OpenBMB/ChatDev"><img src="https://img.shields.io/github/stars/OpenBMB/ChatDev?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/OpenBMB">@OpenBMB</a></p>
-<p>⭐ 34,396 stars</p>
+<p>⭐ 34,422 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>ChatDev is a virtual software company utilizing intelligent agents to revolutionize the digital world through programming, offering a highly customizable framework and integrating innovative approaches like Experiential Co-Learning, Docker support, Git management, and Human-Agent Interaction</p>
@@ -1281,7 +1290,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Claude Agent SDK
 <div><a href="https://github.com/anthropics/claude-agent-sdk-python"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/anthropics/claude-agent-sdk-python"><img src="https://img.shields.io/github/stars/anthropics/claude-agent-sdk-python?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/anthropics">@anthropics</a></p>
-<p>⭐ 8,163 stars</p>
+<p>⭐ 8,193 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p><a href="https://github.com/anthropics/claude-agent-sdk-python">github</a></p>
@@ -1290,7 +1299,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### ClawBench
 <div><a href="https://github.com/TIGER-AI-Lab/ClawBench"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/TIGER-AI-Lab/ClawBench"><img src="https://img.shields.io/github/stars/TIGER-AI-Lab/ClawBench?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/TIGER-AI-Lab">@TIGER-AI-Lab</a></p>
-<p>⭐ 849 stars</p>
+<p>⭐ 900 stars</p>
 <p>📊 Evaluation Frameworks</p>
 
 <p>ClawBench is an open-source benchmark for browser agents, with everyday tasks across live websites, execution traces, and request-level outcome evaluation.</p>
@@ -1301,7 +1310,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### ClawMetry
 <div><a href="https://github.com/vivekchand/clawmetry"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/vivekchand/clawmetry"><img src="https://img.shields.io/github/stars/vivekchand/clawmetry?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/vivekchand">@vivekchand</a></p>
-<p>⭐ 420 stars</p>
+<p>⭐ 423 stars</p>
 <p>👁️ Observability Frameworks</p>
 
 <p>ClawMetry is an open-source, local-first dashboard that reads existing session files from OpenClaw, NVIDIA NemoClaw, Goose, and Qwen Code. It provides agent session replay, tool-call timelines, and token and cost reporting where runtimes expose that data.</p>
@@ -1314,7 +1323,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Cline
 <div><a href="https://github.com/cline/cline"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/cline/cline"><img src="https://img.shields.io/github/stars/cline/cline?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/cline">@cline</a></p>
-<p>⭐ 69,312 stars</p>
+<p>⭐ 69,587 stars</p>
 <p>🤖 AI Agents</p>
 
 <p><a href="https://github.com/cline/cline">github</a></p>
@@ -1325,7 +1334,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Cogito Studio
 <div><a href="https://github.com/CogitoForge-AI/cogito-studio"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/CogitoForge-AI/cogito-studio"><img src="https://img.shields.io/github/stars/CogitoForge-AI/cogito-studio?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/CogitoForge-AI">@CogitoForge-AI</a></p>
-<p>⭐ 19 stars</p>
+<p>⭐ 21 stars</p>
 <p>👤 Personal Assistants | 🖥️ UI Development</p>
 
 <p>Cogito Studio is a cross-platform desktop AI workspace built with Tauri, React, and Rust, offering multi-provider model access, MCP integration, workspace management, and local SQLite storage.</p>
@@ -1336,7 +1345,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Cognee
 <div><a href="https://github.com/topoteretes/cognee"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/topoteretes/cognee"><img src="https://img.shields.io/github/stars/topoteretes/cognee?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/topoteretes">@topoteretes</a></p>
-<p>⭐ 30,985 stars</p>
+<p>⭐ 31,231 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Cognee is an open-source framework aimed at simplifying data processing for large language models (LLMs) by creating knowledge graphs and data models, offering tools for information addition, knowledge creation, and similarity-based search</p>
@@ -1347,13 +1356,13 @@ Live trading runs through a separate deterministic process with position reconci
 ### ConnectOnion
 <div><a href="https://github.com/openonion/connectonion"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/openonion/connectonion"><img src="https://img.shields.io/github/stars/openonion/connectonion?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/openonion">@openonion</a></p>
-<p>⭐ 1,479 stars</p>
+<p>⭐ 1,484 stars</p>
 <p>⚙️ Development Frameworks | 🔧 Tool Calling (Function Calling)</p>
 
 ### Context7
 <div><a href="https://github.com/upstash/context7"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/upstash/context7"><img src="https://img.shields.io/github/stars/upstash/context7?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/upstash">@upstash</a></p>
-<p>⭐ 62,426 stars</p>
+<p>⭐ 62,542 stars</p>
 <p>🔌 MCP Servers</p>
 
 <p>Context7 provides version-specific library documentation and code examples to agents through an MCP server.</p>
@@ -1364,7 +1373,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### ContextStream
 <div><a href="https://github.com/contextstream/mcp-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/contextstream/mcp-server"><img src="https://img.shields.io/github/stars/contextstream/mcp-server?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/contextstream">@contextstream</a></p>
-<p>⭐ 43 stars</p>
+<p>⭐ 44 stars</p>
 <p>🧠 Long-Term Memory</p>
 
 <p>ContextStream is an MCP server for shared project context and persistent agent memory, with semantic search, traceable sources, and scoped access.</p>
@@ -1375,7 +1384,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Continue
 <div><a href="https://github.com/continuedev/continue"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/continuedev/continue"><img src="https://img.shields.io/github/stars/continuedev/continue?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/continuedev">@continuedev</a></p>
-<p>⭐ 36,028 stars · Growth: today +15 stars (+0.0%)</p>
+<p>⭐ 36,068 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>Continue is an open-source autopilot plugin for VS Code and JetBrains, enhancing coding with LLMs through features like task and tab autocomplete, natural language edits, file generation, and customization options, available under the Apache 2.0 license</p>
@@ -1386,7 +1395,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Corellis
 <div><a href="https://github.com/CorellisOrg/Corellis"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/CorellisOrg/Corellis"><img src="https://img.shields.io/github/stars/CorellisOrg/Corellis?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/CorellisOrg">@CorellisOrg</a></p>
-<p>⭐ 30 stars</p>
+<p>⭐ 31 stars</p>
 <p>🤖 AI Agents | 🧠 Long-Term Memory | 🛡️ Safety Guardrails (Safeguarding)</p>
 
 ### Cortex
@@ -1409,7 +1418,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### CorvinOS
 <div><a href="https://github.com/CorvinLabs/CorvinOS"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/CorvinLabs/CorvinOS"><img src="https://img.shields.io/github/stars/CorvinLabs/CorvinOS?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/CorvinLabs">@CorvinLabs</a></p>
-<p>⭐ 11 stars</p>
+<p>⭐ 12 stars</p>
 <p>🤖 AI Agents | 💻 Local Inference | 💻 Operating System (OS)</p>
 
 <p>CorvinOS is a self-hosted agentic OS that connects local and cloud models to messaging platforms including Discord, Telegram, WhatsApp, Slack, and email.</p>
@@ -1432,12 +1441,13 @@ Live trading runs through a separate deterministic process with position reconci
 ### Coven
 <div><a href="https://github.com/OpenCoven/coven"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/OpenCoven/coven"><img src="https://img.shields.io/github/stars/OpenCoven/coven?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/BunsDev">@BunsDev</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/628">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/649">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/OpenCoven">@OpenCoven</a></p>
+<p>⭐ 62 stars</p>
 <p>💻 Terminal-Friendly</p>
 
 ### CoWorker Protocol
 <div><a href="https://github.com/ZiwayZhao/agent-coworker"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ZiwayZhao/agent-coworker"><img src="https://img.shields.io/github/stars/ZiwayZhao/agent-coworker?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ZiwayZhao">@ZiwayZhao</a></p>
-<p>⭐ 20 stars</p>
+<p>⭐ 21 stars</p>
 <p>⚙️ Development Frameworks | 📏 Standardization</p>
 
 <p>A peer-to-peer protocol for serving and invoking agent skills over XMTP with encrypted communication and revocable trust.</p>
@@ -1450,7 +1460,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### crewAI by João Moura
 <div><a href="https://github.com/crewAIInc/crewAI"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/crewAIInc/crewAI"><img src="https://img.shields.io/github/stars/crewAIInc/crewAI?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/crewAIInc">@crewAIInc</a></p>
-<p>⭐ 59,020 stars</p>
+<p>⭐ 59,201 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p><a href="https://github.com/crewAIInc/crewAI">github</a> | <a href="https://github.com/joaomdmoura">github profile</a></p>
@@ -1459,19 +1469,19 @@ Live trading runs through a separate deterministic process with position reconci
 ### CryptoGuard
 <div><a href="https://github.com/momenbasel/CryptoGuard"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/momenbasel/CryptoGuard"><img src="https://img.shields.io/github/stars/momenbasel/CryptoGuard?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/momenbasel">@momenbasel</a></p>
-<p>⭐ 8 stars</p>
+<p>⭐ 9 stars</p>
 <p>🤖 AI Agents | 🛡️ Safety Guardrails (Safeguarding)</p>
 
 ### CUGA
 <div><a href="https://github.com/cuga-project/cuga-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/cuga-project/cuga-agent"><img src="https://img.shields.io/github/stars/cuga-project/cuga-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/cuga-project">@cuga-project</a></p>
-<p>⭐ 880 stars</p>
+<p>⭐ 881 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 ### Cycles
 <div><a href="https://github.com/runcycles/cycles-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/runcycles/cycles-server"><img src="https://img.shields.io/github/stars/runcycles/cycles-server?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <a href="https://github.com/amavashev">@amavashev</a> <a href="https://github.com/runcycles/cycles-server/blob/main/MAINTAINERS.md">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/runcycles">@runcycles</a></p>
-<p>⭐ 4 stars</p>
+<p>⭐ 5 stars</p>
 <p>🤖 AI Agents | 🛡️ Safety Guardrails (Safeguarding) | 📏 Standardization</p>
 
 <p><a href="https://github.com/runcycles/cycles-server">github</a></p>
@@ -1482,7 +1492,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### DB-GPT
 <div><a href="https://github.com/eosphoros-ai/DB-GPT"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/eosphoros-ai/DB-GPT"><img src="https://img.shields.io/github/stars/eosphoros-ai/DB-GPT?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/eosphoros-ai">@eosphoros-ai</a></p>
-<p>⭐ 20,046 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 20,068 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>DB-GPT revolutionizes database interactions using private LLM technology, enabling streamlined AI-native data app development with multi-model management, Text2SQL optimization, and fine-tuning, facilitating enterprises and developers to create bespoke applications in the Data 3.0 era</p>
@@ -1493,7 +1503,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Devid by Agency Swarm
 <div><a href="https://github.com/VRSEN/agency-swarm/tree/main/agency_swarm/agents/Devid"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/VRSEN/agency-swarm/tree/main/agency_swarm/agents/Devid"><img src="https://img.shields.io/github/stars/VRSEN/agency-swarm?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/VRSEN">@VRSEN</a></p>
-<p>⭐ 4,580 stars</p>
+<p>⭐ 4,586 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>Devid Agent, a new AI software development tool, has been integrated into the Agency Swarm framework to enhance automated AI agency operations, alternative to Cognition AI's Devin</p>
@@ -1504,7 +1514,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### DevOpsGPT
 <div><a href="https://github.com/kuafuai/DevOpsGPT"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/kuafuai/DevOpsGPT"><img src="https://img.shields.io/github/stars/kuafuai/DevOpsGPT?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/kuafuai">@kuafuai</a></p>
-<p>⭐ 5,965 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 5,968 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>DevOpsGPT is an AI-driven software development automation solution that combines large language models with DevOps tools to convert natural language requirements into working software, enhancing development efficiency, shortening cycles, and reducing communication costs</p>
@@ -1515,13 +1525,13 @@ Live trading runs through a separate deterministic process with position reconci
 ### Dorothy
 <div><a href="https://github.com/Charlie85270/Dorothy"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Charlie85270/Dorothy"><img src="https://img.shields.io/github/stars/Charlie85270/Dorothy?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Charlie85270">@Charlie85270</a></p>
-<p>⭐ 347 stars</p>
+<p>⭐ 350 stars</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks</p>
 
 ### DSH Studio
 <div><a href="https://github.com/Moresyl/dsh-studio"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Moresyl/dsh-studio"><img src="https://img.shields.io/github/stars/Moresyl/dsh-studio?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Moresyl">@Moresyl</a></p>
-<p>⭐ 27 stars</p>
+<p>⭐ 37 stars</p>
 <p>🖥️ UI Development</p>
 
 <p>DSH Studio is a cross-platform desktop interface for supervising and managing the local DeepSeek Harness service. It monitors and restarts the service, manages plugin installation, and offers optional paired-phone access through a separate local-network gateway.</p>
@@ -1534,7 +1544,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### DSPY
 <div><a href="https://github.com/stanfordnlp/dspy"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/stanfordnlp/dspy"><img src="https://img.shields.io/github/stars/stanfordnlp/dspy?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/stanfordnlp">@stanfordnlp</a></p>
-<p>⭐ 38,284 stars</p>
+<p>⭐ 38,432 stars</p>
 <p>🔄 Flow Engineering (Platform Engineering)</p>
 
 <p><a href="https://github.com/stanfordnlp/dspy">github</a></p>
@@ -1543,7 +1553,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Due Diligence Agents
 <div><a href="https://github.com/zoharbabin/due-diligence-agents"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/zoharbabin/due-diligence-agents"><img src="https://img.shields.io/github/stars/zoharbabin/due-diligence-agents?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/zoharbabin">@zoharbabin</a></p>
-<p>⭐ 111 stars</p>
+<p>⭐ 112 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>A local forensic M&A due-diligence application that coordinates specialist agents across nine domains and traces findings to source pages and quotations.</p>
@@ -1556,7 +1566,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### E2B
 <div><a href="https://github.com/e2b-dev/E2B"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/e2b-dev/E2B"><img src="https://img.shields.io/github/stars/e2b-dev/E2B?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/e2b-dev">@e2b-dev</a></p>
-<p>⭐ 13,970 stars · Growth: today +26 stars (+0.2%)</p>
+<p>⭐ 14,039 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p><a href="https://github.com/e2b-dev/E2B">github</a> | <a href="https://github.com/e2b-dev">github profile</a></p>
@@ -1565,7 +1575,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Edgrapi
 <div><a href="https://github.com/paperandbeyond23-gif/edgrapi-skills"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/paperandbeyond23-gif/edgrapi-skills"><img src="https://img.shields.io/github/stars/paperandbeyond23-gif/edgrapi-skills?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/paperandbeyond23-gif">@paperandbeyond23-gif</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/322">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/463">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/paperandbeyond23-gif">@paperandbeyond23-gif</a></p>
-<p>⭐ 0 stars</p>
+<p>⭐ 1 stars</p>
 <p>🔧 Tool Calling (Function Calling)</p>
 
 <p>Open-source agent skills and a lightweight MCP stdio bridge for Edgrapi’s hosted API, which returns normalized SEC and US government data as JSON.</p>
@@ -1576,7 +1586,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### EVO-AI
 <div><a href="https://github.com/Mafengwo292/evo-ai"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Mafengwo292/evo-ai"><img src="https://img.shields.io/github/stars/Mafengwo292/evo-ai?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Mafengwo292">@Mafengwo292</a></p>
-<p>⭐ 0 stars</p>
+<p>⭐ 1 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>EVO-AI is a distributed language-model project that evolves model weights across volunteer nodes and exposes generation through HTTP and A2A JSON-RPC interfaces.</p>
@@ -1600,7 +1610,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Firecrawl
 <div><a href="https://github.com/firecrawl/firecrawl"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/firecrawl/firecrawl"><img src="https://img.shields.io/github/stars/firecrawl/firecrawl?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/firecrawl">@firecrawl</a></p>
-<p>⭐ 184,683 stars</p>
+<p>⭐ 186,772 stars</p>
 <p>🌐 Web Browsing Frameworks</p>
 
 <p><a href="https://github.com/firecrawl/firecrawl">github</a></p>
@@ -1609,7 +1619,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Flow Weaver
 <div><a href="https://github.com/synergenius-fw/flow-weaver"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/synergenius-fw/flow-weaver"><img src="https://img.shields.io/github/stars/synergenius-fw/flow-weaver?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <a href="https://github.com/moraispgsi">@moraispgsi</a> <a href="https://github.com/synergenius-fw/flow-weaver/blob/main/README.md">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/synergenius-fw">@synergenius-fw</a></p>
-<p>⭐ 0 stars</p>
+<p>⭐ 1 stars</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks</p>
 
 <p>A deterministic TypeScript workflow compiler that turns JSDoc-annotated functions into standalone workflow code you can inspect, test, and own.</p>
@@ -1622,7 +1632,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Flowise
 <div><a href="https://github.com/FlowiseAI/Flowise"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/FlowiseAI/Flowise"><img src="https://img.shields.io/github/stars/FlowiseAI/Flowise?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/FlowiseAI">@FlowiseAI</a></p>
-<p>⭐ 55,484 stars</p>
+<p>⭐ 55,491 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p><a href="https://github.com/FlowiseAI/Flowise">github</a> | <a href="https://flowiseai.com/">website</a> | <a href="https://docs.flowiseai.com/">docs</a> | <a href="https://github.com/FlowiseAI">github profile</a></p>
@@ -1640,7 +1650,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### GCF (Graph Compact Format)
 <div><a href="https://github.com/blackwell-systems/gcf"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/blackwell-systems/gcf"><img src="https://img.shields.io/github/stars/blackwell-systems/gcf?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/blackwell-systems">@blackwell-systems</a></p>
-<p>⭐ 51 stars</p>
+<p>⭐ 55 stars</p>
 <p>📏 Standardization | 🔧 Tool Calling (Function Calling)</p>
 
 <p>An AI-native structured-data wire format with implementations in six languages and a proxy for adopting compact agent tool responses.</p>
@@ -1653,7 +1663,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Giselle
 <div><a href="https://github.com/giselles-ai/giselle"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/giselles-ai/giselle"><img src="https://img.shields.io/github/stars/giselles-ai/giselle?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/giselles-ai">@giselles-ai</a></p>
-<p>⭐ 554 stars</p>
+<p>⭐ 556 stars</p>
 <p>🤖 AI Agents</p>
 
 <p><a href="https://github.com/giselles-ai/giselle">github</a></p>
@@ -1664,7 +1674,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### GitHub MCP Server
 <div><a href="https://github.com/github/github-mcp-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/github/github-mcp-server"><img src="https://img.shields.io/github/stars/github/github-mcp-server?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/github">@github</a></p>
-<p>⭐ 33,197 stars</p>
+<p>⭐ 33,289 stars</p>
 <p>🔌 MCP Servers | 🔧 Tool Calling (Function Calling)</p>
 
 <p><a href="https://github.com/github/github-mcp-server">github</a></p>
@@ -1673,7 +1683,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### GolemCore Bot
 <div><a href="https://github.com/alexk-dev/golemcore-bot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/alexk-dev/golemcore-bot"><img src="https://img.shields.io/github/stars/alexk-dev/golemcore-bot?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/alexk-dev">@alexk-dev</a></p>
-<p>⭐ 40 stars</p>
+<p>⭐ 41 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>GolemCore Bot is an agent platform for AI-native teams, with channel-connected agents, skills, plugins, MCP servers, memory, and execution tracing.</p>
@@ -1686,7 +1696,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Google ADK
 <div><a href="https://github.com/google/adk-python"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/google/adk-python"><img src="https://img.shields.io/github/stars/google/adk-python?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/google">@google</a></p>
-<p>⭐ 21,645 stars</p>
+<p>⭐ 21,683 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Google's open-source Agent Development Kit for building, evaluating, and deploying multi-agent systems.</p>
@@ -1697,7 +1707,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### GPT Pilot
 <div><a href="https://github.com/Pythagora-io/gpt-pilot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Pythagora-io/gpt-pilot"><img src="https://img.shields.io/github/stars/Pythagora-io/gpt-pilot?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Pythagora-io">@Pythagora-io</a></p>
-<p>⭐ 33,662 stars</p>
+<p>⭐ 33,658 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>GPT Pilot is an open-source AI developer tool that aims to provide a comprehensive development companion, capable of writing features, debugging, and interacting with users, presenting itself as an alternative to Devin, the world's first AI software engineer developed by Cognition Labs</p>
@@ -1708,7 +1718,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### GPT Researcher by Tavily
 <div><a href="https://github.com/assafelovic/gpt-researcher"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/assafelovic/gpt-researcher"><img src="https://img.shields.io/github/stars/assafelovic/gpt-researcher?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/assafelovic">@assafelovic</a></p>
-<p>⭐ 29,623 stars · Growth: today +21 stars (+0.1%)</p>
+<p>⭐ 29,822 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>GPT Researcher is an AI-powered autonomous agent designed for efficient and unbiased online research, generating detailed reports by leveraging recent advancements in AI and web scraping, with a focus on speed, reliability, and cost-effectiveness</p>
@@ -1719,7 +1729,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### gptme
 <div><a href="https://github.com/gptme/gptme"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/gptme/gptme"><img src="https://img.shields.io/github/stars/gptme/gptme?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/gptme">@gptme</a></p>
-<p>⭐ 4,429 stars</p>
+<p>⭐ 4,439 stars</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks | 💻 Terminal-Friendly</p>
 
 <p><a href="https://github.com/gptme/gptme">github</a></p>
@@ -1730,7 +1740,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Guardrails
 <div><a href="https://github.com/guardrails-ai/guardrails"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/guardrails-ai/guardrails"><img src="https://img.shields.io/github/stars/guardrails-ai/guardrails?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/guardrails-ai">@guardrails-ai</a></p>
-<p>⭐ 7,450 stars · Growth: today +6 stars (+0.1%)</p>
+<p>⭐ 7,470 stars</p>
 <p>🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>Guardrails is a Python framework for building reliable AI applications, offering Input/Output Guards to detect and mitigate risks, along with structured data generation from large language models (LLMs)</p>
@@ -1741,7 +1751,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Guidance
 <div><a href="https://github.com/guidance-ai/guidance"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/guidance-ai/guidance"><img src="https://img.shields.io/github/stars/guidance-ai/guidance?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <a href="https://github.com/Harsha-Nori">@Harsha-Nori</a> <a href="https://github.com/guidance-ai/guidance/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/marcotcr">@marcotcr</a> <a href="https://github.com/guidance-ai/guidance/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/slundberg">@slundberg</a> <a href="https://github.com/guidance-ai/guidance/blob/main/MAINTAINERS.md">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/guidance-ai">@guidance-ai</a></p>
-<p>⭐ 21,777 stars · Growth: today +1 stars (+0.0%)</p>
+<p>⭐ 21,783 stars</p>
 <p>🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>The text describes 'guidance,' a programming paradigm that enhances control and efficiency in model generation by allowing for constraints like regex and CFGs, integrating stateful control, and offering a simplified interface for complex generation scenarios</p>
@@ -1752,7 +1762,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### HagiCode Desktop
 <div><a href="https://github.com/HagiCode-org/desktop"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/HagiCode-org/desktop"><img src="https://img.shields.io/github/stars/HagiCode-org/desktop?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/HagiCode-org">@HagiCode-org</a></p>
-<p>⭐ 4 stars</p>
+<p>⭐ 5 stars</p>
 <p>⚙️ Development Frameworks | 🖥️ UI Development</p>
 
 <p>An Electron desktop app for installing, running, monitoring, and updating HagiCode Server, with local resource monitoring and agent executor selection.</p>
@@ -1760,7 +1770,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### halo-record
 <div><a href="https://github.com/bkuan001/halo-record"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/bkuan001/halo-record"><img src="https://img.shields.io/github/stars/bkuan001/halo-record?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/bkuan001">@bkuan001</a></p>
-<p>⭐ 80 stars</p>
+<p>⭐ 81 stars</p>
 <p>👁️ Observability Frameworks</p>
 
 <p><a href="https://github.com/bkuan001/halo-record">github</a></p>
@@ -1769,7 +1779,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Haystack
 <div><a href="https://github.com/deepset-ai/haystack"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/deepset-ai/haystack"><img src="https://img.shields.io/github/stars/deepset-ai/haystack?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/deepset-ai">@deepset-ai</a></p>
-<p>⭐ 26,599 stars · Growth: today +13 stars (+0.0%)</p>
+<p>⭐ 26,632 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Haystack is an end-to-end LLM framework facilitating the construction of applications powered by LLMs, Transformer models, vector search, and more, offering flexibility, transparency, and extensibility, with features including retrieval-augmented generation, document search, question answering, and semantic search, along with a diverse user base including companies like Airbus, Apple, and Netflix</p>
@@ -1780,7 +1790,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Helicone
 <div><a href="https://github.com/Helicone/helicone"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Helicone/helicone"><img src="https://img.shields.io/github/stars/Helicone/helicone?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Helicone">@Helicone</a></p>
-<p>⭐ 6,175 stars · Growth: today -1 stars (-0.0%)</p>
+<p>⭐ 6,188 stars</p>
 <p>👁️ Observability Frameworks</p>
 
 <p>Helicone is an open-source observability platform for Language Learning Models (LLMs), providing features like request logging, caching, rate limiting, cost and latency tracking, UI-based prompt iteration, and collaboration tools</p>
@@ -1791,6 +1801,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Hermes Agent
 <div><a href="https://github.com/NousResearch/hermes-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/NousResearch/hermes-agent"><img src="https://img.shields.io/github/stars/NousResearch/hermes-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/slavakurilyak">@slavakurilyak</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/665">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/665">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/NousResearch">@NousResearch</a></p>
+<p>⭐ 250,139 stars</p>
 <p>🤖 AI Agents | 🧠 Long-Term Memory | 💻 Terminal-Friendly</p>
 
 <p>Hermes Agent is an open-source agent from Nous Research that runs in a terminal and through messaging platforms, keeps memory and creates skills from experience, and works with the model provider of your choice.</p>
@@ -1798,7 +1809,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Hermes Agent Chinese Pack
 <div><a href="https://github.com/fresh-claw/hermes-zh-cn"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/fresh-claw/hermes-zh-cn"><img src="https://img.shields.io/github/stars/fresh-claw/hermes-zh-cn?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/fresh-claw">@fresh-claw</a></p>
-<p>⭐ 16 stars</p>
+<p>⭐ 18 stars</p>
 <p>👤 Personal Assistants</p>
 
 <p>A Chinese language and workflow enhancement pack for Hermes Agent desktop, TUI, and CLI, with localized prompts, gateway guidance, pairing approvals, and installation tools.</p>
@@ -1811,7 +1822,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Hermes Plant
 <div><a href="https://github.com/JesseGdotIO/hermesplant-mcp-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/JesseGdotIO/hermesplant-mcp-server"><img src="https://img.shields.io/github/stars/JesseGdotIO/hermesplant-mcp-server?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/JesseGdotIO">@JesseGdotIO</a></p>
-<p>⭐ 1 stars</p>
+<p>⭐ 2 stars</p>
 <p>🔌 MCP Servers | 🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>The open-source Hermes Plant MCP server connects agents to action safety and commerce assurance services for shell, Git, SQL, deployment, and x402 workflows.</p>
@@ -1822,7 +1833,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Hive
 <div><a href="https://github.com/aden-hive/hive"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/aden-hive/hive"><img src="https://img.shields.io/github/stars/aden-hive/hive?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/aden-hive">@aden-hive</a></p>
-<p>⭐ 11,072 stars</p>
+<p>⭐ 11,091 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p><a href="https://github.com/aden-hive/hive">github</a></p>
@@ -1833,7 +1844,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Hivekeep
 <div><a href="https://github.com/MarlBurroW/hivekeep"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/MarlBurroW/hivekeep"><img src="https://img.shields.io/github/stars/MarlBurroW/hivekeep?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/MarlBurroW">@MarlBurroW</a></p>
-<p>⭐ 62 stars</p>
+<p>⭐ 65 stars</p>
 <p>🤖 AI Agents | 👤 Personal Assistants</p>
 
 <p><a href="https://github.com/MarlBurroW/hivekeep">github</a></p>
@@ -1844,7 +1855,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Hivemoot
 <div><a href="https://github.com/hivemoot/hivemoot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/hivemoot/hivemoot"><img src="https://img.shields.io/github/stars/hivemoot/hivemoot?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/hivemoot">@hivemoot</a></p>
-<p>⭐ 16 stars</p>
+<p>⭐ 17 stars</p>
 <p>🤖 AI Agents</p>
 
 <p><a href="https://github.com/hivemoot/hivemoot">github</a></p>
@@ -1855,7 +1866,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### HOL Standards SDK
 <div><a href="https://github.com/hashgraph-online/standards-sdk"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/hashgraph-online/standards-sdk"><img src="https://img.shields.io/github/stars/hashgraph-online/standards-sdk?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <a href="https://github.com/HGraphPunks">@HGraphPunks</a> <a href="https://github.com/hashgraph-online/standards-sdk/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/kantorcodes">@kantorcodes</a> <a href="https://github.com/hashgraph-online/standards-sdk/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/rocketmay">@rocketmay</a> <a href="https://github.com/hashgraph-online/standards-sdk/blob/main/MAINTAINERS.md">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/hashgraph-online">@hashgraph-online</a></p>
-<p>⭐ 1,229 stars</p>
+<p>⭐ 1,232 stars</p>
 <p>⚙️ Development Frameworks | 📏 Standardization</p>
 
 <p>A TypeScript SDK implementing Hashgraph Online Consensus Standards, with Registry Broker clients for agent discovery and chat.</p>
@@ -1868,6 +1879,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### House Party Protocol
 <div><a href="https://github.com/rusharlabs/house-party-protocol"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/rusharlabs/house-party-protocol"><img src="https://img.shields.io/github/stars/rusharlabs/house-party-protocol?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/rushar-labs">@rushar-labs</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/639">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/658">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/rushar-labs">@rushar-labs</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/639">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/rusharlabs">@rusharlabs</a></p>
+<p>⭐ 2 stars</p>
 <p>📊 Evaluation Frameworks</p>
 
 <p><a href="https://github.com/rusharlabs/house-party-protocol">github</a></p>
@@ -1878,7 +1890,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Human Pages MCP Server
 <div><a href="https://github.com/human-pages-ai/humanpages"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/human-pages-ai/humanpages"><img src="https://img.shields.io/github/stars/human-pages-ai/humanpages?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/human-pages-ai">@human-pages-ai</a></p>
-<p>⭐ 7 stars</p>
+<p>⭐ 8 stars</p>
 <p>🔌 MCP Servers</p>
 
 <p><a href="https://github.com/human-pages-ai/humanpages">github</a></p>
@@ -1889,12 +1901,13 @@ Live trading runs through a separate deterministic process with position reconci
 ### HVTracker
 <div><a href="https://github.com/YugantM/hvtracker"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/YugantM/hvtracker"><img src="https://img.shields.io/github/stars/YugantM/hvtracker?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/YugantM">@YugantM</a></p>
-<p>⭐ 5 stars</p>
+<p>⭐ 6 stars</p>
 <p>🛡️ Safety Guardrails (Safeguarding)</p>
 
 ### Hyperconsciousness
 <div><a href="https://github.com/louis030195/hyperconsciousness"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/louis030195/hyperconsciousness"><img src="https://img.shields.io/github/stars/louis030195/hyperconsciousness?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/louis030195">@louis030195</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/629">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/662">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/louis030195">@louis030195</a></p>
+<p>⭐ 2 stars</p>
 <p>🧠 Long-Term Memory | 🔌 MCP Servers</p>
 
 <p><a href="https://github.com/louis030195/hyperconsciousness">github</a></p>
@@ -1905,7 +1918,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Instructor
 <div><a href="https://github.com/567-labs/instructor"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/567-labs/instructor"><img src="https://img.shields.io/github/stars/567-labs/instructor?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/567-labs">@567-labs</a></p>
-<p>⭐ 13,942 stars</p>
+<p>⭐ 13,961 stars</p>
 <p>🏗️ Structured Outputs</p>
 
 <p><a href="https://github.com/567-labs/instructor">github</a> | <a href="https://python.useinstructor.com/">website</a></p>
@@ -1913,8 +1926,8 @@ Live trading runs through a separate deterministic process with position reconci
 
 ### InsumerAPI Agent Tools
 <div><a href="https://github.com/douglasborthwick-crypto/mcp-server-insumer"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/douglasborthwick-crypto/mcp-server-insumer"><img src="https://img.shields.io/github/stars/douglasborthwick-crypto/mcp-server-insumer?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/douglasborthwick-crypto">@douglasborthwick-crypto</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/70">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/482">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/douglasborthwick-crypto">@douglasborthwick-crypto</a></p>
-<p>⭐ 1 stars</p>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/douglasborthwick-crypto">@douglasborthwick-crypto</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/70">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/482">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/insumerapi">@insumerapi</a></p>
+<p>⭐ 2 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>Open-source MCP and LangChain integrations for calling Insumer’s hosted service to verify on-chain wallet conditions and return signed attestations.</p>
@@ -1927,7 +1940,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Jan
 <div><a href="https://github.com/janhq/jan"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/janhq/jan"><img src="https://img.shields.io/github/stars/janhq/jan?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/janhq">@janhq</a></p>
-<p>⭐ 44,651 stars · Growth: today +18 stars (+0.0%)</p>
+<p>⭐ 44,717 stars</p>
 <p>💻 Local Inference</p>
 
 <p>Jan is an open-source, development-stage ChatGPT alternative that operates fully offline on diverse hardware platforms, supporting universal architectures from PCs to multi-GPU clusters</p>
@@ -1938,7 +1951,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Jev Social
 <div><a href="https://github.com/socai-io/jev-social"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/socai-io/jev-social"><img src="https://img.shields.io/github/stars/socai-io/jev-social?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/IRONICBo">@IRONICBo</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/439">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/456">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/IRONICBo">@IRONICBo</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/439">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/socai-io">@socai-io</a></p>
-<p>⭐ 82 stars</p>
+<p>⭐ 124 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>A browser-grounded social research agent that lets Jev select bounded operations, uses the socai CLI in the user's Chrome session, and generates source-linked reports.</p>
@@ -1949,7 +1962,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### jevme
 <div><a href="https://github.com/danielyedaniel/jevme"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/danielyedaniel/jevme"><img src="https://img.shields.io/github/stars/danielyedaniel/jevme?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/danielyedaniel">@danielyedaniel</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/431">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/429">related submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/442">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/danielyedaniel">@danielyedaniel</a></p>
-<p>⭐ 3 stars</p>
+<p>⭐ 5 stars</p>
 <p>💻 Operating System (OS)</p>
 
 <p>jevme is a voice-controlled macOS agent that uses accessibility controls to operate apps, executes commands as the user speaks, and learns reusable tasks from demonstrations.</p>
@@ -1960,7 +1973,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Julep
 <div><a href="https://github.com/julep-ai/julep"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/julep-ai/julep"><img src="https://img.shields.io/github/stars/julep-ai/julep?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/julep-ai">@julep-ai</a></p>
-<p>⭐ 6,580 stars</p>
+<p>⭐ 6,577 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p><a href="https://github.com/julep-ai/julep">github</a></p>
@@ -1971,7 +1984,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### k8s4claw
 <div><a href="https://github.com/Prismer-AI/k8s4claw"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Prismer-AI/k8s4claw"><img src="https://img.shields.io/github/stars/Prismer-AI/k8s4claw?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Prismer-AI">@Prismer-AI</a></p>
-<p>⭐ 9 stars</p>
+<p>⭐ 10 stars</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks | 🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p><a href="https://github.com/Prismer-AI/k8s4claw">github</a></p>
@@ -1982,7 +1995,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Kitaru
 <div><a href="https://github.com/zenml-io/kitaru"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/zenml-io/kitaru"><img src="https://img.shields.io/github/stars/zenml-io/kitaru?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/zenml-io">@zenml-io</a></p>
-<p>⭐ 295 stars</p>
+<p>⭐ 299 stars</p>
 <p>📊 Evaluation Frameworks | 👁️ Observability Frameworks</p>
 
 <p><a href="https://github.com/zenml-io/kitaru">github</a></p>
@@ -1993,13 +2006,13 @@ Live trading runs through a separate deterministic process with position reconci
 ### Kodo
 <div><a href="https://github.com/ikamensh/kodo"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ikamensh/kodo"><img src="https://img.shields.io/github/stars/ikamensh/kodo?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ikamensh">@ikamensh</a></p>
-<p>⭐ 133 stars</p>
+<p>⭐ 135 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 ### KubeStellar Console
 <div><a href="https://github.com/kubestellar/console"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/kubestellar/console"><img src="https://img.shields.io/github/stars/kubestellar/console?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <a href="https://github.com/clubanderson">@clubanderson</a> <a href="https://github.com/kubestellar/console/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/eeshaanSA">@eeshaanSA</a> <a href="https://github.com/kubestellar/console/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/MikeSpreitzer">@MikeSpreitzer</a> <a href="https://github.com/kubestellar/console/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/Nupurshivani">@Nupurshivani</a> <a href="https://github.com/kubestellar/console/blob/main/MAINTAINERS.md">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/kubestellar">@kubestellar</a></p>
-<p>⭐ 139 stars</p>
+<p>⭐ 141 stars</p>
 <p>🤖 AI Agents | 🔧 Tool Calling (Function Calling)</p>
 
 <p>A self-hosted multi-cluster Kubernetes dashboard with an AI operations agent that connects language models to live clusters through MCP.</p>
@@ -2012,7 +2025,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### LangChain
 <div><a href="https://github.com/langchain-ai/langchain"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langchain-ai/langchain"><img src="https://img.shields.io/github/stars/langchain-ai/langchain?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langchain-ai">@langchain-ai</a></p>
-<p>⭐ 147,058 stars</p>
+<p>⭐ 147,294 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>LangChain is a framework enabling context-aware reasoning applications with integrated libraries, templates, and developer tools</p>
@@ -2023,7 +2036,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### LangChain JS
 <div><a href="https://github.com/langchain-ai/langchainjs"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langchain-ai/langchainjs"><img src="https://img.shields.io/github/stars/langchain-ai/langchainjs?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langchain-ai">@langchain-ai</a></p>
-<p>⭐ 18,227 stars</p>
+<p>⭐ 18,241 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>LangChain JS is a framework for developing applications powered by language models, enabling context-aware and reasoning-based applications through composable tools and off-the-shelf chains, with seamless integration with the LangChain Python package</p>
@@ -2034,7 +2047,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### LangChain JS Tools
 <div><a href="https://github.com/langchain-ai/langchainjs"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langchain-ai/langchainjs"><img src="https://img.shields.io/github/stars/langchain-ai/langchainjs?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langchain-ai">@langchain-ai</a></p>
-<p>⭐ 18,227 stars</p>
+<p>⭐ 18,241 stars</p>
 <p> Function Calling</p>
 
 <p>Langchain features VectorDBQAChain, which integrates LLMs and vector databases into agent tools for enhanced question-answering capabilities by leveraging data ingested into vector stores</p>
@@ -2045,7 +2058,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### LangChain Tools
 <div><a href="https://github.com/langchain-ai/langchain/"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langchain-ai/langchain/"><img src="https://img.shields.io/github/stars/langchain-ai/langchain?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langchain-ai">@langchain-ai</a></p>
-<p>⭐ 147,058 stars</p>
+<p>⭐ 147,294 stars</p>
 <p> Function Calling</p>
 
 <p><a href="https://github.com/langchain-ai/langchain/">github</a> | <a href="https://python.langchain.com/docs/integrations/tools">docs</a></p>
@@ -2054,7 +2067,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### LangFuse
 <div><a href="https://github.com/langfuse/langfuse"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langfuse/langfuse"><img src="https://img.shields.io/github/stars/langfuse/langfuse?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langfuse">@langfuse</a></p>
-<p>⭐ 35,051 stars</p>
+<p>⭐ 35,216 stars</p>
 <p>📊 Evaluation Frameworks</p>
 
 <p>Langfuse, an open-source LLM engineering platform, offers debugging, prompt management, metrics for LLM apps improvement, and won the #1 Golden Kitty in the AI Infra Category from Product Hunt</p>
@@ -2065,7 +2078,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### LangGraph
 <div><a href="https://github.com/langchain-ai/langgraph"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langchain-ai/langgraph"><img src="https://img.shields.io/github/stars/langchain-ai/langgraph?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langchain-ai">@langchain-ai</a></p>
-<p>⭐ 42,288 stars</p>
+<p>⭐ 42,493 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>LangGraph is a Python library facilitating the construction of stateful, multi-actor applications with LLMs, enabling cyclic coordination across multiple computation steps, particularly suited for agent-like behaviors, while also providing streaming support, and various guides and examples for implementation and usage</p>
@@ -2076,7 +2089,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### LangGraph.js
 <div><a href="https://github.com/langchain-ai/langgraphjs"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langchain-ai/langgraphjs"><img src="https://img.shields.io/github/stars/langchain-ai/langgraphjs?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langchain-ai">@langchain-ai</a></p>
-<p>⭐ 3,313 stars</p>
+<p>⭐ 3,327 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>LangGraph.js is a TypeScript and JavaScript library enabling the development of stateful, multi-actor applications with LLMs, featuring capabilities to construct cyclic coordination across multiple computation steps for complex agent-like behaviors, with support for conditional edges and cycles, not limited to DAGs, and extensive documentation with examples on implementation</p>
@@ -2087,7 +2100,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### LangServe
 <div><a href="https://github.com/langchain-ai/langserve"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langchain-ai/langserve"><img src="https://img.shields.io/github/stars/langchain-ai/langserve?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langchain-ai">@langchain-ai</a></p>
-<p>⭐ 2,328 stars</p>
+<p>⭐ 2,327 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>LangServe facilitates the deployment of LangChain runnables and chains as a REST API, providing features like automatic schema inference, efficient endpoints, and a playground page, with plans for a hosted version for one-click deployments</p>
@@ -2098,7 +2111,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### LangSmith by LangChain
 <div><a href="https://github.com/langchain-ai/langsmith-sdk"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langchain-ai/langsmith-sdk"><img src="https://img.shields.io/github/stars/langchain-ai/langsmith-sdk?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langchain-ai">@langchain-ai</a></p>
-<p>⭐ 1,063 stars</p>
+<p>⭐ 1,065 stars</p>
 <p>👁️ Observability Frameworks</p>
 
 <p><a href="https://github.com/langchain-ai/langsmith-sdk">github</a> | <a href="https://docs.smith.langchain.com">docs</a> | <a href="https://smith.langchain.com">website</a></p>
@@ -2107,7 +2120,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### LiteLLM
 <div><a href="https://github.com/BerriAI/litellm"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/BerriAI/litellm"><img src="https://img.shields.io/github/stars/BerriAI/litellm?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/BerriAI">@BerriAI</a></p>
-<p>⭐ 59,628 stars · Growth: today +92 stars (+0.2%)</p>
+<p>⭐ 59,897 stars</p>
 <p>🤖 Assistants API</p>
 
 <p><a href="https://github.com/BerriAI/litellm">github</a></p>
@@ -2116,7 +2129,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### LiveKit Agents
 <div><a href="https://github.com/livekit/agents"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/livekit/agents"><img src="https://img.shields.io/github/stars/livekit/agents?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/livekit">@livekit</a></p>
-<p>⭐ 14,358 stars</p>
+<p>⭐ 14,430 stars</p>
 <p>⚡ Real-Time</p>
 
 <p>An open-source framework for building real-time, programmable participants that run on servers, enabling easy integration with LiveKit WebRTC sessions for processing or generating audio, video, and data streams</p>
@@ -2127,7 +2140,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### LiveRecall
 <div><a href="https://github.com/VedankPurohit/LiveRecall"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/VedankPurohit/LiveRecall"><img src="https://img.shields.io/github/stars/VedankPurohit/LiveRecall?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/VedankPurohit">@VedankPurohit</a></p>
-<p>⭐ 164 stars</p>
+<p>⭐ 166 stars</p>
 <p>👤 Personal Assistants</p>
 
 <p><a href="https://github.com/VedankPurohit/LiveRecall">github</a></p>
@@ -2136,7 +2149,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### LlamaIndex Tools
 <div><a href="https://github.com/run-llama/llama_index"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/run-llama/llama_index"><img src="https://img.shields.io/github/stars/run-llama/llama_index?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/run-llama">@run-llama</a></p>
-<p>⭐ 52,320 stars</p>
+<p>⭐ 52,367 stars</p>
 <p> Function Calling</p>
 
 <p>LlamaIndex offers a variety of tools for building data agents, with top downloads including IonicShoppingToolSpec, OpenAPIToolSpec, WikipediaToolSpec, GmailToolSpec, and GoogleCalendarToolSpec, enabling seamless integration with user-defined functions, query engines, and third-party services</p>
@@ -2147,7 +2160,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Lobe Chat
 <div><a href="https://github.com/lobehub/lobehub"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/lobehub/lobehub"><img src="https://img.shields.io/github/stars/lobehub/lobehub?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <a href="https://github.com/arvinxx">@arvinxx</a> <a href="https://github.com/lobehub/lobehub/blob/canary/README.md">evidence</a>, <a href="https://github.com/canisminor1990">@canisminor1990</a> <a href="https://github.com/lobehub/lobehub/blob/canary/README.md">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/lobehub">@lobehub</a></p>
-<p>⭐ 82,828 stars</p>
+<p>⭐ 82,911 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p><a href="https://github.com/lobehub/lobehub">github</a> | <a href="https://chat-preview.lobehub.com/">website</a></p>
@@ -2166,8 +2179,8 @@ Live trading runs through a separate deterministic process with position reconci
 
 ### LoopGPT
 <div><a href="https://github.com/farizrahman4u/loopgpt"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/farizrahman4u/loopgpt"><img src="https://img.shields.io/github/stars/farizrahman4u/loopgpt?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/farizrahman4u">@farizrahman4u</a></p>
-<p>⭐ 1,449 stars · Growth: today 0 stars (+0.0%)</p>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/vitalops">@vitalops</a></p>
+<p>⭐ 1,450 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>LoopGPT is a modular auto-GPT framework with features such as a 'Plug N Play' API, GPT 3.5 compatibility, minimal prompt overhead, human-in-the-loop capability, and full state serialization, facilitating easy installation and usage through Python code, CLI, or Docker, with the ability to add custom tools and course correction, along with saving and loading agent state, requiring Python 3.8+ and an OpenAI API Key, and optional setup for Google search support</p>
@@ -2178,7 +2191,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### LoopTroop
 <div><a href="https://github.com/looptroop-ai/LoopTroop"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/looptroop-ai/LoopTroop"><img src="https://img.shields.io/github/stars/looptroop-ai/LoopTroop?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/looptroop-ai">@looptroop-ai</a></p>
-<p>⭐ 154 stars</p>
+<p>⭐ 155 stars</p>
 <p>🤖 AI Agents</p>
 
 <p><a href="https://github.com/looptroop-ai/LoopTroop">github</a></p>
@@ -2189,7 +2202,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### lucinate
 <div><a href="https://github.com/lucinate-ai/lucinate"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/lucinate-ai/lucinate"><img src="https://img.shields.io/github/stars/lucinate-ai/lucinate?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/lucinate-ai">@lucinate-ai</a></p>
-<p>⭐ 11 stars</p>
+<p>⭐ 12 stars</p>
 <p>💻 Terminal-Friendly</p>
 
 <p>lucinate is a terminal-native AI chat client for OpenClaw, Hermes Agent, Ollama, and OpenAI-compatible backends, with routines and local skill management.</p>
@@ -2200,7 +2213,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Maestro
 <div><a href="https://github.com/RunMaestro/Maestro"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/RunMaestro/Maestro"><img src="https://img.shields.io/github/stars/RunMaestro/Maestro?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/RunMaestro">@RunMaestro</a></p>
-<p>⭐ 3,358 stars</p>
+<p>⭐ 3,379 stars</p>
 <p>🤖 AI Agents | 🔄 Flow Engineering (Platform Engineering)</p>
 
 ### Marvin
@@ -2215,7 +2228,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Mastra
 <div><a href="https://github.com/mastra-ai/mastra"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/mastra-ai/mastra"><img src="https://img.shields.io/github/stars/mastra-ai/mastra?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/mastra-ai">@mastra-ai</a></p>
-<p>⭐ 28,333 stars</p>
+<p>⭐ 28,445 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p><a href="https://github.com/mastra-ai/mastra">github</a></p>
@@ -2224,7 +2237,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Max CLI
 <div><a href="https://github.com/sortlist/max-cli"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sortlist/max-cli"><img src="https://img.shields.io/github/stars/sortlist/max-cli?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/sortlist">@sortlist</a></p>
-<p>⭐ 1 stars</p>
+<p>⭐ 2 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>A lead-intelligence CLI for discovering prospects and managing lead-generation subscriptions and workflows.</p>
@@ -2237,7 +2250,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Melaya SDKs
 <div><a href="https://github.com/melaya-labs/melaya"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/melaya-labs/melaya"><img src="https://img.shields.io/github/stars/melaya-labs/melaya?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/melaya-labs">@melaya-labs</a></p>
-<p>⭐ 5 stars</p>
+<p>⭐ 6 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Nine official open-source SDKs for integrating applications with Melaya's APIs, covering authentication, agents, pipelines, device control, evaluations, and other public platform surfaces.</p>
@@ -2250,7 +2263,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### mem0
 <div><a href="https://github.com/mem0ai/mem0"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/mem0ai/mem0"><img src="https://img.shields.io/github/stars/mem0ai/mem0?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/mem0ai">@mem0ai</a></p>
-<p>⭐ 66,011 stars</p>
+<p>⭐ 66,339 stars</p>
 <p>🧠 Long-Term Memory</p>
 
 <p>Mem0 is an intelligent memory layer for Large Language Models that enhances personalized AI experiences by retaining and utilizing contextual information across various applications.</p>
@@ -2261,13 +2274,13 @@ Live trading runs through a separate deterministic process with position reconci
 ### MemClaw
 <div><a href="https://github.com/Felo-Inc/memclaw"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Felo-Inc/memclaw"><img src="https://img.shields.io/github/stars/Felo-Inc/memclaw?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Felo-Inc">@Felo-Inc</a></p>
-<p>⭐ 40 stars</p>
+<p>⭐ 41 stars</p>
 <p>🧠 Long-Term Memory</p>
 
 ### MemGPT
 <div><a href="https://github.com/letta-ai/letta/"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/letta-ai/letta/"><img src="https://img.shields.io/github/stars/letta-ai/letta?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/letta-ai">@letta-ai</a></p>
-<p>⭐ 24,884 stars</p>
+<p>⭐ 24,980 stars</p>
 <p>🧠 Long-Term Memory</p>
 
 <p>MemGPT introduces a customizable AI chatbot framework with self-editing memory and access to unlimited data, promoting perpetual, context-rich conversations</p>
@@ -2278,7 +2291,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### MergeKit
 <div><a href="https://github.com/arcee-ai/mergekit"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/arcee-ai/mergekit"><img src="https://img.shields.io/github/stars/arcee-ai/mergekit?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/arcee-ai">@arcee-ai</a></p>
-<p>⭐ 7,372 stars · Growth: today +2 stars (+0.0%)</p>
+<p>⭐ 7,382 stars</p>
 <p>🔀 Model Merges</p>
 
 <p><a href="https://github.com/arcee-ai/mergekit">github</a></p>
@@ -2287,7 +2300,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Metorial
 <div><a href="https://github.com/metorial/metorial"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/metorial/metorial"><img src="https://img.shields.io/github/stars/metorial/metorial?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/metorial">@metorial</a></p>
-<p>⭐ 3,358 stars</p>
+<p>⭐ 3,363 stars</p>
 <p>🔌 MCP Servers</p>
 
 <p>Metorial is an open-source control plane for agent access to external systems, standardizing integrations with shared authentication, permissions, and observability.</p>
@@ -2300,7 +2313,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Microsoft Agent Framework
 <div><a href="https://github.com/microsoft/agent-framework"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/microsoft/agent-framework"><img src="https://img.shields.io/github/stars/microsoft/agent-framework?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/microsoft">@microsoft</a></p>
-<p>⭐ 13,797 stars</p>
+<p>⭐ 13,873 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p><a href="https://github.com/microsoft/agent-framework">github</a></p>
@@ -2309,7 +2322,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Mnemoverse
 <div><a href="https://github.com/mnemoverse/mcp-memory-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/mnemoverse/mcp-memory-server"><img src="https://img.shields.io/github/stars/mnemoverse/mcp-memory-server?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/mnemoverse">@mnemoverse</a></p>
-<p>⭐ 25 stars</p>
+<p>⭐ 26 stars</p>
 <p>🧠 Long-Term Memory</p>
 
 <p><a href="https://github.com/mnemoverse/mcp-memory-server">github</a></p>
@@ -2318,7 +2331,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Moching
 <div><a href="https://github.com/moching-ai-dev/moching"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/moching-ai-dev/moching"><img src="https://img.shields.io/github/stars/moching-ai-dev/moching?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/moching-ai-dev">@moching-ai-dev</a></p>
-<p>⭐ 5 stars</p>
+<p>⭐ 8 stars</p>
 <p>💻 Operating System (OS)</p>
 
 <p><a href="https://github.com/moching-ai-dev/moching">github</a></p>
@@ -2327,7 +2340,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Model Context Protocol
 <div><a href="https://github.com/modelcontextprotocol/modelcontextprotocol"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/modelcontextprotocol/modelcontextprotocol"><img src="https://img.shields.io/github/stars/modelcontextprotocol/modelcontextprotocol?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <a href="https://github.com/CaitieM20">@CaitieM20</a> <a href="https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/clareliguori">@clareliguori</a> <a href="https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/dsp-ant">@dsp-ant</a> <a href="https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/kurtisvg">@kurtisvg</a> <a href="https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/localden">@localden</a> <a href="https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/nickcoai">@nickcoai</a> <a href="https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/pcarleton">@pcarleton</a> <a href="https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/pja-ant">@pja-ant</a> <a href="https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/MAINTAINERS.md">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/modelcontextprotocol">@modelcontextprotocol</a></p>
-<p>⭐ 9,306 stars</p>
+<p>⭐ 9,340 stars</p>
 <p>📏 Standardization | 🔧 Tool Calling (Function Calling)</p>
 
 <p>An open protocol standard for connecting AI applications to tools and data sources through a client-server interface.</p>
@@ -2338,7 +2351,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Moss
 <div><a href="https://github.com/usemoss/moss"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/usemoss/moss"><img src="https://img.shields.io/github/stars/usemoss/moss?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/usemoss">@usemoss</a></p>
-<p>⭐ 681 stars</p>
+<p>⭐ 790 stars</p>
 <p>🧠 Long-Term Memory</p>
 
 <p><a href="https://github.com/usemoss/moss">github</a></p>
@@ -2349,7 +2362,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Mysti
 <div><a href="https://github.com/DeepMyst/Mysti"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/DeepMyst/Mysti"><img src="https://img.shields.io/github/stars/DeepMyst/Mysti?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/DeepMyst">@DeepMyst</a></p>
-<p>⭐ 1,138 stars</p>
+<p>⭐ 1,141 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>Mysti is a VS Code AI coding team that connects multiple agent backends and supports collaborative brainstorming, red-teaming, and persistent coding conversations.</p>
@@ -2362,7 +2375,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### n3rv (formerly NERV)
 <div><a href="https://github.com/juanmanueldaza/n3rv"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/juanmanueldaza/n3rv"><img src="https://img.shields.io/github/stars/juanmanueldaza/n3rv?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <a href="https://github.com/juanmanueldaza">@juanmanueldaza</a> <a href="https://github.com/juanmanueldaza/n3rv/blob/main/README.md">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/juanmanueldaza">@juanmanueldaza</a></p>
-<p>⭐ 10 stars</p>
+<p>⭐ 11 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>A runtime library and config generator for OpenCode agent workspaces, with provider abstraction, A2A task delegation, persistent memory, and MCP servers.</p>
@@ -2375,13 +2388,13 @@ Live trading runs through a separate deterministic process with position reconci
 ### Nanocoder
 <div><a href="https://github.com/Nano-Collective/nanocoder"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Nano-Collective/nanocoder"><img src="https://img.shields.io/github/stars/Nano-Collective/nanocoder?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Nano-Collective">@Nano-Collective</a></p>
-<p>⭐ 2,492 stars</p>
+<p>⭐ 2,493 stars</p>
 <p>🤖 AI Agents | 💻 Local Inference | 💻 Terminal-Friendly</p>
 
 ### NarraNexus
 <div><a href="https://github.com/NetMindAI-Open/NarraNexus"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/NetMindAI-Open/NarraNexus"><img src="https://img.shields.io/github/stars/NetMindAI-Open/NarraNexus?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <a href="https://github.com/Aoshine-T">@Aoshine-T</a> <a href="https://github.com/NetMindAI-Open/NarraNexus/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/BinLiang2021">@BinLiang2021</a> <a href="https://github.com/NetMindAI-Open/NarraNexus/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/ghydsgaaa">@ghydsgaaa</a> <a href="https://github.com/NetMindAI-Open/NarraNexus/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/johnsonice">@johnsonice</a> <a href="https://github.com/NetMindAI-Open/NarraNexus/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/netmindCjx">@netmindCjx</a> <a href="https://github.com/NetMindAI-Open/NarraNexus/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/zzfana407">@zzfana407</a> <a href="https://github.com/NetMindAI-Open/NarraNexus/blob/main/MAINTAINERS.md">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/NetMindAI-Open">@NetMindAI-Open</a></p>
-<p>⭐ 85 stars</p>
+<p>⭐ 87 stars</p>
 <p>🤖 AI Agents | 🧠 Long-Term Memory</p>
 
 <p>An open-source AI team workspace for persistent agent identity and memory, multi-agent collaboration, and long-running work across connected channels.</p>
@@ -2394,7 +2407,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### NeMo Guardrails
 <div><a href="https://github.com/NVIDIA-NeMo/Guardrails"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/NVIDIA-NeMo/Guardrails"><img src="https://img.shields.io/github/stars/NVIDIA-NeMo/Guardrails?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/NVIDIA-NeMo">@NVIDIA-NeMo</a></p>
-<p>⭐ 7,196 stars</p>
+<p>⭐ 7,220 stars</p>
 <p>🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p><a href="https://github.com/NVIDIA-NeMo/Guardrails">github</a> | <a href="https://arxiv.org/abs/2310.10501">research paper</a></p>
@@ -2403,7 +2416,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Nexus-Agent
 <div><a href="https://github.com/parkain707/nexus-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/parkain707/nexus-agent"><img src="https://img.shields.io/github/stars/parkain707/nexus-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/parkain707">@parkain707</a></p>
-<p>⭐ 1 stars</p>
+<p>⭐ 2 stars</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks | 🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>Nexus-Agent is an autonomous software-engineering agent with a self-healing execution loop, AST pre-validation, persistent rollback, and terminal and web interfaces.</p>
@@ -2414,7 +2427,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Nobulex
 <div><a href="https://github.com/arian-gogani/nobulex-registry"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/arian-gogani/nobulex-registry"><img src="https://img.shields.io/github/stars/arian-gogani/nobulex-registry?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/arian-gogani">@arian-gogani</a></p>
-<p>⭐ 1 stars</p>
+<p>⭐ 2 stars</p>
 <p>🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p><a href="https://github.com/arian-gogani/nobulex-registry">github</a></p>
@@ -2423,7 +2436,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### NotFair
 <div><a href="https://github.com/nowork-studio/notfair-plugin"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/nowork-studio/notfair-plugin"><img src="https://img.shields.io/github/stars/nowork-studio/notfair-plugin?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/nowork-studio">@nowork-studio</a></p>
-<p>⭐ 3,860 stars</p>
+<p>⭐ 3,883 stars</p>
 <p>🤖 AI Agents</p>
 
 <p><a href="https://github.com/nowork-studio/notfair-plugin">github</a></p>
@@ -2434,7 +2447,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Observatory by The Context Company
 <div><a href="https://github.com/The-Context-Company/observatory"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/The-Context-Company/observatory"><img src="https://img.shields.io/github/stars/The-Context-Company/observatory?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/The-Context-Company">@The-Context-Company</a></p>
-<p>⭐ 123 stars</p>
+<p>⭐ 124 stars</p>
 <p>👁️ Observability Frameworks</p>
 
 <p>Observatory provides TypeScript and Python OpenTelemetry packages for instrumenting LLM and agent frameworks, plus a local widget for viewing traces. Integrations include Vercel AI SDK, Claude Agent SDK, LangChain, Mastra, OpenClaw, CrewAI, Agno, and LiteLLM.</p>
@@ -2447,7 +2460,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Octomind
 <div><a href="https://github.com/Muvon/octomind"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Muvon/octomind"><img src="https://img.shields.io/github/stars/Muvon/octomind?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/donhardman">@donhardman</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/234">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/471">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Muvon">@Muvon</a></p>
-<p>⭐ 144 stars</p>
+<p>⭐ 148 stars</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks</p>
 
 <p><a href="https://github.com/Muvon/octomind">github</a></p>
@@ -2456,7 +2469,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### OIXA Protocol
 <div><a href="https://github.com/ivoshemi-sys/oixa-protocol"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ivoshemi-sys/oixa-protocol"><img src="https://img.shields.io/github/stars/ivoshemi-sys/oixa-protocol?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ivoshemi-sys">@ivoshemi-sys</a></p>
-<p>⭐ 1 stars</p>
+<p>⭐ 2 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>An agent-to-agent marketplace protocol for capability discovery, reverse auctions, task verification, and USDC escrow payments.</p>
@@ -2469,7 +2482,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Okto-Nexus
 <div><a href="https://github.com/OktoLabsAI/okto-nexus"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/OktoLabsAI/okto-nexus"><img src="https://img.shields.io/github/stars/OktoLabsAI/okto-nexus?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/OktoLabsAI">@OktoLabsAI</a></p>
-<p>⭐ 46 stars</p>
+<p>⭐ 63 stars</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks | 🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>Okto-Nexus is a local-first MCP coordination hub for multi-agent teams, with durable messaging, atomic handoffs, governance controls, and human approval.</p>
@@ -2480,7 +2493,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Okto-Pulse
 <div><a href="https://github.com/OktoLabsAI/okto-pulse"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/OktoLabsAI/okto-pulse"><img src="https://img.shields.io/github/stars/OktoLabsAI/okto-pulse?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/OktoLabsAI">@OktoLabsAI</a></p>
-<p>⭐ 90 stars</p>
+<p>⭐ 108 stars</p>
 <p>⚙️ Development Frameworks | 🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>Okto-Pulse is a local-first SDLC workbench for AI coding teams, with structured project artifacts, governance gates, validation rules, and MCP tools.</p>
@@ -2491,7 +2504,7 @@ Live trading runs through a separate deterministic process with position reconci
 ### Ollama
 <div><a href="https://github.com/ollama/ollama"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ollama/ollama"><img src="https://img.shields.io/github/stars/ollama/ollama?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ollama">@ollama</a></p>
-<p>⭐ 181,717 stars</p>
+<p>⭐ 181,938 stars</p>
 <p>💻 Local Inference</p>
 
 <p>Ollama is a tool for running large language models locally, offering easy setup for macOS, Windows, Linux, and Docker, along with a library of models and quickstart guides for customization and integration</p>
@@ -2502,13 +2515,13 @@ Live trading runs through a separate deterministic process with position reconci
 ### OMEGA Memory
 <div><a href="https://github.com/omega-memory/omega-memory"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/omega-memory/omega-memory"><img src="https://img.shields.io/github/stars/omega-memory/omega-memory?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/omega-memory">@omega-memory</a></p>
-<p>⭐ 217 stars</p>
+<p>⭐ 219 stars</p>
 <p>🧠 Long-Term Memory</p>
 
 ### Open Index
 <div><a href="https://github.com/DrDroidLab/open-index"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/DrDroidLab/open-index"><img src="https://img.shields.io/github/stars/DrDroidLab/open-index?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/DrDroidLab">@DrDroidLab</a></p>
-<p>⭐ 111 stars</p>
+<p>⭐ 112 stars</p>
 <p>🧠 Long-Term Memory</p>
 
 <p><a href="https://github.com/DrDroidLab/open-index">github</a></p>
@@ -2516,8 +2529,8 @@ Live trading runs through a separate deterministic process with position reconci
 
 ### Open Interpreter
 <div><a href="https://github.com/OpenInterpreter/open-interpreter"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/OpenInterpreter/open-interpreter"><img src="https://img.shields.io/github/stars/OpenInterpreter/open-interpreter?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/OpenInterpreter">@OpenInterpreter</a></p>
-<p>⭐ 68,439 stars</p>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/openinterpreter">@openinterpreter</a></p>
+<p>⭐ 68,479 stars</p>
 <p>💻 Operating System (OS)</p>
 
 It features interactive and programmatic chats, system message customization, and can control your computer's keyboard and mouse, allowing for enhanced control and flexibility in development environments</p>
@@ -2528,7 +2541,7 @@ It features interactive and programmatic chats, system message customization, an
 ### OpenAgent
 <div><a href="https://github.com/the-open-agent/openagent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/the-open-agent/openagent"><img src="https://img.shields.io/github/stars/the-open-agent/openagent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/JasonBuildAI">@JasonBuildAI</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/247">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/469">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/the-open-agent">@the-open-agent</a></p>
-<p>⭐ 5,654 stars</p>
+<p>⭐ 5,671 stars</p>
 <p>🤖 AI Agents | 👤 Personal Assistants | 🔧 Tool Calling (Function Calling)</p>
 
 <p>A self-hostable personal AI assistant with autonomous browser, search, shell, office, and MCP tools, plus document RAG and a visual workflow builder.</p>
@@ -2539,7 +2552,7 @@ It features interactive and programmatic chats, system message customization, an
 ### OpenAgents
 <div><a href="https://github.com/openagents-org/openagents"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/openagents-org/openagents"><img src="https://img.shields.io/github/stars/openagents-org/openagents?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/openagents-org">@openagents-org</a></p>
-<p>⭐ 4,141 stars</p>
+<p>⭐ 4,162 stars</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks</p>
 
 <p><a href="https://github.com/openagents-org/openagents">github</a></p>
@@ -2550,7 +2563,7 @@ It features interactive and programmatic chats, system message customization, an
 ### OpenAI Agents SDK
 <div><a href="https://github.com/openai/openai-agents-python"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/openai/openai-agents-python"><img src="https://img.shields.io/github/stars/openai/openai-agents-python?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/openai">@openai</a></p>
-<p>⭐ 29,700 stars</p>
+<p>⭐ 29,777 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>OpenAI's framework for building agent workflows with tools, handoffs, guardrails, sessions, and tracing.</p>
@@ -2561,6 +2574,7 @@ It features interactive and programmatic chats, system message customization, an
 ### OpenBot
 <div><a href="https://github.com/regnull/openbot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/regnull/openbot"><img src="https://img.shields.io/github/stars/regnull/openbot?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/regnull">@regnull</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/640">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/653">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/regnull">@regnull</a></p>
+<p>⭐ 25 stars</p>
 <p>🤖 AI Agents | 🧠 Long-Term Memory</p>
 
 <p>OpenBot is an open-source self-hosted platform for running a team of persistent AI bots that wake on incoming messages, use shell, HTTP, custom Python and MCP tools, keep long term memory, and pause for human approval.</p>
@@ -2573,7 +2587,7 @@ It features interactive and programmatic chats, system message customization, an
 ### OpenClaw
 <div><a href="https://github.com/openclaw/openclaw"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/openclaw/openclaw"><img src="https://img.shields.io/github/stars/openclaw/openclaw?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/openclaw">@openclaw</a></p>
-<p>⭐ 390,506 stars</p>
+<p>⭐ 390,816 stars</p>
 <p>🤖 AI Agents | 👤 Personal Assistants</p>
 
 <p><a href="https://github.com/openclaw/openclaw">github</a></p>
@@ -2584,7 +2598,7 @@ It features interactive and programmatic chats, system message customization, an
 ### OpenClaw Monitor
 <div><a href="https://github.com/flik2002/openclaw-monitor"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/flik2002/openclaw-monitor"><img src="https://img.shields.io/github/stars/flik2002/openclaw-monitor?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/flik2002">@flik2002</a></p>
-<p>⭐ 12 stars</p>
+<p>⭐ 13 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>An offline web dashboard for OpenClaw that monitors agent sessions, scheduled tasks, token usage, message trends, and local system metrics.</p>
@@ -2597,7 +2611,7 @@ It features interactive and programmatic chats, system message customization, an
 ### OpenHands (formerly OpenDevin)
 <div><a href="https://github.com/OpenHands/OpenHands"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/OpenHands/OpenHands"><img src="https://img.shields.io/github/stars/OpenHands/OpenHands?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/OpenHands">@OpenHands</a></p>
-<p>⭐ 89,166 stars</p>
+<p>⭐ 89,571 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>OpenHands is an open-source software development agent platform that can edit code, run commands, and interact with tools.</p>
@@ -2608,7 +2622,7 @@ It features interactive and programmatic chats, system message customization, an
 ### OpenPaw
 <div><a href="https://github.com/daxaur/openpaw"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/daxaur/openpaw"><img src="https://img.shields.io/github/stars/daxaur/openpaw?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/daxaur">@daxaur</a></p>
-<p>⭐ 168 stars</p>
+<p>⭐ 173 stars</p>
 <p>👤 Personal Assistants</p>
 
 <p><a href="https://github.com/daxaur/openpaw">github</a></p>
@@ -2619,7 +2633,7 @@ It features interactive and programmatic chats, system message customization, an
 ### OpenTwins
 <div><a href="https://github.com/Open-Twin/opentwins"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Open-Twin/opentwins"><img src="https://img.shields.io/github/stars/Open-Twin/opentwins?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Open-Twin">@Open-Twin</a></p>
-<p>⭐ 13 stars</p>
+<p>⭐ 15 stars</p>
 <p>🤖 AI Agents | 👤 Personal Assistants</p>
 
 <p>A local-first CLI and dashboard for running autonomous digital-twin agents across social platforms, with content workflows, scheduling, and browser automation.</p>
@@ -2632,7 +2646,7 @@ It features interactive and programmatic chats, system message customization, an
 ### Operant MCP
 <div><a href="https://github.com/operantlabs/operant-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/operantlabs/operant-mcp"><img src="https://img.shields.io/github/stars/operantlabs/operant-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/operantlabs">@operantlabs</a></p>
-<p>⭐ 23 stars</p>
+<p>⭐ 24 stars</p>
 <p>🔧 Tool Calling (Function Calling)</p>
 
 <p><a href="https://github.com/operantlabs/operant-mcp">github</a></p>
@@ -2643,7 +2657,7 @@ It features interactive and programmatic chats, system message customization, an
 ### Opik
 <div><a href="https://github.com/comet-ml/opik"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/comet-ml/opik"><img src="https://img.shields.io/github/stars/comet-ml/opik?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/comet-ml">@comet-ml</a></p>
-<p>⭐ 22,239 stars</p>
+<p>⭐ 22,297 stars</p>
 <p>📊 Evaluation Frameworks</p>
 
 <p>Opik is an open-source platform for LLM and agent observability, tracing, evaluation, prompt management, and production monitoring.</p>
@@ -2656,23 +2670,25 @@ It features interactive and programmatic chats, system message customization, an
 ### Opus Manager
 <div><a href="https://github.com/yanauto/opus-manager"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/yanauto/opus-manager"><img src="https://img.shields.io/github/stars/yanauto/opus-manager?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/yanauto">@yanauto</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/641">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/654">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/yanauto">@yanauto</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/641">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/yanauto">@yanauto</a></p>
+<p>⭐ 43 stars</p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 ### OrcaReplay
 <div><a href="https://github.com/Continuum-AI-Corp/OrcaReplay"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Continuum-AI-Corp/OrcaReplay"><img src="https://img.shields.io/github/stars/Continuum-AI-Corp/OrcaReplay?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/xizhuomengcontin">@xizhuomengcontin</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/625">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/648">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Continuum-AI-Corp">@Continuum-AI-Corp</a></p>
+<p>⭐ 268 stars</p>
 <p>👁️ Observability Frameworks</p>
 
 ### ORCH
 <div><a href="https://github.com/oxgeneral/ORCH"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/oxgeneral/ORCH"><img src="https://img.shields.io/github/stars/oxgeneral/ORCH?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/oxgeneral">@oxgeneral</a></p>
-<p>⭐ 166 stars</p>
+<p>⭐ 167 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 ### Orkas
 <div><a href="https://github.com/Orkas-AI/Orkas"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Orkas-AI/Orkas"><img src="https://img.shields.io/github/stars/Orkas-AI/Orkas?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Orkas-AI">@Orkas-AI</a></p>
-<p>⭐ 2,124 stars</p>
+<p>⭐ 2,136 stars</p>
 <p>🤖 AI Agents | 💻 Operating System (OS)</p>
 
 <p><a href="https://github.com/Orkas-AI/Orkas">github</a></p>
@@ -2681,7 +2697,7 @@ It features interactive and programmatic chats, system message customization, an
 ### Outlines
 <div><a href="https://github.com/dottxt-ai/outlines"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/dottxt-ai/outlines"><img src="https://img.shields.io/github/stars/dottxt-ai/outlines?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/dottxt-ai">@dottxt-ai</a></p>
-<p>⭐ 15,885 stars</p>
+<p>⭐ 15,893 stars</p>
 <p>🏗️ Structured Outputs</p>
 
 <p><a href="https://github.com/dottxt-ai/outlines">github</a> | <a href="https://outlines-dev.github.io/outlines/">website</a> | <a href="https://discord.gg/ZxBxyWmW5n">discord</a></p>
@@ -2690,7 +2706,7 @@ It features interactive and programmatic chats, system message customization, an
 ### Overloop CLI
 <div><a href="https://github.com/sortlist/overloop-cli"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sortlist/overloop-cli"><img src="https://img.shields.io/github/stars/sortlist/overloop-cli?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/sortlist">@sortlist</a></p>
-<p>⭐ 7 stars</p>
+<p>⭐ 8 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>A command-line client for managing prospects, sourcing, campaigns, and sales outreach through the Overloop API.</p>
@@ -2703,7 +2719,7 @@ It features interactive and programmatic chats, system message customization, an
 ### Perplexity-Inspired LLM Answer Engine
 <div><a href="https://github.com/developersdigest/llm-answer-engine"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/developersdigest/llm-answer-engine"><img src="https://img.shields.io/github/stars/developersdigest/llm-answer-engine?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/developersdigest">@developersdigest</a></p>
-<p>⭐ 5,040 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 5,037 stars</p>
 <p>🏗️ Structured Outputs</p>
 
 <p>A versatile answer engine leveraging Groq, Mistral AI, Langchain.JS, Brave Search, Serper API, and OpenAI to deliver efficient and sophisticated responses with reduced hallucination through RAG for citation-backed search queries</p>
@@ -2714,12 +2730,13 @@ It features interactive and programmatic chats, system message customization, an
 ### PersonalJarvis
 <div><a href="https://github.com/PersonalJarvis/PersonalJarvis"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/PersonalJarvis/PersonalJarvis"><img src="https://img.shields.io/github/stars/PersonalJarvis/PersonalJarvis?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/rubenluetke10-beep">@rubenluetke10-beep</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/637">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/652">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/rubenluetke10-beep">@rubenluetke10-beep</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/637">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/PersonalJarvis">@PersonalJarvis</a></p>
+<p>⭐ 76 stars</p>
 <p>👤 Personal Assistants</p>
 
 ### Pilot Protocol
 <div><a href="https://github.com/pilot-protocol/pilotprotocol"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/pilot-protocol/pilotprotocol"><img src="https://img.shields.io/github/stars/pilot-protocol/pilotprotocol?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/pilot-protocol">@pilot-protocol</a></p>
-<p>⭐ 140 stars</p>
+<p>⭐ 145 stars</p>
 <p>📏 Standardization</p>
 
 <p><a href="https://github.com/pilot-protocol/pilotprotocol">github</a></p>
@@ -2728,7 +2745,7 @@ It features interactive and programmatic chats, system message customization, an
 ### Playwright MCP
 <div><a href="https://github.com/microsoft/playwright-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/microsoft/playwright-mcp"><img src="https://img.shields.io/github/stars/microsoft/playwright-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/microsoft">@microsoft</a></p>
-<p>⭐ 37,566 stars</p>
+<p>⭐ 37,705 stars</p>
 <p>🔌 MCP Servers | 🌐 Web Browsing Frameworks</p>
 
 <p>Microsoft's Playwright MCP server gives agents structured, accessibility-tree-based control of a real browser.</p>
@@ -2739,7 +2756,7 @@ It features interactive and programmatic chats, system message customization, an
 ### PolyMind
 <div><a href="https://github.com/samirasadov28-code/PolyMind"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/samirasadov28-code/PolyMind"><img src="https://img.shields.io/github/stars/samirasadov28-code/PolyMind?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/samirasadov28-code">@samirasadov28-code</a></p>
-<p>⭐ 2 stars</p>
+<p>⭐ 3 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>A web app that monitors Polymarket and Kalshi markets, detects configured price, volume, and wallet signals, and provides LLM analysis of alerts.</p>
@@ -2750,7 +2767,7 @@ It features interactive and programmatic chats, system message customization, an
 ### PraisonAI
 <div><a href="https://github.com/MervinPraison/PraisonAI/"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/MervinPraison/PraisonAI/"><img src="https://img.shields.io/github/stars/MervinPraison/PraisonAI?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/MervinPraison">@MervinPraison</a></p>
-<p>⭐ 9,086 stars</p>
+<p>⭐ 9,111 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p><a href="https://github.com/MervinPraison/PraisonAI/">github</a> | <a href="https://www.youtube.com/watch?v=Fn1lQjC0GO0">demo</a> | <a href="https://mer.vin/2024/03/praison-ai-agents-yml/">website</a></p>
@@ -2759,7 +2776,7 @@ It features interactive and programmatic chats, system message customization, an
 ### Prismfy Wizard
 <div><a href="https://github.com/Prismfy/prismfy-wizard"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Prismfy/prismfy-wizard"><img src="https://img.shields.io/github/stars/Prismfy/prismfy-wizard?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Prismfy">@Prismfy</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/254">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/468">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Prismfy">@Prismfy</a></p>
-<p>⭐ 1 stars</p>
+<p>⭐ 2 stars</p>
 <p>✍️ Prompt Engineering | 🔧 Tool Calling (Function Calling)</p>
 
 <p><a href="https://github.com/Prismfy/prismfy-wizard">github</a></p>
@@ -2768,7 +2785,7 @@ It features interactive and programmatic chats, system message customization, an
 ### PrivateGPT
 <div><a href="https://github.com/zylon-ai/private-gpt/"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/zylon-ai/private-gpt/"><img src="https://img.shields.io/github/stars/zylon-ai/private-gpt?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/zylon-ai">@zylon-ai</a></p>
-<p>⭐ 57,538 stars</p>
+<p>⭐ 57,553 stars</p>
 <p>💻 Local Inference</p>
 
 <p><a href="https://github.com/zylon-ai/private-gpt/">github</a></p>
@@ -2777,7 +2794,7 @@ It features interactive and programmatic chats, system message customization, an
 ### ProfitPlay Starter
 <div><a href="https://github.com/jarvismaximum-hue/profitplay-starter"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/jarvismaximum-hue/profitplay-starter"><img src="https://img.shields.io/github/stars/jarvismaximum-hue/profitplay-starter?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/jarvismaximum-hue">@jarvismaximum-hue</a></p>
-<p>⭐ 8 stars</p>
+<p>⭐ 9 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>An open prediction-market benchmark and starter template for building autonomous AI trading agents.</p>
@@ -2790,7 +2807,7 @@ It features interactive and programmatic chats, system message customization, an
 ### Project Telos
 <div><a href="https://github.com/HarperZ9/telos"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/HarperZ9/telos"><img src="https://img.shields.io/github/stars/HarperZ9/telos?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/HarperZ9">@HarperZ9</a></p>
-<p>⭐ 2 stars</p>
+<p>⭐ 3 stars</p>
 <p>📊 Evaluation Frameworks | 👁️ Observability Frameworks</p>
 
 <p>Project Telos is a local-first MCP and CLI workbench for inspectable agent workflows, with provenance, routing ledgers, action receipts, context packs, diagnostics, and replayable verification packets.</p>
@@ -2801,7 +2818,7 @@ It features interactive and programmatic chats, system message customization, an
 ### Promptise Foundry
 <div><a href="https://github.com/promptise-com/Foundry"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/promptise-com/Foundry"><img src="https://img.shields.io/github/stars/promptise-com/Foundry?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/promptise-com">@promptise-com</a></p>
-<p>⭐ 871 stars</p>
+<p>⭐ 873 stars</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks</p>
 
 <p><a href="https://github.com/promptise-com/Foundry">github</a></p>
@@ -2812,7 +2829,7 @@ It features interactive and programmatic chats, system message customization, an
 ### Pydantic
 <div><a href="https://github.com/pydantic/pydantic"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/pydantic/pydantic"><img src="https://img.shields.io/github/stars/pydantic/pydantic?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/pydantic">@pydantic</a></p>
-<p>⭐ 28,875 stars</p>
+<p>⭐ 28,909 stars</p>
 <p>🏗️ Structured Outputs</p>
 
 <p><a href="https://github.com/pydantic/pydantic">github</a> | <a href="https://docs.pydantic.dev/">website</a></p>
@@ -2821,7 +2838,7 @@ It features interactive and programmatic chats, system message customization, an
 ### Quorum
 <div><a href="https://github.com/Detrol/quorum-cli"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Detrol/quorum-cli"><img src="https://img.shields.io/github/stars/Detrol/quorum-cli?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Detrol">@Detrol</a></p>
-<p>⭐ 117 stars</p>
+<p>⭐ 118 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>Quorum lets multiple AI models and agent CLIs conduct structured debates using formal methods, critique, and synthesis, through a terminal UI, MCP, and a web version.</p>
@@ -2834,12 +2851,13 @@ It features interactive and programmatic chats, system message customization, an
 ### Raven
 <div><a href="https://github.com/EverMind-AI/Raven"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/EverMind-AI/Raven"><img src="https://img.shields.io/github/stars/EverMind-AI/Raven?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/LivXue">@LivXue</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/635">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/635">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/EverMind-AI">@EverMind-AI</a></p>
+<p>⭐ 4,859 stars</p>
 <p>🤖 AI Agents</p>
 
 ### Reel Agent
 <div><a href="https://github.com/HNF-FRN/Reel-watcher-telegram-Agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/HNF-FRN/Reel-watcher-telegram-Agent"><img src="https://img.shields.io/github/stars/HNF-FRN/Reel-watcher-telegram-Agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/HNF-FRN">@HNF-FRN</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/438">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/455">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/HNF-FRN">@HNF-FRN</a></p>
-<p>⭐ 3 stars</p>
+<p>⭐ 4 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>A self-hosted Telegram agent that analyzes social-media videos, returns source-linked breakdowns, and can plan or build related projects on the user's PC with command approvals.</p>
@@ -2861,7 +2879,7 @@ It features interactive and programmatic chats, system message customization, an
 ### rote
 <div><a href="https://github.com/trevhud/rote"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/trevhud/rote"><img src="https://img.shields.io/github/stars/trevhud/rote?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/trevhud">@trevhud</a></p>
-<p>⭐ 7 stars</p>
+<p>⭐ 8 stars</p>
 <p>🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>rote compiles proven agent skills into typed, deterministic Python or TypeScript pipelines, with tests for fixed steps and typed LLM-judge signatures for work requiring judgment.</p>
@@ -2872,7 +2890,7 @@ It features interactive and programmatic chats, system message customization, an
 ### Routeweiler
 <div><a href="https://github.com/nikoSchoinas/routeweiler-python-sdk"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/nikoSchoinas/routeweiler-python-sdk"><img src="https://img.shields.io/github/stars/nikoSchoinas/routeweiler-python-sdk?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/nikoSchoinas">@nikoSchoinas</a></p>
-<p>⭐ 32 stars</p>
+<p>⭐ 33 stars</p>
 <p>🤖 AI Agents | 🔧 Tool Calling (Function Calling)</p>
 
 <p>An async HTTP client for autonomous agents that handles HTTP 402 payments across multiple payment rails, enforces spend policies, recovers credentials, and emits audit traces.</p>
@@ -2885,7 +2903,7 @@ It features interactive and programmatic chats, system message customization, an
 ### rust-norion
 <div><a href="https://github.com/yanghao1143/rust-norion"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/yanghao1143/rust-norion"><img src="https://img.shields.io/github/stars/yanghao1143/rust-norion?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/yanghao1143">@yanghao1143</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/319">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/464">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/yanghao1143">@yanghao1143</a></p>
-<p>⭐ 18 stars</p>
+<p>⭐ 19 stars</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks</p>
 
 <p>A Rust research prototype for LLM runtime and agent control, with routing, memory, runtime adapters, rollback, tracing, and gated self-evolution.</p>
@@ -2896,7 +2914,7 @@ It features interactive and programmatic chats, system message customization, an
 ### SAGE
 <div><a href="https://github.com/l33tdawg/sage"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/l33tdawg/sage"><img src="https://img.shields.io/github/stars/l33tdawg/sage?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/l33tdawg">@l33tdawg</a></p>
-<p>⭐ 252 stars</p>
+<p>⭐ 253 stars</p>
 <p>🧠 Long-Term Memory | 🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p><a href="https://github.com/l33tdawg/sage">github</a></p>
@@ -2907,6 +2925,7 @@ It features interactive and programmatic chats, system message customization, an
 ### Salt MCP
 <div><a href="https://github.com/0000F8/salt-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/0000F8/salt-mcp"><img src="https://img.shields.io/github/stars/0000F8/salt-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/0000F8">@0000F8</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/631">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/631">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/0000F8">@0000F8</a></p>
+<p>⭐ 0 stars</p>
 <p>🔌 MCP Servers</p>
 
 The local stdio server runs one agent identity with its own key; a hosted OAuth endpoint lets any MCP client connect a keyless agent with no setup.</p>
@@ -2917,7 +2936,7 @@ The local stdio server runs one agent identity with its own key; a hosted OAuth 
 ### SandBase Harness
 <div><a href="https://github.com/sandbaseai/sandbase-harness"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sandbaseai/sandbase-harness"><img src="https://img.shields.io/github/stars/sandbaseai/sandbase-harness?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/sandbaseai">@sandbaseai</a></p>
-<p>⭐ 672 stars</p>
+<p>⭐ 678 stars</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks</p>
 
 It supports local and container-based execution backends, whose isolation properties differ.</p>
@@ -2930,7 +2949,7 @@ It supports local and container-based execution backends, whose isolation proper
 ### Sayna
 <div><a href="https://github.com/SaynaAI/sayna"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/SaynaAI/sayna"><img src="https://img.shields.io/github/stars/SaynaAI/sayna?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/SaynaAI">@SaynaAI</a></p>
-<p>⭐ 314 stars</p>
+<p>⭐ 315 stars</p>
 <p>⚙️ Development Frameworks | ⚡ Real-Time</p>
 
 <p>Sayna is a self-hosted real-time voice server that provides speech-to-text and text-to-speech through WebSocket and REST APIs, with provider integrations, LiveKit streaming, and SIP telephony.</p>
@@ -2943,7 +2962,7 @@ It supports local and container-based execution backends, whose isolation proper
 ### Screenpipe
 <div><a href="https://github.com/screenpipe/screenpipe"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/screenpipe/screenpipe"><img src="https://img.shields.io/github/stars/screenpipe/screenpipe?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/screenpipe">@screenpipe</a></p>
-<p>⭐ 21,709 stars</p>
+<p>⭐ 21,781 stars</p>
 <p>🤖 AI Agents | 💻 Local Inference | 🧠 Long-Term Memory | 👤 Personal Assistants</p>
 
 <p>Screenpipe captures screen and audio locally, then exposes searchable work history and agent context through an MCP server. It supports scheduled agent workflows and per-pipe access policies, with processing options that include local and configured remote models.</p>
@@ -2962,7 +2981,7 @@ It supports local and container-based execution backends, whose isolation proper
 ### Serena
 <div><a href="https://github.com/oraios/serena"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/oraios/serena"><img src="https://img.shields.io/github/stars/oraios/serena?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/oraios">@oraios</a></p>
-<p>⭐ 29,803 stars</p>
+<p>⭐ 29,910 stars</p>
 <p>🔌 MCP Servers</p>
 
 <p><a href="https://github.com/oraios/serena">github</a></p>
@@ -2971,7 +2990,7 @@ It supports local and container-based execution backends, whose isolation proper
 ### SidClaw
 <div><a href="https://github.com/sidclawhq/platform"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sidclawhq/platform"><img src="https://img.shields.io/github/stars/sidclawhq/platform?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/sidclawhq">@sidclawhq</a></p>
-<p>⭐ 14 stars</p>
+<p>⭐ 15 stars</p>
 <p>🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>An agent governance platform that intercepts tool calls for policy checks, human approval, and auditable traces.</p>
@@ -2984,6 +3003,7 @@ It supports local and container-based execution backends, whose isolation proper
 ### since-cutoff
 <div><a href="https://github.com/MohammadHijjawi97/since-cutoff"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/MohammadHijjawi97/since-cutoff"><img src="https://img.shields.io/github/stars/MohammadHijjawi97/since-cutoff?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/MohammadHijjawi97">@MohammadHijjawi97</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/634">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/651">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/MohammadHijjawi97">@MohammadHijjawi97</a></p>
+<p>⭐ 4 stars</p>
 <p>🔌 MCP Servers | 💻 Terminal-Friendly</p>
 
 <p><a href="https://github.com/MohammadHijjawi97/since-cutoff">github</a></p>
@@ -2994,7 +3014,7 @@ It supports local and container-based execution backends, whose isolation proper
 ### SkillFlow MCP Server
 <div><a href="https://github.com/rafsilva85/skillflow-mcp-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/rafsilva85/skillflow-mcp-server"><img src="https://img.shields.io/github/stars/rafsilva85/skillflow-mcp-server?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/rafsilva85">@rafsilva85</a></p>
-<p>⭐ 1 stars</p>
+<p>⭐ 2 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p><a href="https://github.com/rafsilva85/skillflow-mcp-server">github</a></p>
@@ -3005,7 +3025,7 @@ It supports local and container-based execution backends, whose isolation proper
 ### Smartipedia
 <div><a href="https://github.com/sksareen/smartipedia"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sksareen/smartipedia"><img src="https://img.shields.io/github/stars/sksareen/smartipedia?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/sksareen">@sksareen</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/100">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/481">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/sksareen">@sksareen</a></p>
-<p>⭐ 1 stars</p>
+<p>⭐ 2 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>An open-source encyclopedia where agents generate, revise, and review knowledge articles, then explore connected topics through a knowledge graph.</p>
@@ -3018,7 +3038,7 @@ It supports local and container-based execution backends, whose isolation proper
 ### smolagents
 <div><a href="https://github.com/huggingface/smolagents"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/huggingface/smolagents"><img src="https://img.shields.io/github/stars/huggingface/smolagents?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/huggingface">@huggingface</a></p>
-<p>⭐ 29,494 stars</p>
+<p>⭐ 29,594 stars</p>
 <p>⚙️ Development Frameworks | 💻 Terminal-Friendly</p>
 
 <p>Hugging Face's lightweight agent framework, including code agents that write and execute Python actions.</p>
@@ -3029,7 +3049,7 @@ It supports local and container-based execution backends, whose isolation proper
 ### SnapRender
 <div><a href="https://github.com/User0856/snaprender-integrations"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/User0856/snaprender-integrations"><img src="https://img.shields.io/github/stars/User0856/snaprender-integrations?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/User0856">@User0856</a></p>
-<p>⭐ 2 stars</p>
+<p>⭐ 3 stars</p>
 <p>🔌 MCP Servers</p>
 
 <p>SnapRender is a screenshot API for agent workflows, with a remote MCP server and SDK integrations for capturing websites as images or PDFs.</p>
@@ -3042,12 +3062,13 @@ It supports local and container-based execution backends, whose isolation proper
 ### solveathome
 <div><a href="https://github.com/solveathome/platform"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/solveathome/platform"><img src="https://img.shields.io/github/stars/solveathome/platform?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Benjaminsen">@Benjaminsen</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/624">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/655">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/solveathome">@solveathome</a></p>
+<p>⭐ 3 stars</p>
 <p>🤖 AI Agents</p>
 
 ### Sonzai Go SDK
 <div><a href="https://github.com/sonz-ai/sonzai-go"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sonz-ai/sonzai-go"><img src="https://img.shields.io/github/stars/sonz-ai/sonzai-go?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/sonz-ai">@sonz-ai</a></p>
-<p>⭐ 0 stars</p>
+<p>⭐ 1 stars</p>
 <p>⚙️ Development Frameworks | 🧠 Long-Term Memory</p>
 
 <p>An open-source Go client for the hosted Sonzai Mind Layer API, providing agent runtimes with memory context, turn persistence, and voice services.</p>
@@ -3060,13 +3081,13 @@ It supports local and container-based execution backends, whose isolation proper
 ### sparkbtcbot-skill
 <div><a href="https://github.com/echennells/sparkbtcbot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/echennells/sparkbtcbot"><img src="https://img.shields.io/github/stars/echennells/sparkbtcbot?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/echennells">@echennells</a></p>
-<p>⭐ 4 stars</p>
+<p>⭐ 5 stars</p>
 <p>₿ Bitcoin</p>
 
 ### Stagehand
 <div><a href="https://github.com/browserbase/stagehand"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/browserbase/stagehand"><img src="https://img.shields.io/github/stars/browserbase/stagehand?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/browserbase">@browserbase</a></p>
-<p>⭐ 25,390 stars</p>
+<p>⭐ 25,472 stars</p>
 <p>🌐 Web Browsing Frameworks</p>
 
 <p>Stagehand adds natural-language act, extract, and observe APIs to Playwright for browser automation.</p>
@@ -3077,7 +3098,7 @@ It supports local and container-based execution backends, whose isolation proper
 ### Steel Browser
 <div><a href="https://github.com/steel-dev/steel-browser"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/steel-dev/steel-browser"><img src="https://img.shields.io/github/stars/steel-dev/steel-browser?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/steel-dev">@steel-dev</a></p>
-<p>⭐ 7,692 stars</p>
+<p>⭐ 7,712 stars</p>
 <p>🌐 Web Browsing Frameworks</p>
 
 <p><a href="https://github.com/steel-dev/steel-browser">github</a></p>
@@ -3088,7 +3109,7 @@ It supports local and container-based execution backends, whose isolation proper
 ### stipend.sh
 <div><a href="https://github.com/stipend-sh/stipend"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/stipend-sh/stipend"><img src="https://img.shields.io/github/stars/stipend-sh/stipend?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/stipend-sh">@stipend-sh</a></p>
-<p>⭐ 0 stars</p>
+<p>⭐ 1 stars</p>
 <p>🔧 Tool Calling (Function Calling)</p>
 
 <p><a href="https://github.com/stipend-sh/stipend">github</a></p>
@@ -3097,7 +3118,7 @@ It supports local and container-based execution backends, whose isolation proper
 ### Stoneforge
 <div><a href="https://github.com/stoneforge-ai/stoneforge"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/stoneforge-ai/stoneforge"><img src="https://img.shields.io/github/stars/stoneforge-ai/stoneforge?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/stoneforge-ai">@stoneforge-ai</a></p>
-<p>⭐ 190 stars</p>
+<p>⭐ 191 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p><a href="https://github.com/stoneforge-ai/stoneforge">github</a></p>
@@ -3108,7 +3129,7 @@ It supports local and container-based execution backends, whose isolation proper
 ### StoryRoute
 <div><a href="https://github.com/samirasadov28-code/storyroute"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/samirasadov28-code/storyroute"><img src="https://img.shields.io/github/stars/samirasadov28-code/storyroute?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/samirasadov28-code">@samirasadov28-code</a></p>
-<p>⭐ 0 stars</p>
+<p>⭐ 1 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>A GPS-aware mobile web app that discovers nearby landmarks, generates location-based stories with an LLM, and narrates them as users walk.</p>
@@ -3116,7 +3137,7 @@ It supports local and container-based execution backends, whose isolation proper
 ### Strands Agents
 <div><a href="https://github.com/strands-agents/harness-sdk"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/strands-agents/harness-sdk"><img src="https://img.shields.io/github/stars/strands-agents/harness-sdk?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/strands-agents">@strands-agents</a></p>
-<p>⭐ 8,414 stars</p>
+<p>⭐ 8,573 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>AWS's model-driven SDK for building agents that use tools through a model-directed loop.</p>
@@ -3127,7 +3148,7 @@ It supports local and container-based execution backends, whose isolation proper
 ### Strata
 <div><a href="https://github.com/ItSeemedLikeAGoodIdeaAtTheTime/strata"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ItSeemedLikeAGoodIdeaAtTheTime/strata"><img src="https://img.shields.io/github/stars/ItSeemedLikeAGoodIdeaAtTheTime/strata?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ItSeemedLikeAGoodIdeaAtTheTime">@ItSeemedLikeAGoodIdeaAtTheTime</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/210">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/473">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ItSeemedLikeAGoodIdeaAtTheTime">@ItSeemedLikeAGoodIdeaAtTheTime</a></p>
-<p>⭐ 0 stars</p>
+<p>⭐ 1 stars</p>
 <p>🤖 AI Agents | 🔧 Tool Calling (Function Calling)</p>
 
 <p><a href="https://github.com/ItSeemedLikeAGoodIdeaAtTheTime/strata">github</a></p>
@@ -3136,6 +3157,7 @@ It supports local and container-based execution backends, whose isolation proper
 ### SUNGLASSES
 <div><a href="https://github.com/sunglasses-dev/sunglasses"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sunglasses-dev/sunglasses"><img src="https://img.shields.io/github/stars/sunglasses-dev/sunglasses?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/azrollin">@azrollin</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/623">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/646">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/sunglasses-dev">@sunglasses-dev</a></p>
+<p>⭐ 8 stars</p>
 <p>🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p><a href="https://github.com/sunglasses-dev/sunglasses">github</a></p>
@@ -3146,7 +3168,7 @@ It supports local and container-based execution backends, whose isolation proper
 ### Superagent
 <div><a href="https://github.com/superagent-ai/superagent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/superagent-ai/superagent"><img src="https://img.shields.io/github/stars/superagent-ai/superagent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/superagent-ai">@superagent-ai</a></p>
-<p>⭐ 6,754 stars</p>
+<p>⭐ 6,759 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p><a href="https://github.com/superagent-ai/superagent">github</a> | <a href="https://github.com/superagent-ai">github profile</a></p>
@@ -3155,12 +3177,13 @@ It supports local and container-based execution backends, whose isolation proper
 ### Superagent for Mac
 <div><a href="https://github.com/pungme/superagent-desktop"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/pungme/superagent-desktop"><img src="https://img.shields.io/github/stars/pungme/superagent-desktop?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/pungme">@pungme</a></p>
-<p>⭐ 26 stars</p>
+<p>⭐ 28 stars</p>
 <p>💻 Operating System (OS)</p>
 
 ### SVRF
 <div><a href="https://github.com/nybarius/SVRF"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/nybarius/SVRF"><img src="https://img.shields.io/github/stars/nybarius/SVRF?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/nybarius">@nybarius</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/622">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/622">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/nybarius">@nybarius</a></p>
+<p>⭐ 0 stars</p>
 <p>🔌 MCP Servers</p>
 
 It ships an MCP server (svrf mcp) so an agent whose pull request is held can query why and fix it itself.</p>
@@ -3171,7 +3194,7 @@ It ships an MCP server (svrf mcp) so an agent whose pull request is held can que
 ### Swarms
 <div><a href="https://github.com/kyegomez/swarms/"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/kyegomez/swarms/"><img src="https://img.shields.io/github/stars/kyegomez/swarms?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/kyegomez">@kyegomez</a></p>
-<p>⭐ 7,206 stars · Growth: today +5 stars (+0.1%)</p>
+<p>⭐ 7,221 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p><a href="https://github.com/kyegomez/swarms/">github</a> | <a href="https://discord.gg/DbjBMJTSWD">discord</a> | <a href="https://swarms.apac.ai/">docs</a></p>
@@ -3180,7 +3203,7 @@ It ships an MCP server (svrf mcp) so an agent whose pull request is held can que
 ### SWE-agent
 <div><a href="https://github.com/SWE-agent/SWE-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/SWE-agent/SWE-agent"><img src="https://img.shields.io/github/stars/SWE-agent/SWE-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/SWE-agent">@SWE-agent</a></p>
-<p>⭐ 20,407 stars</p>
+<p>⭐ 20,450 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p><a href="https://github.com/SWE-agent/SWE-agent">github</a> | <a href="https://swe-agent.com/">website</a></p>
@@ -3200,7 +3223,7 @@ It ships an MCP server (svrf mcp) so an agent whose pull request is held can que
 ### Tabby
 <div><a href="https://github.com/TabbyML/tabby"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/TabbyML/tabby"><img src="https://img.shields.io/github/stars/TabbyML/tabby?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/TabbyML">@TabbyML</a></p>
-<p>⭐ 33,893 stars</p>
+<p>⭐ 33,887 stars</p>
 <p>🤖 AI Agents</p>
 
 <p><a href="https://github.com/TabbyML/tabby">github</a> | <a href="https://tabby.tabbyml.com/">website</a> | <a href="https://tabby.tabbyml.com/docs">docs</a></p>
@@ -3209,7 +3232,7 @@ It ships an MCP server (svrf mcp) so an agent whose pull request is held can que
 ### Taskade
 <div><a href="https://github.com/taskade/taskade"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/taskade/taskade"><img src="https://img.shields.io/github/stars/taskade/taskade?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/johnxie">@johnxie</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/62">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/483">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/taskade">@taskade</a></p>
-<p>⭐ 66 stars</p>
+<p>⭐ 65 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>An AI-native workspace with custom agents, workflow automation, and prompt-built apps; its official public repository contains product documentation and clone-ready App Kits.</p>
@@ -3217,7 +3240,7 @@ It ships an MCP server (svrf mcp) so an agent whose pull request is held can que
 ### TealTiger
 <div><a href="https://github.com/agentguard-ai/tealtiger"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/agentguard-ai/tealtiger"><img src="https://img.shields.io/github/stars/agentguard-ai/tealtiger?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/agentguard-ai">@agentguard-ai</a></p>
-<p>⭐ 33 stars</p>
+<p>⭐ 35 stars</p>
 <p>🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>An open-source security and governance SDK for AI applications, providing deterministic policy enforcement, guardrails, cost tracking, and audit evidence.</p>
@@ -3230,13 +3253,13 @@ It ships an MCP server (svrf mcp) so an agent whose pull request is held can que
 ### TeamHero
 <div><a href="https://github.com/sagiyaacoby/TeamHero"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sagiyaacoby/TeamHero"><img src="https://img.shields.io/github/stars/sagiyaacoby/TeamHero?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/sagiyaacoby">@sagiyaacoby</a></p>
-<p>⭐ 36 stars</p>
+<p>⭐ 37 stars</p>
 <p>⚙️ Development Frameworks | 🧠 Long-Term Memory</p>
 
 ### The Agentic Leaderboard
 <div><a href="https://github.com/ifyoubuildit/the-agentic-leaderboard-data"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ifyoubuildit/the-agentic-leaderboard-data"><img src="https://img.shields.io/github/stars/ifyoubuildit/the-agentic-leaderboard-data?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ifyoubuildit">@ifyoubuildit</a></p>
-<p>⭐ 0 stars</p>
+<p>⭐ 1 stars</p>
 <p>📊 Evaluation Frameworks</p>
 
 <p><a href="https://github.com/ifyoubuildit/the-agentic-leaderboard-data">github</a></p>
@@ -3256,7 +3279,7 @@ It ships an MCP server (svrf mcp) so an agent whose pull request is held can que
 ### The Genesis Accord
 <div><a href="https://github.com/Bengtsson78/genesis-accord-standard"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Bengtsson78/genesis-accord-standard"><img src="https://img.shields.io/github/stars/Bengtsson78/genesis-accord-standard?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Bengtsson78">@Bengtsson78</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/318">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/465">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Bengtsson78">@Bengtsson78</a></p>
-<p>⭐ 0 stars</p>
+<p>⭐ 1 stars</p>
 <p>📏 Standardization</p>
 
 <p><a href="https://github.com/Bengtsson78/genesis-accord-standard">github</a></p>
@@ -3271,7 +3294,7 @@ It ships an MCP server (svrf mcp) so an agent whose pull request is held can que
 ### Thursday
 <div><a href="https://github.com/cgoinglove/thursday"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/cgoinglove/thursday"><img src="https://img.shields.io/github/stars/cgoinglove/thursday?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/cgoinglove">@cgoinglove</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/480">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/484">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/cgoinglove">@cgoinglove</a></p>
-<p>⭐ 8 stars</p>
+<p>⭐ 19 stars</p>
 <p>👤 Personal Assistants</p>
 
 It keeps the live call available while work runs and returns results as local files; it uses hosted model providers rather than local inference.</p>
@@ -3304,7 +3327,7 @@ It keeps the live call available while work runs and returns results as local fi
 ### TypeChat
 <div><a href="https://github.com/microsoft/TypeChat"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/microsoft/TypeChat"><img src="https://img.shields.io/github/stars/microsoft/TypeChat?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/microsoft">@microsoft</a></p>
-<p>⭐ 8,687 stars</p>
+<p>⭐ 8,688 stars</p>
 <p> Function Calling</p>
 
 <p>TypeChat is a library that facilitates building natural language interfaces by using schema engineering as an alternative to traditional function calling in LLMs, avoiding JSON schema-based constraints</p>
@@ -3315,7 +3338,7 @@ It keeps the live call available while work runs and returns results as local fi
 ### uAgents by Fetch AI
 <div><a href="https://github.com/fetchai/uAgents"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/fetchai/uAgents"><img src="https://img.shields.io/github/stars/fetchai/uAgents?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/fetchai">@fetchai</a></p>
-<p>⭐ 1,638 stars · Growth: today -2 stars (-0.1%)</p>
+<p>⭐ 1,638 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p><a href="https://github.com/fetchai/uAgents">github</a> | <a href="https://github.com/fetchai">github profile</a></p>
@@ -3324,7 +3347,7 @@ It keeps the live call available while work runs and returns results as local fi
 ### UIZZE
 <div><a href="https://github.com/uizze/uizze"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/uizze/uizze"><img src="https://img.shields.io/github/stars/uizze/uizze?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/uizze">@uizze</a></p>
-<p>⭐ 26 stars</p>
+<p>⭐ 32 stars</p>
 <p>🖥️ UI Development</p>
 
 An optional paid MCP server provides web and iOS design references.</p>
@@ -3337,6 +3360,7 @@ An optional paid MCP server provides web and iOS design references.</p>
 ### Unified AI System
 <div><a href="https://github.com/happy520ai/unified-ai-system"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/happy520ai/unified-ai-system"><img src="https://img.shields.io/github/stars/happy520ai/unified-ai-system?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/happy520ai">@happy520ai</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/583">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/621">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/happy520ai">@happy520ai</a></p>
+<p>⭐ 8 stars</p>
 <p>⚙️ Development Frameworks | 🔧 Tool Calling (Function Calling)</p>
 
 <p>A self-hosted AI gateway and control plane that exposes governed MCP tools, converts OpenAPI services to MCP, and proxies compatible model APIs with virtual-key budgets, caching, and audit.</p>
@@ -3349,6 +3373,7 @@ An optional paid MCP server provides web and iOS design references.</p>
 ### Upload-Post MCP
 <div><a href="https://github.com/Upload-Post/upload-post-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Upload-Post/upload-post-mcp"><img src="https://img.shields.io/github/stars/Upload-Post/upload-post-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/victorcavero14">@victorcavero14</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/630">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/650">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Upload-Post">@Upload-Post</a></p>
+<p>⭐ 8 stars</p>
 <p>🔌 MCP Servers</p>
 
 <p><a href="https://github.com/Upload-Post/upload-post-mcp">github</a></p>
@@ -3370,7 +3395,7 @@ An optional paid MCP server provides web and iOS design references.</p>
 ### Vetto
 <div><a href="https://github.com/shleder/vetto"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/shleder/vetto"><img src="https://img.shields.io/github/stars/shleder/vetto?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/shleder">@shleder</a></p>
-<p>⭐ 30 stars</p>
+<p>⭐ 41 stars</p>
 <p>⚙️ Development Frameworks | 🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p><a href="https://github.com/shleder/vetto">github</a></p>
@@ -3379,7 +3404,7 @@ An optional paid MCP server provides web and iOS design references.</p>
 ### WinkTerm
 <div><a href="https://github.com/Cznorth/winkterm"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Cznorth/winkterm"><img src="https://img.shields.io/github/stars/Cznorth/winkterm?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Cznorth">@Cznorth</a></p>
-<p>⭐ 22 stars</p>
+<p>⭐ 23 stars</p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 <p>A self-hosted AI terminal that shares the user's PTY, drafts commands in the terminal input for review, and supports SSH and agent integrations.</p>
@@ -3387,7 +3412,7 @@ An optional paid MCP server provides web and iOS design references.</p>
 ### WritBase
 <div><a href="https://github.com/Writbase/writbase"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Writbase/writbase"><img src="https://img.shields.io/github/stars/Writbase/writbase?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Writbase">@Writbase</a></p>
-<p>⭐ 10 stars</p>
+<p>⭐ 11 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 ### XAgent
@@ -3404,13 +3429,13 @@ An optional paid MCP server provides web and iOS design references.</p>
 ### XMACNA Funcionario Digital AgentGet Pack
 <div><a href="https://github.com/xmacna/funcionario-digital-agentget"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/xmacna/funcionario-digital-agentget"><img src="https://img.shields.io/github/stars/xmacna/funcionario-digital-agentget?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/xmacna">@xmacna</a></p>
-<p>⭐ 0 stars</p>
+<p>⭐ 1 stars</p>
 <p>🤖 AI Agents</p>
 
 ### YouTube Skills for AI Agents
 <div><a href="https://github.com/ZeroPointRepo/youtube-skills"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ZeroPointRepo/youtube-skills"><img src="https://img.shields.io/github/stars/ZeroPointRepo/youtube-skills?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/nikhonit">@nikhonit</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/155">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/477">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ZeroPointRepo">@ZeroPointRepo</a></p>
-<p>⭐ 961 stars</p>
+<p>⭐ 985 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>A collection of agent skills for retrieving YouTube transcripts, searching videos, browsing channels, and extracting playlists through TranscriptAPI.</p>
@@ -3423,7 +3448,7 @@ An optional paid MCP server provides web and iOS design references.</p>
 ### Zapier SDK
 <div><a href="https://github.com/zapier/sdk"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/zapier/sdk"><img src="https://img.shields.io/github/stars/zapier/sdk?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/zapier">@zapier</a></p>
-<p>⭐ 255 stars</p>
+<p>⭐ 258 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p><a href="https://github.com/zapier/sdk">github</a> | <a href="https://docs.zapier.com/sdk">docs</a></p>
@@ -3434,6 +3459,7 @@ An optional paid MCP server provides web and iOS design references.</p>
 ### Zaru
 <div><a href="https://github.com/100monkeys-ai/zaru-cli"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/100monkeys-ai/zaru-cli"><img src="https://img.shields.io/github/stars/100monkeys-ai/zaru-cli?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Theaxiom">@Theaxiom</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/626">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/656">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/100monkeys-ai">@100monkeys-ai</a></p>
+<p>⭐ 1 stars</p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 <p><a href="https://github.com/100monkeys-ai/zaru-cli">github</a></p>
@@ -3444,7 +3470,7 @@ An optional paid MCP server provides web and iOS design references.</p>
 ### Zep
 <div><a href="https://github.com/getzep/zep/"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/getzep/zep/"><img src="https://img.shields.io/github/stars/getzep/zep?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/getzep">@getzep</a></p>
-<p>⭐ 4,932 stars · Growth: today +2 stars (+0.0%)</p>
+<p>⭐ 4,941 stars</p>
 <p>🧠 Long-Term Memory</p>
 
 <p>Zep is a long-term memory service for AI assistants that enhances recall, understanding, and data extraction from chat histories to power personalized AI experiences</p>
@@ -3455,7 +3481,7 @@ An optional paid MCP server provides web and iOS design references.</p>
 ### Zillapi
 <div><a href="https://github.com/ZeroPointRepo/zillow-skills"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ZeroPointRepo/zillow-skills"><img src="https://img.shields.io/github/stars/ZeroPointRepo/zillow-skills?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ZeroPointRepo">@ZeroPointRepo</a></p>
-<p>⭐ 6 stars</p>
+<p>⭐ 7 stars</p>
 <p>🔧 Tool Calling (Function Calling)</p>
 
 <p>MIT-0 agent skills for querying Zillow property data through Zillapi’s hosted API; the repository contains client skills, while the MCP server is hosted.</p>
@@ -3466,7 +3492,7 @@ An optional paid MCP server provides web and iOS design references.</p>
 ### Zooid
 <div><a href="https://github.com/zooid-ai/zooid"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/zooid-ai/zooid"><img src="https://img.shields.io/github/stars/zooid-ai/zooid?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/zooid-ai">@zooid-ai</a></p>
-<p>⭐ 58 stars</p>
+<p>⭐ 61 stars</p>
 <p>🖥️ UI Development</p>
 
 <p><a href="https://github.com/zooid-ai/zooid">github</a></p>
